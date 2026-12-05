@@ -36,6 +36,8 @@ Reproduced on seeds 1–7 (props, shell) and 1–5 (build).
 | 9 | `lib.strings.toCamelCase` | Splits on lower→upper only, so a capital after a digit or a non-separator is lowercased: `"foo1Bar"` → `"foo1bar"`. Its output is not a fixed point either: `"x/-y"` → `"x/Y"` → `"x/y"`. | low |
 | 10 | `lib.strings.escapeURL` | Only ASCII is percent-encoded; UTF-8 passes through raw. The output is an IRI, not an RFC 3986 URL. | low / doc |
 | 11 | `lib.generators.toINI` (default `mkKeyValue`) | Newlines in values are not escaped, so a value can inject keys or sections. INI has no standard escape; this should at least be documented. | low / doc |
+| 12 | `lib.options.mergeDefaultOption` (the merge of `types.unspecified` and untyped options) | Found while writing tests for its surviving mutants. Two or more function definitions merge into a function that hands its results back as if they were definitions; `catAttrs "value"` drops them. `f = x: { a = x; }` defined twice gives `config.f 1` = a function, and list results throw. Broken since 2013 (800f9c203728). Fixed with a test on the nixpkgs branch `lib-test-gaps`. | medium |
+| 13 | `lib.stringsWithDeps.textClosureList` | The docs say a value "can be a simple string if it has no dependencies", but a string value is treated as the name of another entry: `{ a = "b"; b = …; }` gives `b`'s text, and `{ a = "hello"; }` fails with `attribute 'hello' missing`. The docs or the code need to change; the new tests pin neither. | low / doc |
 
 Properties that held on every seed: `escapeShellArg(s)`, `toShellVars` (but #7),
 `cli.toCommandLineShellGNU` against `toCommandLineGNU`, `toGitINI` through `git
