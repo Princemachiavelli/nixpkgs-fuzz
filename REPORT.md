@@ -131,10 +131,57 @@ mutants survive.**
   `trace`/warning text, path-based functions tested elsewhere (`sources.sh`
   is coarse), and `callPackageWith`'s error-message construction.
 
-### Not yet run
+### Module system
 
-`lib/modules.nix`, `lib/types.nix` and `lib/options.nix` (1,940 mutants)
-need `modules.sh` (~45 s) for each mutant that `misc.nix` does not kill.
-Their results are added below when the run finishes. `lib/gvariant.nix` (131
-mutants, also tested only by `modules.sh`) and `lib/fileset/` (tested by
-`lib/fileset/tests.sh`, which `run.sh` does not know yet) are not run.
+Mutants that `misc.nix` does not kill also run `modules.sh` (~45 s each), with
+`MUTANT_TIMEOUT=180`. A timeout counts as killed, so these kill rates are an
+upper bound.
+
+| File | Mutants | Survived | Killed |
+| --- | --- | --- | --- |
+| `lib/modules.nix` | 822 | 182 | 77% |
+| `lib/options.nix` | 212 | 77 | 63% |
+| `lib/types.nix` | 906 | 292 | 67% |
+
+**`types.nix`: `.check` is tested only through `evalModules`.** Types with a
+v2 merge (`nullOr`, `either`, `listOf`, `coercedTo`, ...) check their
+definitions inside `merge.v2`, so the module tests never call `.check`. It is
+still public API: modules call `types.X.check v` directly. `nullOr.check`'s
+`x == null || …` → `&&`, `either.check`'s `||` → `&&`, `nonEmptyStr`,
+`strMatching` and `passwdEntry` with inverted checks all survive. A test that
+calls `.check` on accepted and rejected values for each type would kill them.
+
+**`types.ints` and `types.numbers` bounds are not tested at the edges.**
+`between`'s `<=` → `<` and `>=` → `>` survive, as do changed widths and
+ranges of `u8`, `u16`, `s8`, `s16`, `s32` (`256` → `257`, `8` → `9`),
+`unsigned`/`positive` (`0` → `1`), and `numbers.between`/`nonnegative`/`positive`.
+No test puts 255 and 256 into a `u8`.
+
+**`options.nix`: the documentation path.**
+- `optionAttrSetToDocList'`: the choice of `defaultText` over `default` can be
+  inverted or dropped (lines 608/610), so the manual could show the wrong
+  default.
+- `renderOptionValue`'s detection of `literalExpression`/`literalMD`
+  (`v ? _type && v ? text`) can be negated.
+- `scrubOptionValue`: every type test can be negated.
+- `mergeEqualOption` can return `[ ]` for two equal definitions (line 514).
+  `mergeDefaultOption`'s single-definition branch is not tested either.
+- `mkSinkUndeclaredOptions` is not tested.
+
+**`modules.nix`:**
+- `extendModules`: `evalModulesArgs.specialArgs // specialArgs` can be swapped,
+  so which `specialArgs` wins is not tested. The order of `regularModules ++ modules`
+  is not tested either.
+- `unifyModuleSyntax`: the legacy `require` attribute can be dropped, and `meta`
+  can be ignored (`m ? meta` negated, `addMeta` emptied).
+- `mergeOptionDecls`: the conflict check for two declarations that both set
+  `example` can be inverted.
+- `collectModules`: `isDisabled`'s `!=` → `==` survives.
+- `evalModules`'s unmatched-definition message (cut-offs of 100/3/2) and
+  `throwDeclarationTypeError` are only partly checked (message text).
+
+### Not run
+
+`lib/gvariant.nix` (131 mutants, tested only by `modules.sh`) and
+`lib/fileset/` (tested by `lib/fileset/tests.sh`, which `run.sh` does not
+know yet).

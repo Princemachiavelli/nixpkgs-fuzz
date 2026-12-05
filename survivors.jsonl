@@ -1856,3 +1856,554 @@
 {"file":"lib/path/default.nix","line":669,"op":"int+1","orig":"0","repl":"1","scope":"subpath.join"}
 {"file":"lib/path/default.nix","line":716,"op":"str-empty","orig":"'' lib.path.subpath.components: Argument is not a valid s...","repl":"\"\"","scope":"subpath.components"}
 {"file":"lib/path/default.nix","line":815,"op":"str-empty","orig":"'' lib.path.subpath.normalise: Argument is not a valid su...","repl":"\"\"","scope":"subpath.normalise"}
+{"file":"lib/options.nix","line":47,"op":"str-empty","orig":"'' Use `lib.mkForce value` or `lib.mkDefault value` to ch...","repl":"\"\"","scope":"prioritySuggestion"}
+{"file":"lib/options.nix","line":153,"op":"update-swap","orig":"attrs // { _type = \"option\"; }","repl":"{ _type = \"option\"; } // attrs","scope":"mkOption"}
+{"file":"lib/options.nix","line":190,"op":"false","orig":"false","repl":"true","scope":"mkEnableOption/default"}
+{"file":"lib/options.nix","line":191,"op":"true","orig":"true","repl":"false","scope":"mkEnableOption/example"}
+{"file":"lib/options.nix","line":192,"op":"str-empty","orig":"\"Whether to enable ${name}.\"","repl":"\"\"","scope":"mkEnableOption/description"}
+{"file":"lib/options.nix","line":322,"op":"str-empty","orig":"\"${defaultText} cannot be found in ${pkgsText}\"","repl":"\"\"","scope":"mkPackageOption/defaultValue"}
+{"file":"lib/options.nix","line":338,"op":"strcat-lhs","orig":"\"The ${name'} package to use.\" + (if extraDescription == ...","repl":"(\"The ${name'} package to use.\")","scope":"mkPackageOption/description"}
+{"file":"lib/options.nix","line":338,"op":"if-negate","orig":"extraDescription == \"\"","repl":"!(extraDescription == \"\")","scope":"mkPackageOption/description"}
+{"file":"lib/options.nix","line":338,"op":"eq","orig":"==","repl":"!=","scope":"mkPackageOption/description"}
+{"file":"lib/options.nix","line":338,"op":"str-empty","orig":"\" \"","repl":"\"\"","scope":"mkPackageOption/description"}
+{"file":"lib/options.nix","line":364,"op":"update-rhs","orig":"{ internal = true; visible = false; default = false; desc...","repl":"(attrs)","scope":"mkSinkUndeclaredOptions"}
+{"file":"lib/options.nix","line":365,"op":"true","orig":"true","repl":"false","scope":"mkSinkUndeclaredOptions/internal"}
+{"file":"lib/options.nix","line":366,"op":"false","orig":"false","repl":"true","scope":"mkSinkUndeclaredOptions/visible"}
+{"file":"lib/options.nix","line":367,"op":"false","orig":"false","repl":"true","scope":"mkSinkUndeclaredOptions/default"}
+{"file":"lib/options.nix","line":368,"op":"str-empty","orig":"\"Sink for option definitions.\"","repl":"\"\"","scope":"mkSinkUndeclaredOptions/description"}
+{"file":"lib/options.nix","line":370,"op":"str-empty","orig":"\"sink\"","repl":"\"\"","scope":"mkSinkUndeclaredOptions/type/name"}
+{"file":"lib/options.nix","line":371,"op":"true","orig":"true","repl":"false","scope":"mkSinkUndeclaredOptions/type/check"}
+{"file":"lib/options.nix","line":372,"op":"false","orig":"false","repl":"true","scope":"mkSinkUndeclaredOptions/type/merge"}
+{"file":"lib/options.nix","line":374,"op":"str-empty","orig":"\"Option value is not readable because the option is not d...","repl":"\"\"","scope":"mkSinkUndeclaredOptions/apply"}
+{"file":"lib/options.nix","line":428,"op":"int0","orig":"1","repl":"0","scope":"mergeDefaultOption"}
+{"file":"lib/options.nix","line":437,"op":"false","orig":"false","repl":"true","scope":"mergeDefaultOption"}
+{"file":"lib/options.nix","line":440,"op":"eq","orig":"==","repl":"!=","scope":"mergeDefaultOption"}
+{"file":"lib/options.nix","line":484,"op":"gt","orig":">","repl":">=","scope":"mergeUniqueOption"}
+{"file":"lib/options.nix","line":484,"op":"int0","orig":"1","repl":"0","scope":"mergeUniqueOption"}
+{"file":"lib/options.nix","line":503,"op":"str-empty","orig":"\"This case should never happen.\"","repl":"\"\"","scope":"mergeEqualOption"}
+{"file":"lib/options.nix","line":507,"op":"int0","orig":"1","repl":"0","scope":"mergeEqualOption"}
+{"file":"lib/options.nix","line":514,"op":"list-empty","orig":"[ first def ]","repl":"[ ]","scope":"mergeEqualOption"}
+{"file":"lib/options.nix","line":585,"op":"or-default","orig":"opt.readOnly or false","repl":"(false)","scope":"optionAttrSetToDocList'/docOption/readOnly"}
+{"file":"lib/options.nix","line":586,"op":"or-drop","orig":"opt.type.description or \"unspecified\"","repl":"(opt.type.description)","scope":"optionAttrSetToDocList'/docOption/type"}
+{"file":"lib/options.nix","line":586,"op":"str-empty","orig":"\"unspecified\"","repl":"\"\"","scope":"optionAttrSetToDocList'/docOption/type"}
+{"file":"lib/options.nix","line":589,"op":"str-empty","orig":"\"while evaluating the example of option `${name}`\"","repl":"\"\"","scope":"optionAttrSetToDocList'/docOption/example"}
+{"file":"lib/options.nix","line":597,"op":"or","orig":"||","repl":"&&","scope":"optionAttrSetToDocList'/docOption"}
+{"file":"lib/options.nix","line":602,"op":"or-drop","orig":"(opt.type or { }).emptyValue or { }","repl":"((opt.type or { }).emptyValue)","scope":"optionAttrSetToDocList'/docOption"}
+{"file":"lib/options.nix","line":602,"op":"or-drop","orig":"opt.type or { }","repl":"(opt.type)","scope":"optionAttrSetToDocList'/docOption"}
+{"file":"lib/options.nix","line":602,"op":"or-drop","orig":"(opt.type or { }).getSubModules or null","repl":"((opt.type or { }).getSubModules)","scope":"optionAttrSetToDocList'/docOption"}
+{"file":"lib/options.nix","line":602,"op":"or-drop","orig":"opt.type or { }","repl":"(opt.type)","scope":"optionAttrSetToDocList'/docOption"}
+{"file":"lib/options.nix","line":607,"op":"str-empty","orig":"\"while evaluating the ${ if opt ? defaultText then \"defau...","repl":"\"\"","scope":"optionAttrSetToDocList'/docOption/default"}
+{"file":"lib/options.nix","line":608,"op":"if-negate","orig":"opt ? defaultText","repl":"!(opt ? defaultText)","scope":"optionAttrSetToDocList'/docOption/default"}
+{"file":"lib/options.nix","line":608,"op":"has-negate","orig":"opt ? defaultText","repl":"(!(opt ? defaultText))","scope":"optionAttrSetToDocList'/docOption/default"}
+{"file":"lib/options.nix","line":608,"op":"str-empty","orig":"\"defaultText\"","repl":"\"\"","scope":"optionAttrSetToDocList'/docOption/default"}
+{"file":"lib/options.nix","line":608,"op":"str-empty","orig":"\"default value\"","repl":"\"\"","scope":"optionAttrSetToDocList'/docOption/default"}
+{"file":"lib/options.nix","line":610,"op":"or-default","orig":"opt.defaultText or opt.default or opt.type.emptyValue.value","repl":"(opt.default or opt.type.emptyValue.value)","scope":"optionAttrSetToDocList'/docOption/default"}
+{"file":"lib/options.nix","line":610,"op":"or-default","orig":"opt.default or opt.type.emptyValue.value","repl":"(opt.type.emptyValue.value)","scope":"optionAttrSetToDocList'/docOption/default"}
+{"file":"lib/options.nix","line":612,"op":"neq","orig":"!=","repl":"==","scope":"optionAttrSetToDocList'/docOption"}
+{"file":"lib/options.nix","line":648,"op":"if-negate","orig":"isDerivation x","repl":"!(isDerivation x)","scope":"scrubOptionValue"}
+{"file":"lib/options.nix","line":650,"op":"str-empty","orig":"\"derivation\"","repl":"\"\"","scope":"scrubOptionValue/type"}
+{"file":"lib/options.nix","line":655,"op":"if-negate","orig":"isList x","repl":"!(isList x)","scope":"scrubOptionValue"}
+{"file":"lib/options.nix","line":657,"op":"if-negate","orig":"isAttrs x","repl":"!(isAttrs x)","scope":"scrubOptionValue"}
+{"file":"lib/options.nix","line":658,"op":"list-empty","orig":"[ \"_args\" ]","repl":"[ ]","scope":"scrubOptionValue"}
+{"file":"lib/options.nix","line":658,"op":"str-empty","orig":"\"_args\"","repl":"\"\"","scope":"scrubOptionValue"}
+{"file":"lib/options.nix","line":674,"op":"has-negate","orig":"v ? _type","repl":"(!(v ? _type))","scope":"renderOptionValue"}
+{"file":"lib/options.nix","line":674,"op":"and","orig":"&&","repl":"||","scope":"renderOptionValue"}
+{"file":"lib/options.nix","line":674,"op":"has-negate","orig":"v ? text","repl":"(!(v ? text))","scope":"renderOptionValue"}
+{"file":"lib/options.nix","line":679,"op":"true","orig":"true","repl":"false","scope":"renderOptionValue/multiline"}
+{"file":"lib/options.nix","line":680,"op":"true","orig":"true","repl":"false","scope":"renderOptionValue/allowPrettyValues"}
+{"file":"lib/options.nix","line":718,"op":"str-empty","orig":"\"literalExpression expects a string.\"","repl":"\"\"","scope":"literalExpression"}
+{"file":"lib/options.nix","line":762,"op":"str-empty","orig":"'' ```${languageTag} ${text} ``` ''","repl":"\"\"","scope":"literalCode"}
+{"file":"lib/options.nix","line":781,"op":"if-negate","orig":"!isString text","repl":"!(!isString text)","scope":"literalMD"}
+{"file":"lib/options.nix","line":781,"op":"unary-drop","orig":"!isString text","repl":"(isString text)","scope":"literalMD"}
+{"file":"lib/options.nix","line":782,"op":"str-empty","orig":"\"literalMD expects a string.\"","repl":"\"\"","scope":"literalMD"}
+{"file":"lib/options.nix","line":785,"op":"str-empty","orig":"\"literalMD\"","repl":"\"\"","scope":"literalMD/_type"}
+{"file":"lib/options.nix","line":844,"op":"int+1","orig":"10","repl":"11","scope":"showDefs/prettyEval/depthLimit"}
+{"file":"lib/options.nix","line":845,"op":"false","orig":"false","repl":"true","scope":"showDefs/prettyEval/throwOnDepthLimit"}
+{"file":"lib/options.nix","line":852,"op":"str-empty","orig":"\"\\n \"","repl":"\"\"","scope":"showDefs/value"}
+{"file":"lib/options.nix","line":852,"op":"concat-swap","orig":"take 5 lines ++ optional (length lines > 5) \"...\"","repl":"optional (length lines > 5) \"...\" ++ take 5 lines","scope":"showDefs/value"}
+{"file":"lib/options.nix","line":852,"op":"concat-lhs","orig":"take 5 lines ++ optional (length lines > 5) \"...\"","repl":"(take 5 lines)","scope":"showDefs/value"}
+{"file":"lib/options.nix","line":852,"op":"int+1","orig":"5","repl":"6","scope":"showDefs/value"}
+{"file":"lib/options.nix","line":852,"op":"gt","orig":">","repl":">=","scope":"showDefs/value"}
+{"file":"lib/options.nix","line":852,"op":"int+1","orig":"5","repl":"6","scope":"showDefs/value"}
+{"file":"lib/options.nix","line":852,"op":"str-empty","orig":"\"...\"","repl":"\"\"","scope":"showDefs/value"}
+{"file":"lib/options.nix","line":858,"op":"int+1","orig":"1","repl":"2","scope":"showDefs/result"}
+{"file":"lib/options.nix","line":859,"op":"strcat-lhs","orig":"\":\\n \" + value","repl":"(\":\\n \")","scope":"showDefs/result"}
+{"file":"lib/options.nix","line":859,"op":"strcat-rhs","orig":"\":\\n \" + value","repl":"(value)","scope":"showDefs/result"}
+{"file":"lib/options.nix","line":859,"op":"str-empty","orig":"\":\\n \"","repl":"\"\"","scope":"showDefs/result"}
+{"file":"lib/options.nix","line":906,"op":"str-empty","orig":"'' ${showOption opt.loc}, with values defined in: ${conca...","repl":"\"\"","scope":"showOptionWithDefLocs"}
+{"file":"lib/options.nix","line":908,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"showOptionWithDefLocs"}
+{"file":"lib/options.nix","line":908,"op":"str-empty","orig":"\" - ${defFile}\"","repl":"\"\"","scope":"showOptionWithDefLocs"}
+{"file":"lib/types.nix","line":94,"op":"if-negate","orig":"pos == null","repl":"!(pos == null)","scope":"inAttrPosSuffix"}
+{"file":"lib/types.nix","line":94,"op":"eq","orig":"==","repl":"!=","scope":"inAttrPosSuffix"}
+{"file":"lib/types.nix","line":94,"op":"str-empty","orig":"\" at ${pos.file}:${toString pos.line}:${toString pos.colu...","repl":"\"\"","scope":"inAttrPosSuffix"}
+{"file":"lib/types.nix","line":96,"op":"str-empty","orig":"\":\"","repl":"\"\"","scope":"hasColonInfix"}
+{"file":"lib/types.nix","line":97,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"hasNewlineInfix"}
+{"file":"lib/types.nix","line":156,"op":"update-swap","orig":"value // { _type = typeName; }","repl":"{ _type = typeName; } // value","scope":"setType"}
+{"file":"lib/types.nix","line":156,"op":"update-rhs","orig":"value // { _type = typeName; }","repl":"({ _type = typeName; })","scope":"setType"}
+{"file":"lib/types.nix","line":169,"op":"assert-drop","orig":"assert (f'.payload != null) == (f.payload != null); f.pay...","repl":"f.payload != null","scope":"defaultTypeMerge/hasPayload"}
+{"file":"lib/types.nix","line":185,"op":"or-drop","orig":"lib.types.${name} or null","repl":"(lib.types.${name})","scope":"defaultFunctor/type"}
+{"file":"lib/types.nix","line":417,"op":"or-drop","orig":"t.descriptionClass or null","repl":"(t.descriptionClass)","scope":"optionDescriptionPhrase"}
+{"file":"lib/types.nix","line":425,"op":"str-empty","orig":"\"<built-in module that disables checks for the purpose of...","repl":"\"\"","scope":"noCheckForDocsModule/_file"}
+{"file":"lib/types.nix","line":439,"op":"str-empty","orig":"\"raw\"","repl":"\"\"","scope":"raw/name"}
+{"file":"lib/types.nix","line":440,"op":"str-empty","orig":"\"raw value\"","repl":"\"\"","scope":"raw/description"}
+{"file":"lib/types.nix","line":441,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"raw/descriptionClass"}
+{"file":"lib/types.nix","line":484,"op":"str-empty","orig":"\"anything\"","repl":"\"\"","scope":"anything/name"}
+{"file":"lib/types.nix","line":485,"op":"str-empty","orig":"\"anything\"","repl":"\"\"","scope":"anything/description"}
+{"file":"lib/types.nix","line":486,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"anything/descriptionClass"}
+{"file":"lib/types.nix","line":492,"op":"str-empty","orig":"\"stringCoercibleSet\"","repl":"\"\"","scope":"anything/merge/getType"}
+{"file":"lib/types.nix","line":526,"op":"str-empty","orig":"\"unspecified\"","repl":"\"\"","scope":"unspecified/name"}
+{"file":"lib/types.nix","line":527,"op":"str-empty","orig":"\"unspecified value\"","repl":"\"\"","scope":"unspecified/description"}
+{"file":"lib/types.nix","line":528,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"unspecified/descriptionClass"}
+{"file":"lib/types.nix","line":536,"op":"str-empty","orig":"\"bool\"","repl":"\"\"","scope":"bool/name"}
+{"file":"lib/types.nix","line":549,"op":"str-empty","orig":"\"boolByOr\"","repl":"\"\"","scope":"boolByOr/name"}
+{"file":"lib/types.nix","line":550,"op":"str-empty","orig":"\"boolean (merged using or)\"","repl":"\"\"","scope":"boolByOr/description"}
+{"file":"lib/types.nix","line":551,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"boolByOr/descriptionClass"}
+{"file":"lib/types.nix","line":619,"op":"le","orig":"<=","repl":"<","scope":"ints/between"}
+{"file":"lib/types.nix","line":619,"op":"str-empty","orig":"\"ints.between: lowest must be smaller than highest\"","repl":"\"\"","scope":"ints/between"}
+{"file":"lib/types.nix","line":620,"op":"ge","orig":">=","repl":">","scope":"ints/between"}
+{"file":"lib/types.nix","line":620,"op":"le","orig":"<=","repl":"<","scope":"ints/between"}
+{"file":"lib/types.nix","line":622,"op":"str-empty","orig":"\"intBetween\"","repl":"\"\"","scope":"ints/between/name"}
+{"file":"lib/types.nix","line":633,"op":"str-empty","orig":"\"unsignedInt${toString bit}\"","repl":"\"\"","scope":"ints/unsign"}
+{"file":"lib/types.nix","line":636,"op":"int+1","orig":"0","repl":"1","scope":"ints/sign"}
+{"file":"lib/types.nix","line":636,"op":"div","orig":"/","repl":"*","scope":"ints/sign"}
+{"file":"lib/types.nix","line":636,"op":"int+1","orig":"2","repl":"3","scope":"ints/sign"}
+{"file":"lib/types.nix","line":637,"op":"div","orig":"/","repl":"*","scope":"ints/sign"}
+{"file":"lib/types.nix","line":637,"op":"int+1","orig":"2","repl":"3","scope":"ints/sign"}
+{"file":"lib/types.nix","line":637,"op":"sub","orig":"-","repl":"+","scope":"ints/sign"}
+{"file":"lib/types.nix","line":637,"op":"int+1","orig":"1","repl":"2","scope":"ints/sign"}
+{"file":"lib/types.nix","line":637,"op":"int0","orig":"1","repl":"0","scope":"ints/sign"}
+{"file":"lib/types.nix","line":638,"op":"str-empty","orig":"\"signedInt${toString bit}\"","repl":"\"\"","scope":"ints/sign"}
+{"file":"lib/types.nix","line":638,"op":"str-empty","orig":"\"${toString bit} bit signed integer\"","repl":"\"\"","scope":"ints/sign"}
+{"file":"lib/types.nix","line":644,"op":"ge","orig":">=","repl":">","scope":"ints/unsigned"}
+{"file":"lib/types.nix","line":644,"op":"int+1","orig":"0","repl":"1","scope":"ints/unsigned"}
+{"file":"lib/types.nix","line":645,"op":"str-empty","orig":"\"unsignedInt\"","repl":"\"\"","scope":"ints/unsigned/name"}
+{"file":"lib/types.nix","line":647,"op":"str-empty","orig":"\"nonRestrictiveClause\"","repl":"\"\"","scope":"ints/unsigned/descriptionClass"}
+{"file":"lib/types.nix","line":649,"op":"int+1","orig":"0","repl":"1","scope":"ints/positive"}
+{"file":"lib/types.nix","line":650,"op":"str-empty","orig":"\"positiveInt\"","repl":"\"\"","scope":"ints/positive/name"}
+{"file":"lib/types.nix","line":654,"op":"int+1","orig":"8","repl":"9","scope":"ints/u8"}
+{"file":"lib/types.nix","line":654,"op":"int0","orig":"8","repl":"0","scope":"ints/u8"}
+{"file":"lib/types.nix","line":654,"op":"int+1","orig":"256","repl":"257","scope":"ints/u8"}
+{"file":"lib/types.nix","line":654,"op":"int0","orig":"256","repl":"0","scope":"ints/u8"}
+{"file":"lib/types.nix","line":655,"op":"int+1","orig":"16","repl":"17","scope":"ints/u16"}
+{"file":"lib/types.nix","line":655,"op":"int0","orig":"16","repl":"0","scope":"ints/u16"}
+{"file":"lib/types.nix","line":655,"op":"int+1","orig":"65536","repl":"65537","scope":"ints/u16"}
+{"file":"lib/types.nix","line":655,"op":"int0","orig":"65536","repl":"0","scope":"ints/u16"}
+{"file":"lib/types.nix","line":661,"op":"int+1","orig":"8","repl":"9","scope":"ints/s8"}
+{"file":"lib/types.nix","line":661,"op":"int0","orig":"8","repl":"0","scope":"ints/s8"}
+{"file":"lib/types.nix","line":661,"op":"int+1","orig":"256","repl":"257","scope":"ints/s8"}
+{"file":"lib/types.nix","line":662,"op":"int+1","orig":"16","repl":"17","scope":"ints/s16"}
+{"file":"lib/types.nix","line":662,"op":"int0","orig":"16","repl":"0","scope":"ints/s16"}
+{"file":"lib/types.nix","line":662,"op":"int+1","orig":"65536","repl":"65537","scope":"ints/s16"}
+{"file":"lib/types.nix","line":662,"op":"int0","orig":"65536","repl":"0","scope":"ints/s16"}
+{"file":"lib/types.nix","line":663,"op":"int+1","orig":"32","repl":"33","scope":"ints/s32"}
+{"file":"lib/types.nix","line":663,"op":"int0","orig":"32","repl":"0","scope":"ints/s32"}
+{"file":"lib/types.nix","line":663,"op":"int+1","orig":"4294967296","repl":"4294967297","scope":"ints/s32"}
+{"file":"lib/types.nix","line":663,"op":"int0","orig":"4294967296","repl":"0","scope":"ints/s32"}
+{"file":"lib/types.nix","line":681,"op":"str-empty","orig":"\"float\"","repl":"\"\"","scope":"float/name"}
+{"file":"lib/types.nix","line":711,"op":"str-empty","orig":"\"${builtins.toJSON lowest} and ${builtins.toJSON highest}...","repl":"\"\"","scope":"numbers/betweenDesc"}
+{"file":"lib/types.nix","line":716,"op":"le","orig":"<=","repl":"<","scope":"numbers/between"}
+{"file":"lib/types.nix","line":716,"op":"or","orig":"||","repl":"&&","scope":"numbers/between"}
+{"file":"lib/types.nix","line":716,"op":"str-empty","orig":"\"numbers.between: lowest must be smaller than highest\"","repl":"\"\"","scope":"numbers/between"}
+{"file":"lib/types.nix","line":717,"op":"update-lhs","orig":"addCheck number (x: x >= lowest && x <= highest) // { nam...","repl":"(addCheck number (x: x >= lowest && x <= highest))","scope":"numbers/between"}
+{"file":"lib/types.nix","line":717,"op":"ge","orig":">=","repl":">","scope":"numbers/between"}
+{"file":"lib/types.nix","line":717,"op":"and","orig":"&&","repl":"||","scope":"numbers/between"}
+{"file":"lib/types.nix","line":717,"op":"le","orig":"<=","repl":"<","scope":"numbers/between"}
+{"file":"lib/types.nix","line":719,"op":"str-empty","orig":"\"numberBetween\"","repl":"\"\"","scope":"numbers/between/name"}
+{"file":"lib/types.nix","line":720,"op":"str-empty","orig":"\"integer or floating point number between ${betweenDesc l...","repl":"\"\"","scope":"numbers/between/description"}
+{"file":"lib/types.nix","line":723,"op":"update-lhs","orig":"addCheck number (x: x >= 0) // { name = \"numberNonnegativ...","repl":"(addCheck number (x: x >= 0))","scope":"numbers/nonnegative"}
+{"file":"lib/types.nix","line":723,"op":"ge","orig":">=","repl":">","scope":"numbers/nonnegative"}
+{"file":"lib/types.nix","line":723,"op":"int+1","orig":"0","repl":"1","scope":"numbers/nonnegative"}
+{"file":"lib/types.nix","line":724,"op":"str-empty","orig":"\"numberNonnegative\"","repl":"\"\"","scope":"numbers/nonnegative/name"}
+{"file":"lib/types.nix","line":725,"op":"str-empty","orig":"\"nonnegative integer or floating point number, meaning >=0\"","repl":"\"\"","scope":"numbers/nonnegative/description"}
+{"file":"lib/types.nix","line":726,"op":"str-empty","orig":"\"nonRestrictiveClause\"","repl":"\"\"","scope":"numbers/nonnegative/descriptionClass"}
+{"file":"lib/types.nix","line":728,"op":"gt","orig":">","repl":">=","scope":"numbers/positive"}
+{"file":"lib/types.nix","line":728,"op":"int+1","orig":"0","repl":"1","scope":"numbers/positive"}
+{"file":"lib/types.nix","line":729,"op":"str-empty","orig":"\"numberPositive\"","repl":"\"\"","scope":"numbers/positive/name"}
+{"file":"lib/types.nix","line":747,"op":"str-empty","orig":"\"nonEmptyStr\"","repl":"\"\"","scope":"nonEmptyStr/name"}
+{"file":"lib/types.nix","line":748,"op":"str-empty","orig":"\"non-empty string\"","repl":"\"\"","scope":"nonEmptyStr/description"}
+{"file":"lib/types.nix","line":749,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"nonEmptyStr/descriptionClass"}
+{"file":"lib/types.nix","line":750,"op":"and","orig":"&&","repl":"||","scope":"nonEmptyStr/check"}
+{"file":"lib/types.nix","line":750,"op":"str-empty","orig":"\"[ \\t\\n]*\"","repl":"\"\"","scope":"nonEmptyStr/check"}
+{"file":"lib/types.nix","line":750,"op":"eq","orig":"==","repl":"!=","scope":"nonEmptyStr/check"}
+{"file":"lib/types.nix","line":758,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"singleLineStr/removeNewlineSuffix"}
+{"file":"lib/types.nix","line":761,"op":"str-empty","orig":"\"singleLineStr\"","repl":"\"\"","scope":"singleLineStr/name"}
+{"file":"lib/types.nix","line":762,"op":"str-empty","orig":"\"(optionally newline-terminated) single-line string\"","repl":"\"\"","scope":"singleLineStr/description"}
+{"file":"lib/types.nix","line":763,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"singleLineStr/descriptionClass"}
+{"file":"lib/types.nix","line":779,"op":"and","orig":"&&","repl":"||","scope":"strMatching/check"}
+{"file":"lib/types.nix","line":779,"op":"neq","orig":"!=","repl":"==","scope":"strMatching/check"}
+{"file":"lib/types.nix","line":781,"op":"str-empty","orig":"\"strMatching\"","repl":"\"\"","scope":"strMatching/functor"}
+{"file":"lib/types.nix","line":797,"op":"str-empty","orig":"\"separatedString\"","repl":"\"\"","scope":"separatedString/name"}
+{"file":"lib/types.nix","line":802,"op":"update-lhs","orig":"(defaultFunctor name) // { payload = { inherit sep; }; ty...","repl":"((defaultFunctor name))","scope":"separatedString/functor"}
+{"file":"lib/types.nix","line":805,"op":"if-negate","orig":"lhs.sep == rhs.sep","repl":"!(lhs.sep == rhs.sep)","scope":"separatedString/functor/binOp"}
+{"file":"lib/types.nix","line":805,"op":"eq","orig":"==","repl":"!=","scope":"separatedString/functor/binOp"}
+{"file":"lib/types.nix","line":818,"op":"str-empty","orig":"\",\"","repl":"\"\"","scope":"commas"}
+{"file":"lib/types.nix","line":823,"op":"str-empty","orig":"\":\"","repl":"\"\"","scope":"envVar"}
+{"file":"lib/types.nix","line":827,"op":"unary-drop","orig":"!(hasColonInfix str || hasNewlineInfix str)","repl":"((hasColonInfix str || hasNewlineInfix str))","scope":"passwdEntry"}
+{"file":"lib/types.nix","line":827,"op":"or","orig":"||","repl":"&&","scope":"passwdEntry"}
+{"file":"lib/types.nix","line":829,"op":"str-empty","orig":"\"passwdEntry ${entryType.name}\"","repl":"\"\"","scope":"passwdEntry/name"}
+{"file":"lib/types.nix","line":849,"op":"str-empty","orig":"\"attrs\"","repl":"\"\"","scope":"attrs/name"}
+{"file":"lib/types.nix","line":850,"op":"str-empty","orig":"\"attribute set\"","repl":"\"\"","scope":"attrs/description"}
+{"file":"lib/types.nix","line":854,"op":"if-negate","orig":"length defs == 1","repl":"!(length defs == 1)","scope":"attrs/merge"}
+{"file":"lib/types.nix","line":854,"op":"eq","orig":"==","repl":"!=","scope":"attrs/merge"}
+{"file":"lib/types.nix","line":854,"op":"int+1","orig":"1","repl":"2","scope":"attrs/merge"}
+{"file":"lib/types.nix","line":854,"op":"int0","orig":"1","repl":"0","scope":"attrs/merge"}
+{"file":"lib/types.nix","line":854,"op":"update-swap","orig":"res // def.value","repl":"def.value // res","scope":"attrs/merge"}
+{"file":"lib/types.nix","line":854,"op":"update-lhs","orig":"res // def.value","repl":"(res)","scope":"attrs/merge"}
+{"file":"lib/types.nix","line":854,"op":"update-rhs","orig":"res // def.value","repl":"(def.value)","scope":"attrs/merge"}
+{"file":"lib/types.nix","line":861,"op":"str-empty","orig":"\"fileset\"","repl":"\"\"","scope":"fileset/name"}
+{"file":"lib/types.nix","line":863,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"fileset/descriptionClass"}
+{"file":"lib/types.nix","line":891,"op":"or","orig":"||","repl":"&&","scope":"package/merge"}
+{"file":"lib/types.nix","line":891,"op":"unary-drop","orig":"!hasContext res","repl":"(hasContext res)","scope":"package/merge"}
+{"file":"lib/types.nix","line":894,"op":"update-swap","orig":"package // { check = x: isDerivation x && hasAttr \"shellP...","repl":"{ check = x: isDerivation x && hasAttr \"shellPath\" x; } /...","scope":"shellPackage"}
+{"file":"lib/types.nix","line":894,"op":"update-lhs","orig":"package // { check = x: isDerivation x && hasAttr \"shellP...","repl":"(package)","scope":"shellPackage"}
+{"file":"lib/types.nix","line":894,"op":"update-rhs","orig":"package // { check = x: isDerivation x && hasAttr \"shellP...","repl":"({ check = x: isDerivation x && hasAttr \"shellPath\" x; })","scope":"shellPackage"}
+{"file":"lib/types.nix","line":895,"op":"and","orig":"&&","repl":"||","scope":"shellPackage/check"}
+{"file":"lib/types.nix","line":895,"op":"str-empty","orig":"\"shellPath\"","repl":"\"\"","scope":"shellPackage/check"}
+{"file":"lib/types.nix","line":902,"op":"str-empty","orig":"\"A Nixpkgs pkgs set can not be merged with another pkgs s...","repl":"\"\"","scope":"pkgs/message"}
+{"file":"lib/types.nix","line":904,"op":"str-empty","orig":"\"pkgs\"","repl":"\"\"","scope":"pkgs/name"}
+{"file":"lib/types.nix","line":905,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"pkgs/descriptionClass"}
+{"file":"lib/types.nix","line":906,"op":"str-empty","orig":"\"Nixpkgs package set\"","repl":"\"\"","scope":"pkgs/description"}
+{"file":"lib/types.nix","line":908,"op":"or-default","orig":"x._type or null","repl":"(null)","scope":"pkgs"}
+{"file":"lib/types.nix","line":908,"op":"or-drop","orig":"x._type or null","repl":"(x._type)","scope":"pkgs"}
+{"file":"lib/types.nix","line":908,"op":"eq","orig":"==","repl":"!=","scope":"pkgs"}
+{"file":"lib/types.nix","line":908,"op":"str-empty","orig":"\"pkgs\"","repl":"\"\"","scope":"pkgs"}
+{"file":"lib/types.nix","line":978,"op":"str-empty","orig":"\"path\"","repl":"\"\"","scope":"pathWith/name"}
+{"file":"lib/types.nix","line":989,"op":"str-empty","orig":"\"path\"","repl":"\"\"","scope":"pathWith/functor"}
+{"file":"lib/types.nix","line":1025,"op":"str-empty","orig":"\"listOf\"","repl":"\"\"","scope":"listOf/name"}
+{"file":"lib/types.nix","line":1048,"op":"concat-swap","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"[ \"[definition ${toString n}-entry ${toString m}]\" ] ++ loc","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1048,"op":"concat-lhs","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"(loc)","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1048,"op":"concat-rhs","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"([ \"[definition ${toString n}-entry ${toString m}]\" ])","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1048,"op":"list-empty","orig":"[ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"[ ]","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1048,"op":"str-empty","orig":"\"[definition ${toString n}-entry ${toString m}]\"","repl":"\"\"","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1061,"op":"or-default","orig":"x.optionalValue.value or x.mergedValue","repl":"(x.mergedValue)","scope":"listOf/merge/v2/value"}
+{"file":"lib/types.nix","line":1061,"op":"or-drop","orig":"x.optionalValue.value or x.mergedValue","repl":"(x.optionalValue.value)","scope":"listOf/merge/v2/value"}
+{"file":"lib/types.nix","line":1068,"op":"concat-swap","orig":"prefix ++ [ \"*\" ]","repl":"[ \"*\" ] ++ prefix","scope":"listOf/getSubOptions"}
+{"file":"lib/types.nix","line":1068,"op":"concat-lhs","orig":"prefix ++ [ \"*\" ]","repl":"(prefix)","scope":"listOf/getSubOptions"}
+{"file":"lib/types.nix","line":1068,"op":"concat-rhs","orig":"prefix ++ [ \"*\" ]","repl":"([ \"*\" ])","scope":"listOf/getSubOptions"}
+{"file":"lib/types.nix","line":1068,"op":"list-empty","orig":"[ \"*\" ]","repl":"[ ]","scope":"listOf/getSubOptions"}
+{"file":"lib/types.nix","line":1068,"op":"str-empty","orig":"\"*\"","repl":"\"\"","scope":"listOf/getSubOptions"}
+{"file":"lib/types.nix","line":1084,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"nonEmptyListOf/description"}
+{"file":"lib/types.nix","line":1142,"op":"str-empty","orig":"\"attrListOf\"","repl":"\"\"","scope":"attrListWith/name"}
+{"file":"lib/types.nix","line":1215,"op":"list-empty","orig":"[ { inherit file; value = raw; } ]","repl":"[ ]","scope":"attrListWith/merge/v2/extractItem"}
+{"file":"lib/types.nix","line":1245,"op":"or-default","orig":"acc.${item.key} or defaultOverridePriority","repl":"(defaultOverridePriority)","scope":"attrListWith/merge/v2/winningOverridePrio/prev"}
+{"file":"lib/types.nix","line":1247,"op":"lt","orig":"<","repl":"<=","scope":"attrListWith/merge/v2/winningOverridePrio"}
+{"file":"lib/types.nix","line":1248,"op":"update-swap","orig":"acc // { ${item.key} = item.overridePrio; }","repl":"{ ${item.key} = item.overridePrio; } // acc","scope":"attrListWith/merge/v2/winningOverridePrio"}
+{"file":"lib/types.nix","line":1248,"op":"update-rhs","orig":"acc // { ${item.key} = item.overridePrio; }","repl":"({ ${item.key} = item.overridePrio; })","scope":"attrListWith/merge/v2/winningOverridePrio"}
+{"file":"lib/types.nix","line":1272,"op":"or-default","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.mergedValue)","scope":"attrListWith/merge/v2/attrListValue/${e.key}"}
+{"file":"lib/types.nix","line":1272,"op":"or-drop","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.optionalValue.value)","scope":"attrListWith/merge/v2/attrListValue/${e.key}"}
+{"file":"lib/types.nix","line":1286,"op":"or-default","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.mergedValue)","scope":"attrListWith/merge/v2/valueMeta.definitions/value/${e.key}"}
+{"file":"lib/types.nix","line":1286,"op":"or-drop","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.optionalValue.value)","scope":"attrListWith/merge/v2/valueMeta.definitions/value/${e.key}"}
+{"file":"lib/types.nix","line":1292,"op":"if-negate","orig":"asAttrs","repl":"!(asAttrs)","scope":"attrListWith/emptyValue/value"}
+{"file":"lib/types.nix","line":1294,"op":"concat-swap","orig":"prefix ++ [ \"*\" ]","repl":"[ \"*\" ] ++ prefix","scope":"attrListWith/getSubOptions"}
+{"file":"lib/types.nix","line":1294,"op":"concat-lhs","orig":"prefix ++ [ \"*\" ]","repl":"(prefix)","scope":"attrListWith/getSubOptions"}
+{"file":"lib/types.nix","line":1294,"op":"concat-rhs","orig":"prefix ++ [ \"*\" ]","repl":"([ \"*\" ])","scope":"attrListWith/getSubOptions"}
+{"file":"lib/types.nix","line":1294,"op":"list-empty","orig":"[ \"*\" ]","repl":"[ ]","scope":"attrListWith/getSubOptions"}
+{"file":"lib/types.nix","line":1294,"op":"str-empty","orig":"\"*\"","repl":"\"\"","scope":"attrListWith/getSubOptions"}
+{"file":"lib/types.nix","line":1450,"op":"str-empty","orig":"\"name\"","repl":"\"\"","scope":"attrsWith/binOp/placeholder"}
+{"file":"lib/types.nix","line":1468,"op":"if-negate","orig":"lazy","repl":"!(lazy)","scope":"attrsWith/name"}
+{"file":"lib/types.nix","line":1498,"op":"or-default","orig":"elemType.emptyValue.value or v.mergedValue","repl":"(v.mergedValue)","scope":"attrsWith/merge/v2/value"}
+{"file":"lib/types.nix","line":1531,"op":"update-lhs","orig":"lib.types.attrsOf elemType // { name = \"loaOf\"; deprecati...","repl":"(lib.types.attrsOf elemType)","scope":"loaOf"}
+{"file":"lib/types.nix","line":1533,"op":"str-empty","orig":"\"loaOf\"","repl":"\"\"","scope":"loaOf/name"}
+{"file":"lib/types.nix","line":1535,"op":"strcat-lhs","orig":"\"Mixing lists with attribute values is no longer\" + \" pos...","repl":"(\"Mixing lists with attribute values is no longer\")","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1535,"op":"strcat-rhs","orig":"\"Mixing lists with attribute values is no longer\" + \" pos...","repl":"(\" possible; please use `types.attrsOf` instead. See\")","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1535,"op":"str-empty","orig":"\"Mixing lists with attribute values is no longer\"","repl":"\"\"","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1536,"op":"add","orig":"+","repl":"-","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1536,"op":"str-empty","orig":"\" possible; please use `types.attrsOf` instead. See\"","repl":"\"\"","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1537,"op":"add","orig":"+","repl":"-","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1537,"op":"str-empty","orig":"\" https://github.com/NixOS/nixpkgs/issues/1800 for the mo...","repl":"\"\"","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1599,"op":"str-empty","orig":"\"while checking that attrTag tag ${lib.strings.escapeNixI...","repl":"\"\"","scope":"attrTag/tags"}
+{"file":"lib/types.nix","line":1601,"op":"or-drop","orig":"opt._type or null","repl":"(opt._type)","scope":"attrTag/tags"}
+{"file":"lib/types.nix","line":1607,"op":"str-empty","orig":"\"was of type ${lib.strings.escapeNixString opt._type}.\"","repl":"\"\"","scope":"attrTag/tags"}
+{"file":"lib/types.nix","line":1609,"op":"str-empty","orig":"\"was not.\"","repl":"\"\"","scope":"attrTag/tags"}
+{"file":"lib/types.nix","line":1634,"op":"str-empty","orig":"\"attrTag\"","repl":"\"\"","scope":"attrTag/name"}
+{"file":"lib/types.nix","line":1636,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"attrTag/descriptionClass"}
+{"file":"lib/types.nix","line":1648,"op":"str-empty","orig":"\"The option `${showOption loc}` is defined both as `${cho...","repl":"\"\"","scope":"attrTag/merge/checkedValueDefs"}
+{"file":"lib/types.nix","line":1661,"op":"str-empty","orig":"\"The option `${showOption loc}` is defined as ${lib.strin...","repl":"\"\"","scope":"attrTag/merge"}
+{"file":"lib/types.nix","line":1684,"op":"str-empty","orig":"\"attrTag\"","repl":"\"\"","scope":"attrTag/functor"}
+{"file":"lib/types.nix","line":1692,"op":"str-empty","orig":"\"<attrTag {...}>\"","repl":"\"\"","scope":"attrTag/functor/binOp/wrapOptionDecl/_file"}
+{"file":"lib/types.nix","line":1706,"op":"list-empty","orig":"[ tagName ]","repl":"[ ]","scope":"attrTag/functor/binOp/tags"}
+{"file":"lib/types.nix","line":1713,"op":"concat-swap","orig":"a.tags.${tagName}.declarations ++ bOpt.declarations","repl":"bOpt.declarations ++ a.tags.${tagName}.declarations","scope":"attrTag/functor/binOp/tags/declarations"}
+{"file":"lib/types.nix","line":1726,"op":"str-empty","orig":"\"luaInline\"","repl":"\"\"","scope":"luaInline/name"}
+{"file":"lib/types.nix","line":1727,"op":"str-empty","orig":"\"inline lua\"","repl":"\"\"","scope":"luaInline/description"}
+{"file":"lib/types.nix","line":1728,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"luaInline/descriptionClass"}
+{"file":"lib/types.nix","line":1729,"op":"or-default","orig":"x._type or null","repl":"(null)","scope":"luaInline/check"}
+{"file":"lib/types.nix","line":1729,"op":"or-drop","orig":"x._type or null","repl":"(x._type)","scope":"luaInline/check"}
+{"file":"lib/types.nix","line":1729,"op":"eq","orig":"==","repl":"!=","scope":"luaInline/check"}
+{"file":"lib/types.nix","line":1729,"op":"str-empty","orig":"\"lua-inline\"","repl":"\"\"","scope":"luaInline/check"}
+{"file":"lib/types.nix","line":1752,"op":"str-empty","orig":"\"unique\"","repl":"\"\"","scope":"unique/name"}
+{"file":"lib/types.nix","line":1762,"op":"update-lhs","orig":"elemTypeFunctor name { elemType = type; } // { type = pay...","repl":"(elemTypeFunctor name { elemType = type; })","scope":"unique/functor"}
+{"file":"lib/types.nix","line":1779,"op":"str-empty","orig":"\"nullOr\"","repl":"\"\"","scope":"nullOr/name"}
+{"file":"lib/types.nix","line":1785,"op":"eq","orig":"==","repl":"!=","scope":"nullOr/check/__functor"}
+{"file":"lib/types.nix","line":1785,"op":"or","orig":"||","repl":"&&","scope":"nullOr/check/__functor"}
+{"file":"lib/types.nix","line":1794,"op":"or-default","orig":"headError.causedByMixedNulls or false","repl":"(false)","scope":"nullOr/merge/__functor"}
+{"file":"lib/types.nix","line":1811,"op":"int0","orig":"1","repl":"0","scope":"nullOr/merge/v2/headError"}
+{"file":"lib/types.nix","line":1811,"op":"or","orig":"||","repl":"&&","scope":"nullOr/merge/v2/headError"}
+{"file":"lib/types.nix","line":1811,"op":"eq","orig":"==","repl":"!=","scope":"nullOr/merge/v2/headError"}
+{"file":"lib/types.nix","line":1816,"op":"true","orig":"true","repl":"false","scope":"nullOr/merge/v2/headError/causedByMixedNulls"}
+{"file":"lib/types.nix","line":1828,"op":"update-lhs","orig":"(elemTypeFunctor name { inherit elemType; }) // { type = ...","repl":"((elemTypeFunctor name { inherit elemType; }))","scope":"nullOr/functor"}
+{"file":"lib/types.nix","line":1828,"op":"update-rhs","orig":"(elemTypeFunctor name { inherit elemType; }) // { type = ...","repl":"({ type = payload: lib.types.nullOr payload.elemType; })","scope":"nullOr/functor"}
+{"file":"lib/types.nix","line":1837,"op":"str-empty","orig":"\"functionTo\"","repl":"\"\"","scope":"functionTo/name"}
+{"file":"lib/types.nix","line":1858,"op":"str-empty","orig":"\"functionTo\"","repl":"\"\"","scope":"functionTo/functor"}
+{"file":"lib/types.nix","line":2015,"op":"true","orig":"true","repl":"false","scope":"submodule/shorthandOnlyDefinesConfig"}
+{"file":"lib/types.nix","line":2047,"op":"str-empty","orig":"\"deferredModule\"","repl":"\"\"","scope":"deferredModuleWith/name"}
+{"file":"lib/types.nix","line":2048,"op":"str-empty","orig":"\"module\"","repl":"\"\"","scope":"deferredModuleWith/description"}
+{"file":"lib/types.nix","line":2049,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"deferredModuleWith/descriptionClass"}
+{"file":"lib/types.nix","line":2065,"op":"update-swap","orig":"attrs // { staticModules = m; }","repl":"{ staticModules = m; } // attrs","scope":"deferredModuleWith/substSubModules"}
+{"file":"lib/types.nix","line":2065,"op":"update-lhs","orig":"attrs // { staticModules = m; }","repl":"(attrs)","scope":"deferredModuleWith/substSubModules"}
+{"file":"lib/types.nix","line":2065,"op":"update-rhs","orig":"attrs // { staticModules = m; }","repl":"({ staticModules = m; })","scope":"deferredModuleWith/substSubModules"}
+{"file":"lib/types.nix","line":2070,"op":"update-lhs","orig":"defaultFunctor \"deferredModuleWith\" // { type = lib.types...","repl":"(defaultFunctor \"deferredModuleWith\")","scope":"deferredModuleWith/functor"}
+{"file":"lib/types.nix","line":2070,"op":"str-empty","orig":"\"deferredModuleWith\"","repl":"\"\"","scope":"deferredModuleWith/functor"}
+{"file":"lib/types.nix","line":2076,"op":"concat-swap","orig":"lhs.staticModules ++ rhs.staticModules","repl":"rhs.staticModules ++ lhs.staticModules","scope":"deferredModuleWith/functor/binOp/staticModules"}
+{"file":"lib/types.nix","line":2076,"op":"concat-lhs","orig":"lhs.staticModules ++ rhs.staticModules","repl":"(lhs.staticModules)","scope":"deferredModuleWith/functor/binOp/staticModules"}
+{"file":"lib/types.nix","line":2076,"op":"concat-rhs","orig":"lhs.staticModules ++ rhs.staticModules","repl":"(rhs.staticModules)","scope":"deferredModuleWith/functor/binOp/staticModules"}
+{"file":"lib/types.nix","line":2097,"op":"str-empty","orig":"\"optionDeclaration\"","repl":"\"\"","scope":"optionDeclaration/name"}
+{"file":"lib/types.nix","line":2099,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"optionDeclaration/descriptionClass"}
+{"file":"lib/types.nix","line":2110,"op":"str-empty","orig":"\"optionType\"","repl":"\"\"","scope":"optionType/name"}
+{"file":"lib/types.nix","line":2111,"op":"str-empty","orig":"\"optionType\"","repl":"\"\"","scope":"optionType/description"}
+{"file":"lib/types.nix","line":2112,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"optionType/descriptionClass"}
+{"file":"lib/types.nix","line":2185,"op":"list-empty","orig":"[ { # This is a work-around for the fact that some sub-mo...","repl":"[ ]","scope":"submoduleWith/defaultModules"}
+{"file":"lib/types.nix","line":2202,"op":"str-empty","orig":"\"‹name›\"","repl":"\"\"","scope":"submoduleWith/defaultModules/_module.args.name"}
+{"file":"lib/types.nix","line":2236,"op":"concat-swap","orig":"defaultModules ++ modules","repl":"modules ++ defaultModules","scope":"submoduleWith/base/modules"}
+{"file":"lib/types.nix","line":2236,"op":"concat-rhs","orig":"defaultModules ++ modules","repl":"(modules)","scope":"submoduleWith/base/modules"}
+{"file":"lib/types.nix","line":2253,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/description"}
+{"file":"lib/types.nix","line":2253,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"submoduleWith/description"}
+{"file":"lib/types.nix","line":2267,"op":"concat-swap","orig":"[ { _module.args.name = last loc; } ] ++ allModules defs","repl":"allModules defs ++ [ { _module.args.name = last loc; } ]","scope":"submoduleWith/merge/v2/configuration/modules"}
+{"file":"lib/types.nix","line":2267,"op":"concat-rhs","orig":"[ { _module.args.name = last loc; } ] ++ allModules defs","repl":"(allModules defs)","scope":"submoduleWith/merge/v2/configuration/modules"}
+{"file":"lib/types.nix","line":2267,"op":"list-empty","orig":"[ { _module.args.name = last loc; } ]","repl":"[ ]","scope":"submoduleWith/merge/v2/configuration/modules"}
+{"file":"lib/types.nix","line":2309,"op":"neq","orig":"!=","repl":"==","scope":"submoduleWith/nestedTypes"}
+{"file":"lib/types.nix","line":2327,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2328,"op":"or-default","orig":"rhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2328,"op":"or-drop","orig":"rhs.class or null","repl":"(rhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2329,"op":"or-drop","orig":"rhs.class or null","repl":"(rhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2330,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2330,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2331,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2331,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2332,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2332,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2335,"op":"concat-swap","orig":"lhs.modules ++ rhs.modules","repl":"rhs.modules ++ lhs.modules","scope":"submoduleWith/functor/binOp/modules"}
+{"file":"lib/types.nix","line":2335,"op":"concat-lhs","orig":"lhs.modules ++ rhs.modules","repl":"(lhs.modules)","scope":"submoduleWith/functor/binOp/modules"}
+{"file":"lib/types.nix","line":2335,"op":"concat-rhs","orig":"lhs.modules ++ rhs.modules","repl":"(rhs.modules)","scope":"submoduleWith/functor/binOp/modules"}
+{"file":"lib/types.nix","line":2341,"op":"update-swap","orig":"lhs.specialArgs // rhs.specialArgs","repl":"rhs.specialArgs // lhs.specialArgs","scope":"submoduleWith/functor/binOp/specialArgs"}
+{"file":"lib/types.nix","line":2341,"op":"update-lhs","orig":"lhs.specialArgs // rhs.specialArgs","repl":"(lhs.specialArgs)","scope":"submoduleWith/functor/binOp/specialArgs"}
+{"file":"lib/types.nix","line":2341,"op":"update-rhs","orig":"lhs.specialArgs // rhs.specialArgs","repl":"(rhs.specialArgs)","scope":"submoduleWith/functor/binOp/specialArgs"}
+{"file":"lib/types.nix","line":2343,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with t...","repl":"\"\"","scope":"submoduleWith/functor/binOp/specialArgs"}
+{"file":"lib/types.nix","line":2347,"op":"if-negate","orig":"rhs.shorthandOnlyDefinesConfig == null","repl":"!(rhs.shorthandOnlyDefinesConfig == null)","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
+{"file":"lib/types.nix","line":2347,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
+{"file":"lib/types.nix","line":2352,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with c...","repl":"\"\"","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
+{"file":"lib/types.nix","line":2354,"op":"if-negate","orig":"lhs.description == null","repl":"!(lhs.description == null)","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2354,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2356,"op":"if-negate","orig":"rhs.description == null","repl":"!(rhs.description == null)","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2356,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2358,"op":"if-negate","orig":"lhs.description == rhs.description","repl":"!(lhs.description == rhs.description)","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2358,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2361,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with c...","repl":"\"\"","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2391,"op":"str-empty","orig":"\"enum\"","repl":"\"\"","scope":"enum/name"}
+{"file":"lib/types.nix","line":2409,"op":"concat-swap","orig":"a.values ++ b.values","repl":"b.values ++ a.values","scope":"enum/functor/binOp/values"}
+{"file":"lib/types.nix","line":2461,"op":"false","orig":"false","repl":"true","scope":"toml/nullable"}
+{"file":"lib/types.nix","line":2479,"op":"str-empty","orig":"\"either\"","repl":"\"\"","scope":"either/name"}
+{"file":"lib/types.nix","line":2481,"op":"or-drop","orig":"t1.descriptionClass or null","repl":"(t1.descriptionClass)","scope":"either/description"}
+{"file":"lib/types.nix","line":2484,"op":"eq","orig":"==","repl":"!=","scope":"either/description"}
+{"file":"lib/types.nix","line":2484,"op":"str-empty","orig":"\"conjunction\"","repl":"\"\"","scope":"either/description"}
+{"file":"lib/types.nix","line":2494,"op":"or","orig":"||","repl":"&&","scope":"either/check/__functor"}
+{"file":"lib/types.nix","line":2534,"op":"str-empty","orig":"\"The option `${showOption loc}` is neither a value of typ...","repl":"\"\"","scope":"either/merge/v2/checkedAndMerged/headError/message"}
+{"file":"lib/types.nix","line":2550,"op":"int+1","orig":"1","repl":"2","scope":"either/typeMerge/mt2"}
+{"file":"lib/types.nix","line":2550,"op":"int0","orig":"1","repl":"0","scope":"either/typeMerge/mt2"}
+{"file":"lib/types.nix","line":2552,"op":"if-negate","orig":"(name == f'.name) && (mt1 != null) && (mt2 != null)","repl":"!((name == f'.name) && (mt1 != null) && (mt2 != null))","scope":"either/typeMerge"}
+{"file":"lib/types.nix","line":2552,"op":"eq","orig":"==","repl":"!=","scope":"either/typeMerge"}
+{"file":"lib/types.nix","line":2552,"op":"and","orig":"&&","repl":"||","scope":"either/typeMerge"}
+{"file":"lib/types.nix","line":2552,"op":"neq","orig":"!=","repl":"==","scope":"either/typeMerge"}
+{"file":"lib/types.nix","line":2552,"op":"and","orig":"&&","repl":"||","scope":"either/typeMerge"}
+{"file":"lib/types.nix","line":2552,"op":"neq","orig":"!=","repl":"==","scope":"either/typeMerge"}
+{"file":"lib/types.nix","line":2554,"op":"list-empty","orig":"[ t1 t2 ]","repl":"[ ]","scope":"either/functor/elemType"}
+{"file":"lib/types.nix","line":2580,"op":"str-empty","orig":"\"types.oneOf needs to get at least one type in its argument\"","repl":"\"\"","scope":"oneOf/head'"}
+{"file":"lib/types.nix","line":2596,"op":"str-empty","orig":"\"coercedTo: coercedType must not have submodules (it’s a ...","repl":"\"\"","scope":"coercedTo"}
+{"file":"lib/types.nix","line":2598,"op":"str-empty","orig":"\"coercedTo\"","repl":"\"\"","scope":"coercedTo/name"}
+{"file":"lib/types.nix","line":2624,"op":"list-empty","orig":"[ def ]","repl":"[ ]","scope":"coercedTo/merge/v2/finalDefs/value/merged/defs"}
+{"file":"lib/types.nix","line":2628,"op":"if-negate","orig":"merged.headError == null","repl":"!(merged.headError == null)","scope":"coercedTo/merge/v2/finalDefs/value"}
+{"file":"lib/types.nix","line":2628,"op":"eq","orig":"==","repl":"!=","scope":"coercedTo/merge/v2/finalDefs/value"}
+{"file":"lib/types.nix","line":2688,"op":"and","orig":"&&","repl":"||","scope":"addCheck/check/__functor"}
+{"file":"lib/types.nix","line":2752,"op":"and","orig":"&&","repl":"||","scope":"mergeTypes"}
+{"file":"lib/types.nix","line":2756,"op":"str-empty","orig":"\"Cannot merge types\"","repl":"\"\"","scope":"mergeTypes/error"}
+{"file":"lib/modules.nix","line":81,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"showRawDecls"}
+{"file":"lib/modules.nix","line":82,"op":"lt","orig":"<","repl":"<=","scope":"showRawDecls"}
+{"file":"lib/modules.nix","line":111,"op":"true","orig":"true","repl":"false","scope":"evalModules"}
+{"file":"lib/modules.nix","line":117,"op":"str-empty","orig":"\"The args argument to evalModules is deprecated. Please s...","repl":"\"\"","scope":"evalModules/withWarnings"}
+{"file":"lib/modules.nix","line":120,"op":"str-empty","orig":"\"The check argument to evalModules is deprecated. Please ...","repl":"\"\"","scope":"evalModules/withWarnings"}
+{"file":"lib/modules.nix","line":134,"op":"concat-swap","orig":"modules ++ legacyModules","repl":"legacyModules ++ modules","scope":"evalModules/regularModules"}
+{"file":"lib/modules.nix","line":134,"op":"concat-lhs","orig":"modules ++ legacyModules","repl":"(modules)","scope":"evalModules/regularModules"}
+{"file":"lib/modules.nix","line":170,"op":"str-empty","orig":"'' Additional arguments passed to each module in addition...","repl":"\"\"","scope":"evalModules/internalModule/options/_module.args/description"}
+{"file":"lib/modules.nix","line":221,"op":"str-empty","orig":"\"Whether to check whether all option definitions have mat...","repl":"\"\"","scope":"evalModules/internalModule/options/_module.check/description"}
+{"file":"lib/modules.nix","line":228,"op":"str-empty","orig":"'' If set, merge all definitions that don't have an assoc...","repl":"\"\"","scope":"evalModules/internalModule/options/_module.freeformType/description"}
+{"file":"lib/modules.nix","line":241,"op":"true","orig":"true","repl":"false","scope":"evalModules/internalModule/options/_module.specialArgs/readOnly"}
+{"file":"lib/modules.nix","line":243,"op":"str-empty","orig":"'' Externally provided module arguments that can't be mod...","repl":"\"\"","scope":"evalModules/internalModule/options/_module.specialArgs/description"}
+{"file":"lib/modules.nix","line":264,"op":"or-drop","orig":"specialArgs.modulesPath or \"\"","repl":"(specialArgs.modulesPath)","scope":"evalModules/doCollect"}
+{"file":"lib/modules.nix","line":331,"op":"lt","orig":"<","repl":"<=","scope":"evalModules/checkUnmatched/baseMsg/suggestions"}
+{"file":"lib/modules.nix","line":331,"op":"int+1","orig":"100","repl":"101","scope":"evalModules/checkUnmatched/baseMsg/suggestions"}
+{"file":"lib/modules.nix","line":334,"op":"int+1","orig":"3","repl":"4","scope":"evalModules/checkUnmatched/baseMsg/suggestions"}
+{"file":"lib/modules.nix","line":339,"op":"int+1","orig":"2","repl":"3","scope":"evalModules/checkUnmatched/baseMsg/suggestions"}
+{"file":"lib/modules.nix","line":341,"op":"int+1","orig":"3","repl":"4","scope":"evalModules/checkUnmatched/baseMsg/suggestions"}
+{"file":"lib/modules.nix","line":395,"op":"concat-swap","orig":"regularModules ++ modules","repl":"modules ++ regularModules","scope":"evalModules/extendModules/modules"}
+{"file":"lib/modules.nix","line":396,"op":"update-swap","orig":"evalModulesArgs.specialArgs or { } // specialArgs","repl":"specialArgs // evalModulesArgs.specialArgs or { }","scope":"evalModules/extendModules/specialArgs"}
+{"file":"lib/modules.nix","line":396,"op":"update-lhs","orig":"evalModulesArgs.specialArgs or { } // specialArgs","repl":"(evalModulesArgs.specialArgs or { })","scope":"evalModules/extendModules/specialArgs"}
+{"file":"lib/modules.nix","line":396,"op":"or-drop","orig":"evalModulesArgs.specialArgs or { }","repl":"(evalModulesArgs.specialArgs)","scope":"evalModules/extendModules/specialArgs"}
+{"file":"lib/modules.nix","line":397,"op":"or-default","orig":"evalModulesArgs.prefix or [ ]","repl":"([ ])","scope":"evalModules/extendModules/prefix"}
+{"file":"lib/modules.nix","line":436,"op":"str-empty","orig":"\"override\"","repl":"\"\"","scope":"collectModules/loadModule"}
+{"file":"lib/modules.nix","line":452,"op":"list-empty","orig":"[ { file = fallbackFile; value = m; } ]","repl":"[ ]","scope":"collectModules/loadModule/defs"}
+{"file":"lib/modules.nix","line":459,"op":"str-empty","orig":"\"Module imports can't be nested lists. Perhaps you meant ...","repl":"\"\"","scope":"collectModules/loadModule"}
+{"file":"lib/modules.nix","line":473,"op":"or-drop","orig":"m._file or m.key","repl":"(m._file)","scope":"collectModules/throwClassMismatch"}
+{"file":"lib/modules.nix","line":493,"op":"neq","orig":"!=","repl":"==","scope":"collectModules/isDisabled/moduleKey"}
+{"file":"lib/modules.nix","line":494,"op":"str-empty","orig":"\"Module `${file}` contains a disabledModules item that is...","repl":"\"\"","scope":"collectModules/isDisabled/moduleKey"}
+{"file":"lib/modules.nix","line":504,"op":"str-empty","orig":"\"Each disabledModules item must be a path, string, or a a...","repl":"\"\"","scope":"collectModules/isDisabled/moduleKey"}
+{"file":"lib/modules.nix","line":717,"op":"str-empty","orig":"\"disabledModules\"","repl":"\"\"","scope":"unifyModuleSyntax'/attrsToRemove"}
+{"file":"lib/modules.nix","line":721,"op":"str-empty","orig":"\"meta\"","repl":"\"\"","scope":"unifyModuleSyntax'/attrsToRemove"}
+{"file":"lib/modules.nix","line":727,"op":"str-empty","orig":"\"key\"","repl":"\"\"","scope":"unifyModuleSyntax'/shorthandAttrsToRemove"}
+{"file":"lib/modules.nix","line":729,"op":"str-empty","orig":"\"require\"","repl":"\"\"","scope":"unifyModuleSyntax'/shorthandAttrsToRemove"}
+{"file":"lib/modules.nix","line":739,"op":"list-empty","orig":"[ config { meta = m.meta; } ]","repl":"[ ]","scope":"unifyModuleSyntax'/addMeta"}
+{"file":"lib/modules.nix","line":760,"op":"str-empty","orig":"\"Module `${key}' has an unsupported attribute `${head (at...","repl":"\"\"","scope":"unifyModuleSyntax'"}
+{"file":"lib/modules.nix","line":766,"op":"or-default","orig":"m.disabledModules or [ ]","repl":"([ ])","scope":"unifyModuleSyntax'/disabledModules"}
+{"file":"lib/modules.nix","line":770,"op":"has-negate","orig":"m ? meta","repl":"(!(m ? meta))","scope":"unifyModuleSyntax'/config"}
+{"file":"lib/modules.nix","line":782,"op":"or-default","orig":"m._class or null","repl":"(null)","scope":"unifyModuleSyntax'/_class"}
+{"file":"lib/modules.nix","line":785,"op":"concat-swap","orig":"m.require or [ ] ++ m.imports or [ ]","repl":"m.imports or [ ] ++ m.require or [ ]","scope":"unifyModuleSyntax'/imports"}
+{"file":"lib/modules.nix","line":785,"op":"concat-rhs","orig":"m.require or [ ] ++ m.imports or [ ]","repl":"(m.imports or [ ])","scope":"unifyModuleSyntax'/imports"}
+{"file":"lib/modules.nix","line":785,"op":"or-default","orig":"m.require or [ ]","repl":"([ ])","scope":"unifyModuleSyntax'/imports"}
+{"file":"lib/modules.nix","line":796,"op":"if-negate","orig":"isFunction f","repl":"!(isFunction f)","scope":"applyModuleArgsIfFunction"}
+{"file":"lib/modules.nix","line":823,"op":"str-empty","orig":"\"noting that argument `${name}` is not externally provide...","repl":"\"\"","scope":"applyModuleArgs"}
+{"file":"lib/modules.nix","line":921,"op":"int0","orig":"1","repl":"0","scope":"mergeModules'/resultsByName"}
+{"file":"lib/modules.nix","line":921,"op":"or-default","orig":"(head decls).options._type or null","repl":"(null)","scope":"mergeModules'/resultsByName"}
+{"file":"lib/modules.nix","line":921,"op":"str-empty","orig":"\"option\"","repl":"\"\"","scope":"mergeModules'/resultsByName"}
+{"file":"lib/modules.nix","line":965,"op":"int0","orig":"1","repl":"0","scope":"mergeModules'/resultsByName"}
+{"file":"lib/modules.nix","line":1015,"op":"str-empty","orig":"'' An option declaration for `${concatStringsSep \".\" pref...","repl":"\"\"","scope":"mergeModules'/resultsByName"}
+{"file":"lib/modules.nix","line":1016,"op":"str-empty","orig":"\".\"","repl":"\"\"","scope":"mergeModules'/resultsByName"}
+{"file":"lib/modules.nix","line":1067,"op":"or-default","orig":"v.unmatchedDefns or [ ]","repl":"([ ])","scope":"mergeModules'/unmatchedDefns"}
+{"file":"lib/modules.nix","line":1069,"op":"update-swap","orig":"def // { prefix = [ name ]; }","repl":"{ prefix = [ name ]; } // def","scope":"mergeModules'/unmatchedDefns"}
+{"file":"lib/modules.nix","line":1084,"op":"eq","orig":"==","repl":"!=","scope":"throwDeclarationTypeError/paragraphs"}
+{"file":"lib/modules.nix","line":1084,"op":"str-empty","orig":"\"option-type\"","repl":"\"\"","scope":"throwDeclarationTypeError/paragraphs"}
+{"file":"lib/modules.nix","line":1084,"op":"str-empty","orig":"'' When declaring an option, you must wrap the type in a ...","repl":"\"\"","scope":"throwDeclarationTypeError/paragraphs"}
+{"file":"lib/modules.nix","line":1098,"op":"gt","orig":">","repl":">=","scope":"throwDeclarationTypeError/comment"}
+{"file":"lib/modules.nix","line":1098,"op":"int+1","orig":"1","repl":"2","scope":"throwDeclarationTypeError/comment"}
+{"file":"lib/modules.nix","line":1098,"op":"int0","orig":"1","repl":"0","scope":"throwDeclarationTypeError/comment"}
+{"file":"lib/modules.nix","line":1098,"op":"str-empty","orig":"\"\\n # ${showOption loc}\"","repl":"\"\"","scope":"throwDeclarationTypeError/comment"}
+{"file":"lib/modules.nix","line":1100,"op":"str-empty","orig":"\"\\n\\n\"","repl":"\"\"","scope":"throwDeclarationTypeError"}
+{"file":"lib/modules.nix","line":1159,"op":"has-negate","orig":"res ? example","repl":"(!(res ? example))","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1159,"op":"and","orig":"&&","repl":"||","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1159,"op":"has-negate","orig":"options ? example","repl":"(!(options ? example))","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1160,"op":"or","orig":"||","repl":"&&","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1160,"op":"has-negate","orig":"res ? description","repl":"(!(res ? description))","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1160,"op":"and","orig":"&&","repl":"||","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1160,"op":"has-negate","orig":"options ? description","repl":"(!(options ? description))","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1161,"op":"or","orig":"||","repl":"&&","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1161,"op":"has-negate","orig":"res ? apply","repl":"(!(res ? apply))","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1161,"op":"and","orig":"&&","repl":"||","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1161,"op":"has-negate","orig":"options ? apply","repl":"(!(options ? apply))","scope":"mergeOptionDecls"}
+{"file":"lib/modules.nix","line":1170,"op":"concat-swap","orig":"res.declarations ++ [ _file ]","repl":"[ _file ] ++ res.declarations","scope":"mergeOptionDecls/declarations"}
+{"file":"lib/modules.nix","line":1180,"op":"list-empty","orig":"[ { file = _file; line = null; column = null; } ]","repl":"[ ]","scope":"mergeOptionDecls/declarationPositions"}
+{"file":"lib/modules.nix","line":1189,"op":"or-drop","orig":"options.type.getSubModules or null","repl":"(options.type.getSubModules)","scope":"mergeOptionDecls/options"}
+{"file":"lib/modules.nix","line":1233,"op":"or-default","orig":"options.readOnly or false","repl":"(false)","scope":"evalSingleOptionDecl/res"}
+{"file":"lib/modules.nix","line":1233,"op":"gt","orig":">","repl":">=","scope":"evalSingleOptionDecl/res"}
+{"file":"lib/modules.nix","line":1233,"op":"int+1","orig":"1","repl":"2","scope":"evalSingleOptionDecl/res"}
+{"file":"lib/modules.nix","line":1233,"op":"int0","orig":"1","repl":"0","scope":"evalSingleOptionDecl/res"}
+{"file":"lib/modules.nix","line":1254,"op":"str-empty","orig":"\"while evaluating the option `${showOption loc}':\"","repl":"\"\"","scope":"evalSingleOptionDecl/opt/value"}
+{"file":"lib/modules.nix","line":1267,"op":"str-empty","orig":"\"The type `types.${type.name}' of option `${showOption lo...","repl":"\"\"","scope":"evalSingleOptionDecl"}
+{"file":"lib/modules.nix","line":1307,"op":"or-default","orig":"opt.readOnly or false","repl":"(false)","scope":"evalOptionValue/res"}
+{"file":"lib/modules.nix","line":1307,"op":"gt","orig":">","repl":">=","scope":"evalOptionValue/res"}
+{"file":"lib/modules.nix","line":1307,"op":"int+1","orig":"1","repl":"2","scope":"evalOptionValue/res"}
+{"file":"lib/modules.nix","line":1307,"op":"int0","orig":"1","repl":"0","scope":"evalOptionValue/res"}
+{"file":"lib/modules.nix","line":1314,"op":"str-empty","orig":"\"The type `types.${opt.type.name}' of option `${showOptio...","repl":"\"\"","scope":"evalOptionValue"}
+{"file":"lib/modules.nix","line":1319,"op":"str-empty","orig":"\"while evaluating the option `${showOption loc}':\"","repl":"\"\"","scope":"evalOptionValue/value"}
+{"file":"lib/modules.nix","line":1341,"op":"update-lhs","orig":"def // { value = (mergeDefinitions loc type [ def ]).merg...","repl":"(def)","scope":"throwReadOnly/separateDefs"}
+{"file":"lib/modules.nix","line":1343,"op":"list-empty","orig":"[ def ]","repl":"[ ]","scope":"throwReadOnly/separateDefs/value"}
+{"file":"lib/modules.nix","line":1347,"op":"str-empty","orig":"\"The option `${showOption loc}' is read-only, but it's se...","repl":"\"\"","scope":"throwReadOnly"}
+{"file":"lib/modules.nix","line":1381,"op":"str-empty","orig":"\"while evaluating definitions from `${(head defs).file}':\"","repl":"\"\"","scope":"mergeDefinitions/defsFinal'"}
+{"file":"lib/modules.nix","line":1433,"op":"or-drop","orig":"checkedAndMerged.headError or null","repl":"(checkedAndMerged.headError)","scope":"mergeDefinitions/mergedValue"}
+{"file":"lib/modules.nix","line":1474,"op":"update-lhs","orig":"r // { valueMeta = r.valueMeta // { _internal = { inherit...","repl":"(r)","scope":"mergeDefinitions/checkedAndMerged"}
+{"file":"lib/modules.nix","line":1476,"op":"update-swap","orig":"r.valueMeta // { _internal = { inherit type; }; }","repl":"{ _internal = { inherit type; }; } // r.valueMeta","scope":"mergeDefinitions/checkedAndMerged/valueMeta"}
+{"file":"lib/modules.nix","line":1476,"op":"update-lhs","orig":"r.valueMeta // { _internal = { inherit type; }; }","repl":"(r.valueMeta)","scope":"mergeDefinitions/checkedAndMerged/valueMeta"}
+{"file":"lib/modules.nix","line":1526,"op":"if-negate","orig":"isAttrs val","repl":"!(isAttrs val)","scope":"pushDownProperties/pushDownContent"}
+{"file":"lib/modules.nix","line":1552,"op":"list-empty","orig":"[ cfg ]","repl":"[ ]","scope":"pushDownProperties"}
+{"file":"lib/modules.nix","line":1582,"op":"str-empty","orig":"\"‘mkIf’ called with a non-Boolean condition\"","repl":"\"\"","scope":"dischargeProperties"}
+{"file":"lib/modules.nix","line":1627,"op":"int0","orig":"1","repl":"0","scope":"filterOverrides'"}
+{"file":"lib/modules.nix","line":1634,"op":"int+1","orig":"9999","repl":"10000","scope":"filterOverrides'/highestPrio"}
+{"file":"lib/modules.nix","line":1666,"op":"lt","orig":"<","repl":"<=","scope":"sortProperties/compare"}
+{"file":"lib/modules.nix","line":1666,"op":"or-drop","orig":"b.priority or defaultOrderPriority","repl":"(b.priority)","scope":"sortProperties/compare"}
+{"file":"lib/modules.nix","line":1677,"op":"or-drop","orig":"opt.type.getSubModules or null","repl":"(opt.type.getSubModules)","scope":"fixupOptionType"}
+{"file":"lib/modules.nix","line":1677,"op":"or-drop","orig":"opt.options or [ ]","repl":"(opt.options)","scope":"fixupOptionType"}
+{"file":"lib/modules.nix","line":1678,"op":"update-swap","orig":"opt // { type = types.unspecified; }","repl":"{ type = types.unspecified; } // opt","scope":"fixupOptionType"}
+{"file":"lib/modules.nix","line":1678,"op":"update-lhs","orig":"opt // { type = types.unspecified; }","repl":"(opt)","scope":"fixupOptionType"}
+{"file":"lib/modules.nix","line":1678,"op":"update-rhs","orig":"opt // { type = types.unspecified; }","repl":"({ type = types.unspecified; })","scope":"fixupOptionType"}
+{"file":"lib/modules.nix","line":1720,"op":"eq","orig":"==","repl":"!=","scope":"mergeAttrDefinitionsWithPrio"}
+{"file":"lib/modules.nix","line":1720,"op":"str-empty","orig":"\"attrsOf\"","repl":"\"\"","scope":"mergeAttrDefinitionsWithPrio"}
+{"file":"lib/modules.nix","line":1724,"op":"concat-swap","orig":"opt.loc ++ [ k ]","repl":"[ k ] ++ opt.loc","scope":"mergeAttrDefinitionsWithPrio/merging"}
+{"file":"lib/modules.nix","line":1724,"op":"concat-lhs","orig":"opt.loc ++ [ k ]","repl":"(opt.loc)","scope":"mergeAttrDefinitionsWithPrio/merging"}
+{"file":"lib/modules.nix","line":1724,"op":"concat-rhs","orig":"opt.loc ++ [ k ]","repl":"([ k ])","scope":"mergeAttrDefinitionsWithPrio/merging"}
+{"file":"lib/modules.nix","line":1724,"op":"list-empty","orig":"[ k ]","repl":"[ ]","scope":"mergeAttrDefinitionsWithPrio/merging"}
+{"file":"lib/modules.nix","line":1753,"op":"if-negate","orig":"assertion","repl":"!(assertion)","scope":"mkAssert"}
+{"file":"lib/modules.nix","line":1753,"op":"true","orig":"true","repl":"false","scope":"mkAssert"}
+{"file":"lib/modules.nix","line":1753,"op":"str-empty","orig":"\"\\nFailed assertion: ${message}\"","repl":"\"\"","scope":"mkAssert"}
+{"file":"lib/modules.nix","line":1763,"op":"update-swap","orig":"args // { _type = \"definition\"; }","repl":"{ _type = \"definition\"; } // args","scope":"mkDefinition"}
+{"file":"lib/modules.nix","line":1811,"op":"int+1","orig":"1500","repl":"1501","scope":"mkOptionDefault"}
+{"file":"lib/modules.nix","line":1816,"op":"int+1","orig":"1000","repl":"1001","scope":"mkDefault"}
+{"file":"lib/modules.nix","line":1818,"op":"int+1","orig":"100","repl":"101","scope":"defaultOverridePriority"}
+{"file":"lib/modules.nix","line":1824,"op":"int+1","orig":"60","repl":"61","scope":"mkImageMediaOverride"}
+{"file":"lib/modules.nix","line":1824,"op":"int0","orig":"60","repl":"0","scope":"mkImageMediaOverride"}
+{"file":"lib/modules.nix","line":1829,"op":"int+1","orig":"50","repl":"51","scope":"mkForce"}
+{"file":"lib/modules.nix","line":1829,"op":"int0","orig":"50","repl":"0","scope":"mkForce"}
+{"file":"lib/modules.nix","line":1834,"op":"int+1","orig":"10","repl":"11","scope":"mkVMOverride"}
+{"file":"lib/modules.nix","line":1834,"op":"int0","orig":"10","repl":"0","scope":"mkVMOverride"}
+{"file":"lib/modules.nix","line":1836,"op":"str-empty","orig":"\"lib.mkFixStrictness has no effect and will be removed. I...","repl":"\"\"","scope":"mkFixStrictness"}
+{"file":"lib/modules.nix","line":1925,"op":"or-drop","orig":"opt._type or null","repl":"(opt._type)","scope":"mapAttrsOfSubmodule"}
+{"file":"lib/modules.nix","line":1937,"op":"int+1","orig":"500","repl":"501","scope":"mkBefore"}
+{"file":"lib/modules.nix","line":1937,"op":"int0","orig":"500","repl":"0","scope":"mkBefore"}
+{"file":"lib/modules.nix","line":1939,"op":"int+1","orig":"1500","repl":"1501","scope":"mkAfter"}
+{"file":"lib/modules.nix","line":1970,"op":"or-drop","orig":"option.highestPrio or defaultOverridePriority","repl":"(option.highestPrio)","scope":"mkAliasAndWrapDefsWithPriority/prio"}
+{"file":"lib/modules.nix","line":1976,"op":"str-empty","orig":"\"Usage of 'mkAliasIfDef' has been deprecated. Use 'mkIf o...","repl":"\"\"","scope":"mkAliasIfDef"}
+{"file":"lib/modules.nix","line":1996,"op":"false","orig":"false","repl":"true","scope":"fixMergeModules/check"}
+{"file":"lib/modules.nix","line":2027,"op":"false","orig":"false","repl":"true","scope":"mkRemovedOptionModule/options/visible"}
+{"file":"lib/modules.nix","line":2030,"op":"str-empty","orig":"\"The option `${showOption optionName}' can no longer be u...","repl":"\"\"","scope":"mkRemovedOptionModule/options/apply"}
+{"file":"lib/modules.nix","line":2036,"op":"list-empty","orig":"[ { assertion = !opt.isDefined; message = '' The option d...","repl":"[ ]","scope":"mkRemovedOptionModule/config.assertions"}
+{"file":"lib/modules.nix","line":2038,"op":"unary-drop","orig":"!opt.isDefined","repl":"(opt.isDefined)","scope":"mkRemovedOptionModule/config.assertions/assertion"}
+{"file":"lib/modules.nix","line":2039,"op":"str-empty","orig":"'' The option definition `${showOption optionName}' in ${...","repl":"\"\"","scope":"mkRemovedOptionModule/config.assertions/message"}
+{"file":"lib/modules.nix","line":2085,"op":"false","orig":"false","repl":"true","scope":"mkRenamedOptionModule/visible"}
+{"file":"lib/modules.nix","line":2086,"op":"true","orig":"true","repl":"false","scope":"mkRenamedOptionModule/warn"}
+{"file":"lib/modules.nix","line":2087,"op":"str-empty","orig":"\"Obsolete option `${showOption from}' is used. It was ren...","repl":"\"\"","scope":"mkRenamedOptionModule/use"}
+{"file":"lib/modules.nix","line":2108,"op":"false","orig":"false","repl":"true","scope":"mkRenamedOptionModuleWith/visible"}
+{"file":"lib/modules.nix","line":2110,"op":"str-empty","orig":"\"Obsolete option `${showOption from}' is used. It was ren...","repl":"\"\"","scope":"mkRenamedOptionModuleWith/use"}
+{"file":"lib/modules.nix","line":2164,"op":"false","orig":"false","repl":"true","scope":"mkMergedOptionModule/options/visible"}
+{"file":"lib/modules.nix","line":2166,"op":"str-empty","orig":"\"_mkMergedOptionModule\"","repl":"\"\"","scope":"mkMergedOptionModule/options/default"}
+{"file":"lib/modules.nix","line":2172,"op":"neq","orig":"!=","repl":"==","scope":"mkMergedOptionModule/config/warnings"}
+{"file":"lib/modules.nix","line":2179,"op":"neq","orig":"!=","repl":"==","scope":"mkMergedOptionModule/config/warnings"}
+{"file":"lib/modules.nix","line":2179,"op":"str-empty","orig":"\"_mkMergedOptionModule\"","repl":"\"\"","scope":"mkMergedOptionModule/config/warnings"}
+{"file":"lib/modules.nix","line":2180,"op":"str-empty","orig":"\"The option `${showOption f}' defined in ${showFiles opt....","repl":"\"\"","scope":"mkMergedOptionModule/config/warnings"}
+{"file":"lib/modules.nix","line":2186,"op":"neq","orig":"!=","repl":"==","scope":"mkMergedOptionModule/config"}
+{"file":"lib/modules.nix","line":2186,"op":"str-empty","orig":"\"_mkMergedOptionModule\"","repl":"\"\"","scope":"mkMergedOptionModule/config"}
+{"file":"lib/modules.nix","line":2231,"op":"list-empty","orig":"[ from ]","repl":"[ ]","scope":"mkChangedOptionModule"}
+{"file":"lib/modules.nix","line":2250,"op":"true","orig":"true","repl":"false","scope":"mkAliasOptionModule/visible"}
+{"file":"lib/modules.nix","line":2251,"op":"false","orig":"false","repl":"true","scope":"mkAliasOptionModule/warn"}
+{"file":"lib/modules.nix","line":2259,"op":"str-empty","orig":"\"mkAliasOptionModuleMD is deprecated and will be removed ...","repl":"\"\"","scope":"mkAliasOptionModuleMD"}
+{"file":"lib/modules.nix","line":2287,"op":"or-default","orig":"opt.highestPrio or defaultOverridePriority","repl":"(defaultOverridePriority)","scope":"mkDerivedConfig"}
+{"file":"lib/modules.nix","line":2287,"op":"or-drop","orig":"opt.highestPrio or defaultOverridePriority","repl":"(opt.highestPrio)","scope":"mkDerivedConfig"}
+{"file":"lib/modules.nix","line":2365,"op":"str-empty","orig":"\"Renaming error: option `${showOption to}' does not exist.\"","repl":"\"\"","scope":"doRename/toOf"}
+{"file":"lib/modules.nix","line":2370,"op":"or-default","orig":"opt.type or (types.submodule { })","repl":"((types.submodule { }))","scope":"doRename/toType"}
+{"file":"lib/modules.nix","line":2376,"op":"str-empty","orig":"\"Alias of {option}`${showOption to}`.\"","repl":"\"\"","scope":"doRename/options/description"}
+{"file":"lib/modules.nix","line":2379,"op":"neq","orig":"!=","repl":"==","scope":"doRename/options"}
+{"file":"lib/modules.nix","line":2386,"op":"and","orig":"&&","repl":"||","scope":"doRename/config/warnings"}
+{"file":"lib/modules.nix","line":2484,"op":"str-empty","orig":"\"External use of `lib.modules.${k}` is deprecated. If you...","repl":"\"\"","scope":"private"}
+{"file":"lib/modules.nix","line":2517,"op":"and","orig":"&&","repl":"||","scope":"messages/into_fallback_file_maybe"}
+{"file":"lib/modules.nix","line":2527,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"messages/lines"}
+{"file":"lib/modules.nix","line":2532,"op":"str-empty","orig":"\"\\n\\n\"","repl":"\"\"","scope":"messages/paragraphs"}
+{"file":"lib/modules.nix","line":2555,"op":"str-empty","orig":"\"${esc}[1;32m${s}${esc}[0m\"","repl":"\"\"","scope":"messages/good"}
+{"file":"lib/modules.nix","line":2575,"op":"str-empty","orig":"\".\"","repl":"\"\"","scope":"messages/non_attrs_config"}
+{"file":"lib/modules.nix","line":2595,"op":"str-empty","orig":"\"imports = [ ... ];\"","repl":"\"\"","scope":"messages/not_a_module"}
+{"file":"lib/modules.nix","line":2595,"op":"str-empty","orig":"\"modules = [ ... ];\"","repl":"\"\"","scope":"messages/not_a_module"}
+{"file":"lib/modules.nix","line":2608,"op":"list-empty","orig":"[ (trim '' Perhaps you forgot to select an attribute name...","repl":"[ ]","scope":"messages/not_a_module/\"flake\""}
+{"file":"lib/modules.nix","line":2609,"op":"str-empty","orig":"'' Perhaps you forgot to select an attribute name? Instea...","repl":"\"\"","scope":"messages/not_a_module/\"flake\""}
+{"file":"lib/modules.nix","line":2612,"op":"str-empty","orig":"\"inputs.someflake\"","repl":"\"\"","scope":"messages/not_a_module/\"flake\""}
+{"file":"lib/modules.nix","line":2614,"op":"str-empty","orig":"\"inputs.someflake\"","repl":"\"\"","scope":"messages/not_a_module/\"flake\""}
+{"file":"lib/modules.nix","line":2616,"op":"str-empty","orig":"\".modules.someApp.default\"","repl":"\"\"","scope":"messages/not_a_module/\"flake\""}
+{"file":"lib/modules.nix","line":2618,"op":"str-empty","orig":"\".modules.${expectedClass}.default\"","repl":"\"\"","scope":"messages/not_a_module/\"flake\""}
+{"file":"lib/modules.nix","line":2626,"op":"str-empty","orig":"'' or ${warn \"inputs.someflake\"}${good \".nixosModules.def...","repl":"\"\"","scope":"messages/not_a_module/\"flake\"/\"nixos\""}
+{"file":"lib/modules.nix","line":2628,"op":"str-empty","orig":"\"inputs.someflake\"","repl":"\"\"","scope":"messages/not_a_module/\"flake\"/\"nixos\""}
+{"file":"lib/modules.nix","line":2628,"op":"str-empty","orig":"\".nixosModules.default\"","repl":"\"\"","scope":"messages/not_a_module/\"flake\"/\"nixos\""}
+{"file":"lib/modules.nix","line":2630,"op":"str-empty","orig":"'' or ${warn \"inputs.someflake\"}${good \".darwinModules.de...","repl":"\"\"","scope":"messages/not_a_module/\"flake\"/\"darwin\""}
+{"file":"lib/modules.nix","line":2632,"op":"str-empty","orig":"\"inputs.someflake\"","repl":"\"\"","scope":"messages/not_a_module/\"flake\"/\"darwin\""}
+{"file":"lib/modules.nix","line":2632,"op":"str-empty","orig":"\".darwinModules.default\"","repl":"\"\"","scope":"messages/not_a_module/\"flake\"/\"darwin\""}
