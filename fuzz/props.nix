@@ -40,6 +40,25 @@ let
       eval "v.nix" (generators.toPretty { } v) == v
       && eval "v1.nix" (generators.toPretty { multiline = false; } v) == v;
 
+    # Without negative numbers, which toPretty cannot render in a list (repro.nix).
+    toPretty-roundtrip-nonneg =
+      c:
+      let
+        nonneg =
+          v:
+          if builtins.isInt v && v < 0 then
+            -(v + 1)
+          else if builtins.isList v then
+            map nonneg v
+          else if builtins.isAttrs v then
+            builtins.mapAttrs (_: nonneg) v
+          else
+            v;
+        v = nonneg c.v;
+      in
+      eval "v.nix" (generators.toPretty { } v) == v
+      && eval "v1.nix" (generators.toPretty { multiline = false; } v) == v;
+
     toJSON-roundtrip = c: builtins.fromJSON (generators.toJSON { } c.v) == c.v;
 
     escapeRegex-matches-literal =

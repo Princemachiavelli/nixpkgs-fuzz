@@ -13,6 +13,7 @@ Run on 2026-12-05 against upstream `e063f3d5f2e7` with Nix 2.35.3.
 | `fuzz/shell.nix`, `fuzz/check.py` | lib's renderers read back by their real consumer: bash, git, Lua, Python's configparser, plistlib, xml, urllib. |
 | `fuzz/build.nix`, `fuzz/buildcheck.py` | build-support: `makeWrapper` against `makeBinaryWrapper` (and both against the expected argv/env), `writeText`, `replaceVars`, `writeShellApplication` `runtimeEnv`, `formats.{json,yaml,toml}`. |
 | `fuzz/repro.nix` | Minimal reproductions of the lib findings; every attribute is `true` while its bug is present. |
+| `fuzz/build-repro.nix` | Minimal reproductions of the build-support findings; every attribute fails to build while its bug is present. |
 | `survivors.jsonl` | Surviving mutants of this run, the baseline for the next. |
 
 ```sh
@@ -31,12 +32,13 @@ Reproduced on seeds 1–7 (props, shell) and 1–5 (build).
 | 1 | `lib.strings.escapeNixString`, `escapeNixIdentifier` | Built on `toJSON`, which writes U+0001–U+001F (other than `\t\n\r`) as `\u00XX`. Nix has no `\u` escape, so `"\u0001"` reads back as `u0001`. The result is valid Nix that means something else. | medium |
 | 2 | `lib.generators.toLua` | Same `toJSON` path; `\u0001` is a Lua syntax error (Lua wants `\u{1}`). | medium |
 | 3 | `lib.generators.toPretty`, hence `lib.options.renderOptionValue` | A negative number in a list renders as `[ -1 ]`, a Nix syntax error, since a list element cannot start with unary minus. `-9223372036854775808` is unparseable anywhere. Option defaults like `[ (-1) ]` render as invalid Nix in the manual. | medium |
-| 4 | `pkgs.formats.json`/`yaml` `.generate` | A value with a top-level `""` attribute fails to build: `.attrs.sh: ['']='a': bad array subscript`. Nix's structured-attrs shell export makes a bash associative array of any string-valued attrset, and bash has no empty subscript. The root cause is in Nix; nixpkgs could avoid it by not exposing the value to the shell. | medium |
+| 3b | `lib.generators.toPretty` | A lone CR is written raw inside `"…"`, and Nix's lexer reads a raw CR as LF: `"a\r"` → `"a\n"`. A multi-line string whose lines all start with whitespace is written as a `''…''` string, which strips that common indentation: `"  b\n"` → `"b\n"`. Found only once the negative-number case was steered around (`toPretty-roundtrip-nonneg`). | medium |
+| 4 | `pkgs.formats.json`/`yaml` `.generate` | A value with a top-level `""` attribute fails to build: `.attrs.sh: ['']='a': bad array subscript`. `formats/json/default.nix` passes `value` as a `__structuredAttrs` attribute. Nix also writes a string-valued attrset like that into `.attrs.sh` as a bash associative array, which the builder sources, and bash has no empty subscript. The root cause is in Nix's `.attrs.sh` writer; nixpkgs could avoid it by passing the value as JSON text (e.g. `builtins.toJSON` into a file) rather than as a structured attribute. | medium |
 | 5 | `makeWrapper --argv0` (shell) | `argv0` is written as `exec -a "$argv0"` through an unquoted `echo`. `$`, `` ` ``, `"` and `\` are interpreted, and tabs and repeated spaces collapse. `makeBinaryWrapper` takes it literally, so the two disagree. The unquoting exists so that `--argv0 '$0'` works (now `--inherit-argv0`). | medium |
 | 6 | `makeBinaryWrapper` | Any value containing an unpaired bidi control (e.g. U+202E) fails to compile: `-Werror` turns gcc's `-Wbidi-chars` into an error. `escapeStringLiteral` should escape non-ASCII, or the hook should pass `-Wno-bidi-chars`. | low |
 | 7 | `lib.strings.toShellVar` | An attrset with a `""` key renders `declare -A x=(['']=…)`, which bash rejects, leaving the array unset. It should throw, as it does for invalid variable names. | low |
 | 8 | `lib.strings.escapeXML`, `generators.toPlist { escape = true; }` | A raw CR is left as is; XML parsers normalise it to LF, so `"a\rb"` reads back as `"a\nb"`. It needs `&#13;`. | low |
-| 9 | `lib.strings.toCamelCase` | Splits on lower→upper only, so `"foo1Bar"` gives `"foo1bar"` and `"a-b"`-style input after a digit or `/` loses its capital. Not idempotent. | low |
+| 9 | `lib.strings.toCamelCase` | Splits on lower→upper only, so a capital after a digit or a non-separator is lowercased: `"foo1Bar"` → `"foo1bar"`. Its output is not a fixed point either: `"x/-y"` → `"x/Y"` → `"x/y"`. | low |
 | 10 | `lib.strings.escapeURL` | Only ASCII is percent-encoded; UTF-8 passes through raw. The output is an IRI, not an RFC 3986 URL. | low / doc |
 | 11 | `lib.generators.toINI` (default `mkKeyValue`) | Newlines in values are not escaped, so a value can inject keys or sections. INI has no standard escape; this should at least be documented. | low / doc |
 
@@ -49,6 +51,11 @@ permutation, stable), `sortOn`, `unique`, `take`/`drop`/`sublist`,
 `sanitizeDerivationName`, `normalizePath`, `isValidPosixName`, `writeText`,
 `replaceVars` (including values that contain `@name@`), `writeShellApplication`
 `runtimeEnv`, `formats.toml`.
+
+Not covered by the fuzzer: `pkgs.writers.*` (`writeBash`, `writeJSON`/`writeTOML`/`writeYAML`
+in `pkgs/build-support/writers/`), `makeWrapper --prefix`/`--suffix` with values
+that contain the separator, `--add-flags` word splitting, `formats.ini`, and
+`formats.yaml` beyond what `pyyaml` reads back.
 
 ## Mutation testing
 
@@ -103,7 +110,7 @@ mutants survive.**
   exercised through paths that always exist.
 - `lib.versions.major`/`minor`/`patch`/`majorMinor`: the element index
   can be changed (0 → 1, ...).
-- `lib.strings.escapeNixIdentifier`: emptying any keyword in its keyword list
+- `lib.strings.escapeNixIdentifier`: emptying any keyword but `assert` in its keyword list
   survives; no test escapes a keyword.
 - `lib.strings.levenshteinAtMost`: the `k <= 1`/`k <= 2` fast paths can be
   disabled or changed.
@@ -128,4 +135,6 @@ mutants survive.**
 
 `lib/modules.nix`, `lib/types.nix` and `lib/options.nix` (1,940 mutants)
 need `modules.sh` (~45 s) for each mutant that `misc.nix` does not kill.
-Their results are added below when the run finishes.
+Their results are added below when the run finishes. `lib/gvariant.nix` (131
+mutants, also tested only by `modules.sh`) and `lib/fileset/` (tested by
+`lib/fileset/tests.sh`, which `run.sh` does not know yet) are not run.

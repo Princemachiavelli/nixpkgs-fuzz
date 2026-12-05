@@ -19,6 +19,11 @@ in
   toPretty-negative-in-list = lib.generators.toPretty { } [ (-1) ] == "[\n  -1\n]";
   renderOptionValue-negative-in-list = (lib.options.renderOptionValue [ (-1) ]).text == "[\n  -1\n]";
 
+  # A raw CR in a Nix string literal is read as LF.
+  toPretty-carriage-return = eval (lib.generators.toPretty { } "a\r") == "a\n";
+  # ''-strings strip the common indentation, which here is the string's own.
+  toPretty-leading-whitespace = eval (lib.generators.toPretty { } "  b\n") == "b\n";
+
   # Lua has \u{XXXX} but not \uXXXX: this is a Lua syntax error.
   toLua-control-chars = lib.generators.toLua { } ctrl == ''"a\u0001b"'';
 
