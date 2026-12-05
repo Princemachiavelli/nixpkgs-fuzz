@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 # Mutation testing of nixpkgs lib against its own test suites.
 #
-#   maintainers/scripts/lib-mutants/run.sh [-j JOBS] [-o OUT.jsonl] lib/strings.nix ...
+#   NIXPKGS=~/nixpkgs run.sh [-j JOBS] [-o OUT.jsonl] lib/strings.nix ...
 #
-# Every mutant of every named file (src/main.rs) is applied to a private
-# hard-linked copy of lib/ and the oracle for that file is run on it. A mutant
-# is killed when the oracle fails, errors, or times out; it survives when every
-# test still passes, which points at behaviour the tests do not pin down.
+# Every mutant of every named file of the nixpkgs tree at $NIXPKGS (default:
+# the current directory) is made by lib-mutants (src/main.rs) and applied to a
+# private copy of lib/ (hard-linked when it can be), and the oracle for that file
+# is run on it. A mutant is killed when the oracle fails, errors, or times out;
+# it survives when every test still passes, which points at behaviour the tests
+# do not pin down.
 #
 # Oracles: lib/tests/misc.nix and lib/tests/systems.nix (must print `[ ]`) for
 # every file (and lib/tests/fetchers.nix), plus the shell suite named after the file when there is one
@@ -18,7 +20,11 @@
 set -euo pipefail
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")"; pwd)"
-nixpkgs="$(cd "$here/../../.."; pwd)"
+nixpkgs="$(cd "${NIXPKGS:-.}"; pwd)"
+if [[ ! -f $nixpkgs/lib/default.nix ]]; then
+  echo "$nixpkgs is not a nixpkgs tree; run from one or set NIXPKGS" >&2
+  exit 1
+fi
 jobs=$(nproc)
 out=lib-mutants.jsonl
 while getopts "j:o:" opt; do
@@ -30,10 +36,10 @@ while getopts "j:o:" opt; do
 done
 shift $((OPTIND - 1))
 
-# A cargo build in this directory if there is one, else the Nix build.
+# A cargo build in this checkout if there is one, else the one on PATH.
 bin="$here/target/release/lib-mutants"
 if [[ ! -x $bin ]]; then
-  bin="$(nix-build "$here" --no-out-link)/bin/lib-mutants"
+  bin="$(command -v lib-mutants)"
 fi
 
 # Run one mutant: $1 = file relative to nixpkgs, $2 = mutant id, or
@@ -43,7 +49,7 @@ run_one() {
   tmp=$(mktemp -d -p "$workdir")
   # The private store of check_sh is read-only.
   trap 'chmod -R u+w "$tmp"; rm -rf "$tmp"' RETURN
-  cp -al "$nixpkgs/lib" "$tmp/lib"
+  cp -al "$nixpkgs/lib" "$tmp/lib" 2>/dev/null || { rm -rf "$tmp/lib"; cp -a "$nixpkgs/lib" "$tmp/lib"; }
   if [[ $id != baseline ]]; then
     rm "$tmp/$file"
     "$bin" apply "$nixpkgs/$file" "$id" > "$tmp/$file"
@@ -86,8 +92,14 @@ run_one() {
   printf '{"file":"%s","id":"%s","status":"%s"}\n' "$file" "$id" "$status"
 }
 export -f run_one
-# Hard links need the copies on the same file system as the tree.
-workdir="${MUTANT_WORKDIR:-$here/work}"
+# Copies are hard links when the work directory shares the tree's file system,
+# so put MUTANT_WORKDIR there for speed.
+if [[ -n ${MUTANT_WORKDIR:-} ]]; then
+  workdir=$MUTANT_WORKDIR
+else
+  workdir=$(mktemp -d)
+  trap 'chmod -R u+w "$workdir"; rm -rf "$workdir"' EXIT
+fi
 mkdir -p "$workdir"
 export bin nixpkgs workdir
 

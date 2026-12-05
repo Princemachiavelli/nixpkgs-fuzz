@@ -1,0 +1,47 @@
+# nixpkgs-fuzz
+
+Mutation testing and property fuzzing of nixpkgs `lib` and build-support,
+against a nixpkgs checkout of your choice. [`REPORT.md`](REPORT.md) has the
+results of the first run and what each tool does.
+
+- `nixpkgs-mutate` (`run.sh`, `lib-mutants`): makes single edits to a lib file
+  with [rnix](https://github.com/nix-community/rnix-parser), runs lib's own
+  tests on each, and lists the edits no test notices.
+- `nixpkgs-fuzz` (`fuzz/run.sh`, `lib-fuzz`): checks properties of lib and
+  build-support on seeded hostile inputs, reading outputs back with Nix, bash,
+  git, Lua and Python.
+
+## Running
+
+Both take the nixpkgs tree from `NIXPKGS`, or the current directory.
+
+```sh
+cd ~/nixpkgs
+nix run ~/srcs/nixpkgs-fuzz#mutate -- -o out.jsonl lib/lists.nix lib/strings.nix
+nix run ~/srcs/nixpkgs-fuzz#fuzz -- -n 300 -s 1 -r 5 props shell build
+```
+
+`nixpkgs-mutate [-j JOBS] [-o OUT.jsonl] FILE...` writes one JSON line per
+mutant with its status (`survived` or `killed:<test>`). Every file's tests
+must first pass on the unedited tree. Set `MUTANT_WORKDIR` to a directory on
+the same file system as the tree, so copies are hard links, and
+`MUTANT_TIMEOUT` (seconds, default 60) for the module-system files, whose
+`modules.sh` takes about 45 s. Compare against [`survivors.jsonl`](survivors.jsonl),
+the survivors of the last full run.
+
+`nixpkgs-fuzz [-n CASES] [-s FIRST_SEED] [-r ROUNDS] [SUITE...]` prints one
+JSON line per violated property, with its seed, failure count and first
+failing input. `FUZZ_BUILD_LIMIT` caps the cases of the `build` suite (default 40).
+
+The reproductions of what was found:
+
+```sh
+nix-instantiate --eval --strict --read-write-mode fuzz/repro.nix --arg nixpkgs ~/nixpkgs
+nix-build fuzz/build-repro.nix --arg nixpkgs ~/nixpkgs -A makeWrapper-argv0-quote
+```
+
+## Developing
+
+`nix develop` has cargo and the tools the scripts call. A `cargo build
+--release` here is used by `run.sh` and `fuzz/run.sh` in place of the ones on
+`PATH`. `nix flake check` runs clippy, rustfmt and builds the harness.

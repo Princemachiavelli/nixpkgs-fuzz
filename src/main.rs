@@ -46,12 +46,14 @@ fn scope_of(node: &SyntaxNode) -> String {
 
 /// Whether the node sits in an attribute name, where a literal is not a value.
 fn in_attrpath(node: &SyntaxNode) -> bool {
-    node.ancestors().any(|n| matches!(n.kind(), NODE_ATTRPATH | NODE_INHERIT))
+    node.ancestors()
+        .any(|n| matches!(n.kind(), NODE_ATTRPATH | NODE_INHERIT))
 }
 
 fn candidates(src: &str, root: &SyntaxNode) -> Vec<(TextRange, &'static str, String, SyntaxNode)> {
     let mut out = Vec::new();
-    let mut push = |r: TextRange, op, repl: String, n: &SyntaxNode| out.push((r, op, repl, n.clone()));
+    let mut push =
+        |r: TextRange, op, repl: String, n: &SyntaxNode| out.push((r, op, repl, n.clone()));
     for el in root.descendants_with_tokens() {
         match el {
             NodeOrToken::Token(t) => {
@@ -162,11 +164,15 @@ fn mutants(src: &str) -> Vec<Mutant> {
         exit(2);
     }
     let root = parse.syntax();
-    let line_starts: Vec<usize> =
-        std::iter::once(0).chain(src.match_indices('\n').map(|(i, _)| i + 1)).collect();
+    let line_starts: Vec<usize> = std::iter::once(0)
+        .chain(src.match_indices('\n').map(|(i, _)| i + 1))
+        .collect();
     let mut out = Vec::new();
     for (range, op, repl, node) in candidates(src, &root) {
-        if rnix::Root::parse(&splice(src, range, &repl)).errors().len() > 0 {
+        if !rnix::Root::parse(&splice(src, range, &repl))
+            .errors()
+            .is_empty()
+        {
             continue;
         }
         let off = usize::from(range.start());
@@ -207,7 +213,11 @@ fn main() {
             }
         }
         ("apply", Some(id)) => {
-            let m = id.parse::<usize>().ok().and_then(|i| ms.get(i)).unwrap_or_else(|| usage());
+            let m = id
+                .parse::<usize>()
+                .ok()
+                .and_then(|i| ms.get(i))
+                .unwrap_or_else(|| usage());
             print!("{}", splice(&src, m.range, &m.repl));
         }
         _ => usage(),

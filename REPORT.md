@@ -7,7 +7,7 @@ Run on 2026-12-05 against upstream `e063f3d5f2e7` with Nix 2.35.3.
 | Path | What it does |
 | --- | --- |
 | `src/main.rs` (`lib-mutants`) | rnix-based mutator: lists and applies single-splice mutants of a Nix file (operator swaps, boolean/int flips, negated `if`/`?`, dropped `assert`/`or` defaults, `//`/`++` operand swaps and drops, emptied strings/lists). Mutants that do not reparse are dropped. |
-| `run.sh` | Applies each mutant to a hard-linked copy of `lib/` and runs lib's own tests, as `lib/tests/test-with-nix.nix` does. Each file's tests must first pass on the unmutated tree. |
+| `run.sh` | Applies each mutant to a copy of `lib/` and runs lib's own tests, as `lib/tests/test-with-nix.nix` does. Each file's tests must first pass on the unmutated tree. |
 | `src/bin/lib-fuzz.rs` (`lib-fuzz`) | Seeded generator of hostile inputs (control and bidi characters, shell/Nix/regex/INI syntax, int bounds), emitted as JSON so no Nix escaper under test is involved. |
 | `fuzz/props.nix` | Pure-Nix properties checked against Nix itself (`import`, `builtins.match`, `fromJSON`, `derivation`). |
 | `fuzz/shell.nix`, `fuzz/check.py` | lib's renderers read back by their real consumer: bash, git, Lua, Python's configparser, plistlib, xml, urllib. |
@@ -16,12 +16,7 @@ Run on 2026-12-05 against upstream `e063f3d5f2e7` with Nix 2.35.3.
 | `fuzz/build-repro.nix` | Minimal reproductions of the build-support findings; every attribute fails to build while its bug is present. |
 | `survivors.jsonl` | Surviving mutants of this run, the baseline for the next. |
 
-```sh
-nix-build maintainers/scripts/lib-mutants          # or cargo build --release there
-maintainers/scripts/lib-mutants/run.sh -o out.jsonl lib/lists.nix lib/strings.nix
-maintainers/scripts/lib-mutants/fuzz/run.sh -n 300 -s 1 -r 5 props shell build
-nix-instantiate --eval --strict --read-write-mode maintainers/scripts/lib-mutants/fuzz/repro.nix
-```
+See README.md for how to run them.
 
 ## Bugs found by fuzzing
 

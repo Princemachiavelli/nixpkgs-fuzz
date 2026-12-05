@@ -5,7 +5,8 @@
 # Evaluates to a list of { prop, case, out, expect }: `out` is what lib
 # produced, `expect` what the consumer must read back from it.
 {
-  lib ? ../../../../lib,
+  # The lib/ of the nixpkgs tree under test.
+  lib,
   cases,
 }:
 let

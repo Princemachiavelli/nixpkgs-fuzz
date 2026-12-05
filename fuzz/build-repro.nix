@@ -1,8 +1,12 @@
 # Minimal reproductions of what the fuzzer found in build-support. Each
 # attribute fails to build while its bug is present.
 #
-#   nix-build maintainers/scripts/lib-mutants/fuzz/build-repro.nix -A <name>
-with import ../../../.. { };
+#   nix-build fuzz/build-repro.nix --arg nixpkgs ~/nixpkgs -A <name>
+{
+  # The nixpkgs tree to check.
+  nixpkgs,
+}:
+with import nixpkgs { };
 {
   # Nix writes a top-level string-valued attrset of a structured-attrs
   # derivation into .attrs.sh as a bash associative array: ['']='a' is a

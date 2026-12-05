@@ -1,12 +1,13 @@
 # Pure-Nix properties of lib, checked on generated cases (src/bin/lib-fuzz.rs).
 #
-#   nix-instantiate --eval --strict --json --read-write-mode props.nix --arg cases ./cases.json --arg lib ./lib
+#   nix-instantiate --eval --strict --json --read-write-mode props.nix --arg cases ./cases.json --arg lib ~/nixpkgs/lib
 #
 # Evaluates to the list of violations, `[ ]` when every property holds. Each
 # property is checked against another implementation where there is one: Nix's
 # own parser (import), builtins.match, builtins.fromJSON.
 {
-  lib ? ../../../../lib,
+  # The lib/ of the nixpkgs tree under test.
+  lib,
   cases,
   # Name of the one property to check; all of them when null; their names
   # when "list".

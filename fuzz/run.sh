@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# Property fuzzing of nixpkgs lib and build-support.
+# Property fuzzing of the lib and build-support of the nixpkgs tree at $NIXPKGS
+# (default: the current directory).
 #
-#   maintainers/scripts/lib-mutants/fuzz/run.sh [-n CASES] [-s FIRST_SEED] [-r ROUNDS] [SUITE...]
+#   NIXPKGS=~/nixpkgs fuzz/run.sh [-n CASES] [-s FIRST_SEED] [-r ROUNDS] [SUITE...]
 #
 # Suites: props (pure Nix, props.nix), shell (shell.sh), build (build.nix).
 # Each round generates CASES inputs from one seed (src/bin/lib-fuzz.rs) and
@@ -12,7 +13,11 @@
 set -euo pipefail
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")"; pwd)"
-nixpkgs="$(cd "$here/../../../.."; pwd)"
+nixpkgs="$(cd "${NIXPKGS:-.}"; pwd)"
+if [[ ! -f $nixpkgs/lib/default.nix ]]; then
+  echo "$nixpkgs is not a nixpkgs tree; run from one or set NIXPKGS" >&2
+  exit 1
+fi
 n=200 seed=1 rounds=1
 while getopts "n:s:r:" opt; do
   case $opt in
@@ -26,15 +31,16 @@ shift $((OPTIND - 1))
 suites=("${@:-props shell build}")
 read -ra suites <<< "${suites[*]}"
 
+# A cargo build in this checkout if there is one, else the one on PATH.
 gen="$here/../target/release/lib-fuzz"
 if [[ ! -x $gen ]]; then
-  gen="$(nix-build "$here/.." --no-out-link)/bin/lib-fuzz"
+  gen="$(command -v lib-fuzz)"
 fi
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 
 props() {
-  nix-instantiate --eval --strict --json "$1" --arg cases null --argstr only list | jq -r ".[]"
+  nix-instantiate --eval --strict --json "$1" --arg lib "$nixpkgs/lib" --arg cases null --argstr only list | jq -r ".[]"
 }
 
 for ((round = 0; round < rounds; round++)); do

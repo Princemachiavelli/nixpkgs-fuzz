@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Build suite of run.sh: build.nix builds, buildcheck.py compares.
+# Build suite of run.sh: build.nix builds, buildcheck.py (python3 with pyyaml
+# from PATH) compares.
 #   build.sh NIXPKGS CASES SEED
 set -euo pipefail
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")"; pwd)"
@@ -19,5 +20,4 @@ for attr in replaced app formats; do
     -E "builtins.mapAttrs (_: d: { drv = d.drvPath; out = d.outPath; }) ($b).$attr" > "$work/$attr.json"
   jq -r '.[].drv' "$work/$attr.json" | xargs nix-store -r --keep-going > /dev/null 2> "$work/$attr.log" || true
 done
-nix shell --impure --expr "(import <nixpkgs> { }).python3.withPackages (p: [ p.pyyaml ])" -c \
-  python3 -I "$here/buildcheck.py" "$3" "$work"
+python3 -I "$here/buildcheck.py" "$3" "$work"

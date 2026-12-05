@@ -3,10 +3,11 @@
 # writeShellApplication and pkgs.formats, for check.py to compare with what
 # they were given.
 #
-#   nix-build build.nix --arg cases ./cases.json -A out
-#   nix-instantiate --eval --strict --json build.nix --arg cases ./cases.json -A expect
+#   nix-build build.nix --arg nixpkgs ~/nixpkgs --arg cases ./cases.json -A out
+#   nix-instantiate --eval --strict --json build.nix --arg nixpkgs ~/nixpkgs --arg cases ./cases.json -A expect
 {
-  nixpkgs ? ../../../..,
+  # The nixpkgs tree under test.
+  nixpkgs,
   cases,
   # Builds are slower than evaluations; only the first `limit` cases.
   limit ? 40,

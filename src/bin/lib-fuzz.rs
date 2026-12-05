@@ -32,12 +32,84 @@ impl Rng {
 /// Fragments that have broken quoting somewhere before: shell, Nix string
 /// syntax, regex, INI/TOML/YAML structure, plist/XML, substitute's @var@.
 const NASTY: &[&str] = &[
-    "'", "\"", "\\", "$", "`", "!", "*", "?", "[", "]", "{", "}", "(", ")", "<", ">", "|", "&",
-    ";", "#", "~", "=", ":", ",", ".", "-", "--", "-x", " ", "  ", "\t", "\n", "\r", "\r\n",
-    "${", "${x}", "$x", "$(id)", "''", "''$", "'''", "\\$", "''\\", "@", "@out@", "@x@", "%",
-    "%s", "\\n", "\\0", "^", "+", "\u{1}", "\u{1b}[0m", "\u{7f}", "é", "ß", "İ", "日本",
-    "\u{200b}", "\u{202e}", "\u{feff}", "🦀", "\u{10ffff}", "true", "null", "yes", "0x1",
-    "1e3", "-1", "[a]", "[[a]]", "a.b", "\"a\"", "<!--", "]]>", "&amp;", "key = value",
+    "'",
+    "\"",
+    "\\",
+    "$",
+    "`",
+    "!",
+    "*",
+    "?",
+    "[",
+    "]",
+    "{",
+    "}",
+    "(",
+    ")",
+    "<",
+    ">",
+    "|",
+    "&",
+    ";",
+    "#",
+    "~",
+    "=",
+    ":",
+    ",",
+    ".",
+    "-",
+    "--",
+    "-x",
+    " ",
+    "  ",
+    "\t",
+    "\n",
+    "\r",
+    "\r\n",
+    "${",
+    "${x}",
+    "$x",
+    "$(id)",
+    "''",
+    "''$",
+    "'''",
+    "\\$",
+    "''\\",
+    "@",
+    "@out@",
+    "@x@",
+    "%",
+    "%s",
+    "\\n",
+    "\\0",
+    "^",
+    "+",
+    "\u{1}",
+    "\u{1b}[0m",
+    "\u{7f}",
+    "é",
+    "ß",
+    "İ",
+    "日本",
+    "\u{200b}",
+    "\u{202e}",
+    "\u{feff}",
+    "🦀",
+    "\u{10ffff}",
+    "true",
+    "null",
+    "yes",
+    "0x1",
+    "1e3",
+    "-1",
+    "[a]",
+    "[[a]]",
+    "a.b",
+    "\"a\"",
+    "<!--",
+    "]]>",
+    "&amp;",
+    "key = value",
 ];
 
 fn string(r: &mut Rng) -> String {
@@ -79,7 +151,17 @@ fn ident(r: &mut Rng) -> String {
 
 fn int(r: &mut Rng) -> i64 {
     match r.below(4) {
-        0 => *r.pick(&[0, 1, -1, i64::MAX, i64::MIN, i64::MAX - 1, i64::MIN + 1, 255, 256]),
+        0 => *r.pick(&[
+            0,
+            1,
+            -1,
+            i64::MAX,
+            i64::MIN,
+            i64::MAX - 1,
+            i64::MIN + 1,
+            255,
+            256,
+        ]),
         1 => r.next() as i64,
         _ => (r.below(2001) as i64) - 1000,
     }
@@ -106,7 +188,9 @@ fn version(r: &mut Rng) -> String {
     let parts = 1 + r.below(4);
     (0..parts)
         .map(|_| match r.below(5) {
-            0 => r.pick(&["pre", "rc1", "alpha", "", "0", "00", "a1"]).to_string(),
+            0 => r
+                .pick(&["pre", "rc1", "alpha", "", "0", "00", "a1"])
+                .to_string(),
             _ => r.below(20).to_string(),
         })
         .collect::<Vec<_>>()
@@ -115,7 +199,10 @@ fn version(r: &mut Rng) -> String {
 
 fn main() {
     let args: Vec<String> = env::args().collect();
-    let (seed, n) = match (args.get(1).map(|s| s.parse()), args.get(2).map(|s| s.parse())) {
+    let (seed, n) = match (
+        args.get(1).map(|s| s.parse()),
+        args.get(2).map(|s| s.parse()),
+    ) {
         (Some(Ok(s)), Some(Ok(n))) => (s, n),
         _ => {
             eprintln!("usage: lib-fuzz SEED COUNT");

@@ -1,9 +1,13 @@
 # Minimal reproductions of what the fuzzer found in lib, one attribute each.
 # Every attribute is true while the bug is present.
 #
-#   nix-instantiate --eval --strict --read-write-mode maintainers/scripts/lib-mutants/fuzz/repro.nix
+#   nix-instantiate --eval --strict --read-write-mode fuzz/repro.nix --arg nixpkgs ~/nixpkgs
+{
+  # The nixpkgs tree to check.
+  nixpkgs,
+}:
 let
-  lib = import ../../../../lib;
+  lib = import (nixpkgs + "/lib");
   # U+0001, which a Nix string literal can only hold as a raw byte.
   ctrl = builtins.fromJSON ''"a\u0001b"'';
   eval = src: import (builtins.toFile "repro.nix" src);
