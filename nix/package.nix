@@ -27,6 +27,8 @@ let
     root = ../.;
     fileset = lib.fileset.unions [
       ../run.sh
+      ../misc.sh
+      ../cover.sh
       ../fuzz
     ];
   };
@@ -57,6 +59,8 @@ in
         mkdir -p $out/share $out/bin
         cp -r ${scripts} $out/share/nixpkgs-fuzz
         makeWrapper $out/share/nixpkgs-fuzz/run.sh $out/bin/nixpkgs-mutate --suffix PATH : ${path}
+        makeWrapper $out/share/nixpkgs-fuzz/misc.sh $out/bin/nixpkgs-mutate-misc --suffix PATH : ${path}
+        makeWrapper $out/share/nixpkgs-fuzz/cover.sh $out/bin/nixpkgs-mutate-cover --suffix PATH : ${path}
         makeWrapper $out/share/nixpkgs-fuzz/fuzz/run.sh $out/bin/nixpkgs-fuzz --suffix PATH : ${path}
       '';
 

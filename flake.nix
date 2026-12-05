@@ -51,6 +51,16 @@
           program = "${s.local.harness}/bin/nixpkgs-mutate";
           meta.description = "Mutation testing of the nixpkgs tree at NIXPKGS or the current directory";
         };
+        mutate-misc = {
+          type = "app";
+          program = "${s.local.harness}/bin/nixpkgs-mutate-misc";
+          meta.description = "Mutation testing against lib/tests/misc.nix alone, with the tests that kill each mutant";
+        };
+        mutate-cover = {
+          type = "app";
+          program = "${s.local.harness}/bin/nixpkgs-mutate-cover";
+          meta.description = "The tests needed to keep every kill, from nixpkgs-mutate-misc -a";
+        };
       });
 
       checks = forAll (s: s.local.checks // { inherit (s.local) harness; });

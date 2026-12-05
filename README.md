@@ -32,6 +32,22 @@ tree, copies are hard links and faster. Set
 `modules.sh` takes about 45 s. Compare against [`survivors.jsonl`](survivors.jsonl),
 the survivors of the last full run.
 
+`nixpkgs-mutate-misc [-j JOBS] [-o OUT.jsonl] [-a] [-t TESTS] FILE...` does the
+same against `lib/tests/misc.nix` alone, in minutes rather than the hours
+`modules.sh` takes, which suits checking a change to `misc.nix`. With `-a`, each
+killed mutant also lists the tests that fail on it, from those named in the file
+`TESTS` (default: all of `misc.nix`); a mutant that aborts the evaluation has
+each test run on its own. `nixpkgs-mutate-cover CANDIDATES OUT.jsonl` then reads
+that output: given the tests that may go, one per line (such as those a change
+adds), it picks the ones needed for every mutant to stay killed and lists the
+rest as `drop`. Run `-a` with the default `TESTS` for this, so that kills by
+tests outside the candidates are seen.
+
+```sh
+nix run github:Princemachiavelli/nixpkgs-fuzz#mutate-misc -- -a -o misc.jsonl lib/lists.nix
+nix run github:Princemachiavelli/nixpkgs-fuzz#mutate-cover -- added-tests.txt misc.jsonl
+```
+
 `nixpkgs-fuzz [-n CASES] [-s FIRST_SEED] [-r ROUNDS] [SUITE...]` prints one
 JSON line per violated property, with its seed, failure count and first
 failing input. `FUZZ_BUILD_LIMIT` caps the cases of the `build` suite (default 40).
