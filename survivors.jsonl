@@ -2183,9 +2183,6 @@
 {"file":"lib/modules.nix","line":334,"op":"int+1","orig":"3","repl":"4","scope":"evalModules/checkUnmatched/baseMsg/suggestions"}
 {"file":"lib/modules.nix","line":339,"op":"int+1","orig":"2","repl":"3","scope":"evalModules/checkUnmatched/baseMsg/suggestions"}
 {"file":"lib/modules.nix","line":341,"op":"int+1","orig":"3","repl":"4","scope":"evalModules/checkUnmatched/baseMsg/suggestions"}
-{"file":"lib/modules.nix","line":395,"op":"concat-swap","orig":"regularModules ++ modules","repl":"modules ++ regularModules","scope":"evalModules/extendModules/modules"}
-{"file":"lib/modules.nix","line":396,"op":"or-drop","orig":"evalModulesArgs.specialArgs or { }","repl":"(evalModulesArgs.specialArgs)","scope":"evalModules/extendModules/specialArgs"}
-{"file":"lib/modules.nix","line":397,"op":"or-default","orig":"evalModulesArgs.prefix or [ ]","repl":"([ ])","scope":"evalModules/extendModules/prefix"}
 {"file":"lib/modules.nix","line":436,"op":"str-empty","orig":"\"override\"","repl":"\"\"","scope":"collectModules/loadModule"}
 {"file":"lib/modules.nix","line":452,"op":"list-empty","orig":"[ { file = fallbackFile; value = m; } ]","repl":"[ ]","scope":"collectModules/loadModule/defs"}
 {"file":"lib/modules.nix","line":459,"op":"str-empty","orig":"\"Module imports can't be nested lists. Perhaps you meant ...","repl":"\"\"","scope":"collectModules/loadModule"}
