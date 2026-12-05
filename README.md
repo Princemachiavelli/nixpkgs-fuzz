@@ -17,8 +17,8 @@ Both take the nixpkgs tree from `NIXPKGS`, or the current directory.
 
 ```sh
 cd ~/nixpkgs
-nix run ~/srcs/nixpkgs-fuzz#mutate -- -o out.jsonl lib/lists.nix lib/strings.nix
-nix run ~/srcs/nixpkgs-fuzz#fuzz -- -n 300 -s 1 -r 5 props shell build
+nix run github:Princemachiavelli/nixpkgs-fuzz#mutate -- -o out.jsonl lib/lists.nix lib/strings.nix
+nix run github:Princemachiavelli/nixpkgs-fuzz#fuzz -- -n 300 -s 1 -r 5 props shell build
 ```
 
 `nixpkgs-mutate [-j JOBS] [-o OUT.jsonl] FILE...` writes one JSON line per
