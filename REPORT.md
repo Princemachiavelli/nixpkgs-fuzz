@@ -134,11 +134,22 @@ Mutants that `misc.nix` does not kill also run `modules.sh` (~45 s each), with
 `MUTANT_TIMEOUT=180`. A timeout counts as killed, so these kill rates are an
 upper bound.
 
-| File | Mutants | Survived | Killed |
+| File | Mutants | Survived | After `lib-test-gaps` |
 | --- | --- | --- | --- |
-| `lib/modules.nix` | 822 | 182 | 77% |
-| `lib/options.nix` | 212 | 77 | 63% |
-| `lib/types.nix` | 906 | 292 | 67% |
+| `lib/modules.nix` | 822 | 182 | 163 |
+| `lib/options.nix` | 212 (215 after the `mergeDefaultOption` fix) | 77 | 57 |
+| `lib/types.nix` | 906 | 292 | 252 |
+
+The last column is a rerun with the tests of
+[`lib-test-gaps`](https://github.com/Princemachiavelli/nixpkgs/tree/lib-test-gaps),
+which address the gaps below. For `modules.nix`, 175 survived that rerun, and
+its last commit kills 12 more (`meta` beside `config`, and the `description`
+and `apply` declaration conflicts), checked mutant by mutant against
+`misc.nix`. [`survivors.jsonl`](survivors.jsonl) has these survivors for the
+three files; for the other files it still has those of the first run. What
+survives is mostly error and warning text, which `misc.nix` cannot see,
+deprecated types (`loaOf`), `submoduleWith`'s type-merge internals, and the
+order of `extendModules`' module lists.
 
 **`types.nix`: `.check` is tested only through `evalModules`.** Types with a
 v2 merge (`nullOr`, `either`, `listOf`, `coercedTo`, ...) check their
