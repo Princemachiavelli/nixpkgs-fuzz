@@ -23,8 +23,11 @@ nix run github:Princemachiavelli/nixpkgs-fuzz#fuzz -- -n 300 -s 1 -r 5 props she
 
 `nixpkgs-mutate [-j JOBS] [-o OUT.jsonl] FILE...` writes one JSON line per
 mutant with its status (`survived` or `killed:<test>`). Every file's tests
-must first pass on the unedited tree. Set `MUTANT_WORKDIR` to a directory on
-the same file system as the tree, so copies are hard links, and
+must first pass on the unedited tree. Scratch copies of `lib/` go in a temporary
+directory, or in `MUTANT_WORKDIR` if set. Keep that outside the nixpkgs tree: it
+holds private Nix stores, whose files are read-only, while mutants run (each is
+made writable and removed after its mutant). On the same file system as the
+tree, copies are hard links and faster. Set
 `MUTANT_TIMEOUT` (seconds, default 60) for the module-system files, whose
 `modules.sh` takes about 45 s. Compare against [`survivors.jsonl`](survivors.jsonl),
 the survivors of the last full run.

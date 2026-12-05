@@ -92,8 +92,8 @@ run_one() {
   printf '{"file":"%s","id":"%s","status":"%s"}\n' "$file" "$id" "$status"
 }
 export -f run_one
-# Copies are hard links when the work directory shares the tree's file system,
-# so put MUTANT_WORKDIR there for speed.
+# Copies are hard links when the work directory shares the tree's file system.
+# Keep MUTANT_WORKDIR outside the tree: it holds private, read-only stores.
 if [[ -n ${MUTANT_WORKDIR:-} ]]; then
   workdir=$MUTANT_WORKDIR
 else
