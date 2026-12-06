@@ -1,416 +1,3 @@
-{"file":"lib/strings.nix","line":209,"op":"if-negate","orig":"list == [ ] || length list == 1","repl":"!(list == [ ] || length list == 1)","scope":"intersperse"}
-{"file":"lib/strings.nix","line":209,"op":"eq","orig":"==","repl":"!=","scope":"intersperse"}
-{"file":"lib/strings.nix","line":209,"op":"or","orig":"||","repl":"&&","scope":"intersperse"}
-{"file":"lib/strings.nix","line":209,"op":"eq","orig":"==","repl":"!=","scope":"intersperse"}
-{"file":"lib/strings.nix","line":209,"op":"int+1","orig":"1","repl":"2","scope":"intersperse"}
-{"file":"lib/strings.nix","line":209,"op":"int0","orig":"1","repl":"0","scope":"intersperse"}
-{"file":"lib/strings.nix","line":213,"op":"list-empty","orig":"[ separator x ]","repl":"[ ]","scope":"intersperse"}
-{"file":"lib/strings.nix","line":550,"op":"str-empty","orig":"\"(.*)\"","repl":"\"\"","scope":"trimWith/matchRegex"}
-{"file":"lib/strings.nix","line":594,"op":"str-empty","orig":"\":\"","repl":"\"\"","scope":"makeSearchPath/concatColons"}
-{"file":"lib/strings.nix","line":598,"op":"if-negate","orig":"path != null","repl":"!(path != null)","scope":"makeSearchPath/concatPaths"}
-{"file":"lib/strings.nix","line":598,"op":"neq","orig":"!=","repl":"==","scope":"makeSearchPath/concatPaths"}
-{"file":"lib/strings.nix","line":598,"op":"list-empty","orig":"[ (path + \"/\" + subDir) ]","repl":"[ ]","scope":"makeSearchPath/concatPaths"}
-{"file":"lib/strings.nix","line":598,"op":"strcat-lhs","orig":"path + \"/\"","repl":"(path)","scope":"makeSearchPath/concatPaths"}
-{"file":"lib/strings.nix","line":598,"op":"strcat-rhs","orig":"path + \"/\"","repl":"(\"/\")","scope":"makeSearchPath/concatPaths"}
-{"file":"lib/strings.nix","line":598,"op":"add","orig":"+","repl":"-","scope":"makeSearchPath/concatPaths"}
-{"file":"lib/strings.nix","line":598,"op":"str-empty","orig":"\"/\"","repl":"\"\"","scope":"makeSearchPath/concatPaths"}
-{"file":"lib/strings.nix","line":598,"op":"add","orig":"+","repl":"-","scope":"makeSearchPath/concatPaths"}
-{"file":"lib/strings.nix","line":680,"op":"str-empty","orig":"\"lib\"","repl":"\"\"","scope":"makeLibraryPath"}
-{"file":"lib/strings.nix","line":680,"op":"str-empty","orig":"\"lib\"","repl":"\"\"","scope":"makeLibraryPath"}
-{"file":"lib/strings.nix","line":739,"op":"str-empty","orig":"\"bin\"","repl":"\"\"","scope":"makeBinPath"}
-{"file":"lib/strings.nix","line":739,"op":"str-empty","orig":"\"bin\"","repl":"\"\"","scope":"makeBinPath"}
-{"file":"lib/strings.nix","line":772,"op":"str-empty","orig":"'' lib.strings.normalizePath: The argument (${toString s}...","repl":"\"\"","scope":"normalizePath"}
-{"file":"lib/strings.nix","line":849,"op":"str-empty","orig":"'' lib.strings.hasPrefix: The first argument (${toString ...","repl":"\"\"","scope":"hasPrefix"}
-{"file":"lib/strings.nix","line":893,"op":"str-empty","orig":"'' lib.strings.hasSuffix: The first argument (${toString ...","repl":"\"\"","scope":"hasSuffix"}
-{"file":"lib/strings.nix","line":946,"op":"str-empty","orig":"'' lib.strings.hasInfix: The first argument (${toString i...","repl":"\"\"","scope":"hasInfix"}
-{"file":"lib/strings.nix","line":1151,"op":"str-empty","orig":"\"A\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1152,"op":"str-empty","orig":"\"B\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1153,"op":"str-empty","orig":"\"C\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1154,"op":"str-empty","orig":"\"D\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1155,"op":"str-empty","orig":"\"E\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1156,"op":"str-empty","orig":"\"F\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1157,"op":"str-empty","orig":"\"G\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1159,"op":"str-empty","orig":"\"I\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1160,"op":"str-empty","orig":"\"J\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1161,"op":"str-empty","orig":"\"K\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1162,"op":"str-empty","orig":"\"L\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1163,"op":"str-empty","orig":"\"M\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1164,"op":"str-empty","orig":"\"N\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1165,"op":"str-empty","orig":"\"O\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1166,"op":"str-empty","orig":"\"P\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1167,"op":"str-empty","orig":"\"Q\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1168,"op":"str-empty","orig":"\"R\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1169,"op":"str-empty","orig":"\"S\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1170,"op":"str-empty","orig":"\"T\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1171,"op":"str-empty","orig":"\"U\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1172,"op":"str-empty","orig":"\"V\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1174,"op":"str-empty","orig":"\"X\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1175,"op":"str-empty","orig":"\"Y\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1176,"op":"str-empty","orig":"\"Z\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1177,"op":"str-empty","orig":"\"a\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1178,"op":"str-empty","orig":"\"b\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1179,"op":"str-empty","orig":"\"c\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1182,"op":"str-empty","orig":"\"f\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1183,"op":"str-empty","orig":"\"g\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1184,"op":"str-empty","orig":"\"h\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1185,"op":"str-empty","orig":"\"i\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1186,"op":"str-empty","orig":"\"j\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1187,"op":"str-empty","orig":"\"k\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1189,"op":"str-empty","orig":"\"m\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1190,"op":"str-empty","orig":"\"n\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1192,"op":"str-empty","orig":"\"p\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1193,"op":"str-empty","orig":"\"q\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1195,"op":"str-empty","orig":"\"s\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1196,"op":"str-empty","orig":"\"t\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1197,"op":"str-empty","orig":"\"u\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1198,"op":"str-empty","orig":"\"v\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1199,"op":"str-empty","orig":"\"w\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1200,"op":"str-empty","orig":"\"x\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1201,"op":"str-empty","orig":"\"y\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1202,"op":"str-empty","orig":"\"z\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1203,"op":"str-empty","orig":"\"0\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1204,"op":"str-empty","orig":"\"1\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1206,"op":"str-empty","orig":"\"3\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1208,"op":"str-empty","orig":"\"5\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1209,"op":"str-empty","orig":"\"6\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1210,"op":"str-empty","orig":"\"7\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1211,"op":"str-empty","orig":"\"8\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1212,"op":"str-empty","orig":"\"9\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1213,"op":"str-empty","orig":"\"-\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1214,"op":"str-empty","orig":"\"_\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1215,"op":"str-empty","orig":"\".\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1216,"op":"str-empty","orig":"\"~\"","repl":"\"\"","scope":"escapeURL/unreserved"}
-{"file":"lib/strings.nix","line":1372,"op":"str-empty","orig":"\"toShellVar: ${name} is not a valid shell variable name\"","repl":"\"\"","scope":"toShellVar"}
-{"file":"lib/strings.nix","line":1377,"op":"str-empty","orig":"\" \"","repl":"\"\"","scope":"toShellVar"}
-{"file":"lib/strings.nix","line":1446,"op":"list-empty","orig":"[ \"$\" ]","repl":"[ ]","scope":"escapeNixString/escapeDollars"}
-{"file":"lib/strings.nix","line":1509,"op":"str-empty","orig":"\"else\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1510,"op":"str-empty","orig":"\"if\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1511,"op":"str-empty","orig":"\"in\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1512,"op":"str-empty","orig":"\"inherit\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1513,"op":"str-empty","orig":"\"let\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1514,"op":"str-empty","orig":"\"or\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1515,"op":"str-empty","orig":"\"rec\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1516,"op":"str-empty","orig":"\"then\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1517,"op":"str-empty","orig":"\"with\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
-{"file":"lib/strings.nix","line":1639,"op":"int+1","orig":"1","repl":"2","scope":"toSentenceCase/getLastChar"}
-{"file":"lib/strings.nix","line":1643,"op":"str-empty","orig":"\"toSentenceCase does only accepts string values, but got ...","repl":"\"\"","scope":"toSentenceCase"}
-{"file":"lib/strings.nix","line":1682,"op":"str-empty","orig":"\"toCamelCase does only accepts string values, but got ${t...","repl":"\"\"","scope":"toCamelCase"}
-{"file":"lib/strings.nix","line":1700,"op":"gt","orig":">","repl":">=","scope":"toCamelCase/first"}
-{"file":"lib/strings.nix","line":1700,"op":"int+1","orig":"0","repl":"1","scope":"toCamelCase/first"}
-{"file":"lib/strings.nix","line":1701,"op":"gt","orig":">","repl":">=","scope":"toCamelCase/rest"}
-{"file":"lib/strings.nix","line":1701,"op":"int0","orig":"1","repl":"0","scope":"toCamelCase/rest"}
-{"file":"lib/strings.nix","line":1757,"op":"int+1","orig":"0","repl":"1","scope":"addContextFrom/substring'"}
-{"file":"lib/strings.nix","line":1878,"op":"int+1","orig":"0","repl":"1","scope":"splitStringBy/go/prevChar"}
-{"file":"lib/strings.nix","line":1887,"op":"int+1","orig":"0","repl":"1","scope":"splitStringBy"}
-{"file":"lib/strings.nix","line":1924,"op":"int+1","orig":"1","repl":"2","scope":"removePrefix/stripPrefix"}
-{"file":"lib/strings.nix","line":1929,"op":"str-empty","orig":"'' lib.strings.removePrefix: The first argument (${toStri...","repl":"\"\"","scope":"removePrefix"}
-{"file":"lib/strings.nix","line":1974,"op":"str-empty","orig":"'' lib.strings.removeSuffix: The first argument (${toStri...","repl":"\"\"","scope":"removeSuffix"}
-{"file":"lib/strings.nix","line":1983,"op":"le","orig":"<=","repl":"<","scope":"removeSuffix"}
-{"file":"lib/strings.nix","line":1983,"op":"and","orig":"&&","repl":"||","scope":"removeSuffix"}
-{"file":"lib/strings.nix","line":2018,"op":"eq","orig":"==","repl":"!=","scope":"versionOlder"}
-{"file":"lib/strings.nix","line":2018,"op":"int+1","orig":"1","repl":"2","scope":"versionOlder"}
-{"file":"lib/strings.nix","line":2018,"op":"int0","orig":"1","repl":"0","scope":"versionOlder"}
-{"file":"lib/strings.nix","line":2052,"op":"int+1","orig":"1","repl":"2","scope":"versionAtLeast"}
-{"file":"lib/strings.nix","line":2087,"op":"if-negate","orig":"isString x","repl":"!(isString x)","scope":"getName"}
-{"file":"lib/strings.nix","line":2087,"op":"or-default","orig":"x.pname or (parse x.name)","repl":"((parse x.name))","scope":"getName"}
-{"file":"lib/strings.nix","line":2087,"op":"or-drop","orig":"x.pname or (parse x.name)","repl":"(x.pname)","scope":"getName"}
-{"file":"lib/strings.nix","line":2122,"op":"if-negate","orig":"isString x","repl":"!(isString x)","scope":"getVersion"}
-{"file":"lib/strings.nix","line":2122,"op":"or-default","orig":"x.version or (parse x.name)","repl":"((parse x.name))","scope":"getVersion"}
-{"file":"lib/strings.nix","line":2122,"op":"or-drop","orig":"x.version or (parse x.name)","repl":"(x.version)","scope":"getVersion"}
-{"file":"lib/strings.nix","line":2159,"op":"str-empty","orig":"\"/\"","repl":"\"\"","scope":"nameFromURL/components"}
-{"file":"lib/strings.nix","line":2163,"op":"assert-drop","orig":"assert name != filename; name","repl":"name","scope":"nameFromURL"}
-{"file":"lib/strings.nix","line":2163,"op":"neq","orig":"!=","repl":"==","scope":"nameFromURL"}
-{"file":"lib/strings.nix","line":2206,"op":"list-empty","orig":"[ \"BOOL\" \"FILEPATH\" \"PATH\" \"STRING\" \"INTERNAL\" \"LIST\" ]","repl":"[ ]","scope":"cmakeOptionType/types"}
-{"file":"lib/strings.nix","line":2207,"op":"str-empty","orig":"\"BOOL\"","repl":"\"\"","scope":"cmakeOptionType/types"}
-{"file":"lib/strings.nix","line":2208,"op":"str-empty","orig":"\"FILEPATH\"","repl":"\"\"","scope":"cmakeOptionType/types"}
-{"file":"lib/strings.nix","line":2209,"op":"str-empty","orig":"\"PATH\"","repl":"\"\"","scope":"cmakeOptionType/types"}
-{"file":"lib/strings.nix","line":2210,"op":"str-empty","orig":"\"STRING\"","repl":"\"\"","scope":"cmakeOptionType/types"}
-{"file":"lib/strings.nix","line":2211,"op":"str-empty","orig":"\"INTERNAL\"","repl":"\"\"","scope":"cmakeOptionType/types"}
-{"file":"lib/strings.nix","line":2212,"op":"str-empty","orig":"\"LIST\"","repl":"\"\"","scope":"cmakeOptionType/types"}
-{"file":"lib/strings.nix","line":2219,"op":"assert-drop","orig":"assert (isString value); \"-D${feature}:${toUpper type}=${...","repl":"\"-D${feature}:${toUpper type}=${value}\"","scope":"cmakeOptionType"}
-{"file":"lib/strings.nix","line":2220,"op":"str-empty","orig":"\"-D${feature}:${toUpper type}=${value}\"","repl":"\"\"","scope":"cmakeOptionType"}
-{"file":"lib/strings.nix","line":2254,"op":"str-empty","orig":"\"bool\"","repl":"\"\"","scope":"cmakeBool"}
-{"file":"lib/strings.nix","line":2254,"op":"if-negate","orig":"flag","repl":"!(flag)","scope":"cmakeBool"}
-{"file":"lib/strings.nix","line":2254,"op":"str-empty","orig":"\"TRUE\"","repl":"\"\"","scope":"cmakeBool"}
-{"file":"lib/strings.nix","line":2254,"op":"str-empty","orig":"\"FALSE\"","repl":"\"\"","scope":"cmakeBool"}
-{"file":"lib/strings.nix","line":2286,"op":"str-empty","orig":"\"string\"","repl":"\"\"","scope":"cmakeFeature"}
-{"file":"lib/strings.nix","line":2319,"op":"assert-drop","orig":"assert (isString feature); assert (isString value); \"-D${...","repl":"assert (isString value); \"-D${feature}=${value}\"","scope":"mesonOption"}
-{"file":"lib/strings.nix","line":2320,"op":"assert-drop","orig":"assert (isString value); \"-D${feature}=${value}\"","repl":"\"-D${feature}=${value}\"","scope":"mesonOption"}
-{"file":"lib/strings.nix","line":2321,"op":"str-empty","orig":"\"-D${feature}=${value}\"","repl":"\"\"","scope":"mesonOption"}
-{"file":"lib/strings.nix","line":2356,"op":"assert-drop","orig":"assert (isBool flag); mesonOption condition (boolToString...","repl":"mesonOption condition (boolToString flag)","scope":"mesonBool"}
-{"file":"lib/strings.nix","line":2392,"op":"assert-drop","orig":"assert (isBool flag); mesonOption feature (if flag then \"...","repl":"mesonOption feature (if flag then \"enabled\" else \"disabled\")","scope":"mesonEnable"}
-{"file":"lib/strings.nix","line":2393,"op":"if-negate","orig":"flag","repl":"!(flag)","scope":"mesonEnable"}
-{"file":"lib/strings.nix","line":2393,"op":"str-empty","orig":"\"enabled\"","repl":"\"\"","scope":"mesonEnable"}
-{"file":"lib/strings.nix","line":2393,"op":"str-empty","orig":"\"disabled\"","repl":"\"\"","scope":"mesonEnable"}
-{"file":"lib/strings.nix","line":2429,"op":"assert-drop","orig":"assert isString feature; # e.g. passing openssl instead o...","repl":"\"--${if flag then \"enable\" else \"disable\"}-${feature}\"","scope":"enableFeature"}
-{"file":"lib/strings.nix","line":2430,"op":"str-empty","orig":"\"--${if flag then \"enable\" else \"disable\"}-${feature}\"","repl":"\"\"","scope":"enableFeature"}
-{"file":"lib/strings.nix","line":2430,"op":"if-negate","orig":"flag","repl":"!(flag)","scope":"enableFeature"}
-{"file":"lib/strings.nix","line":2430,"op":"str-empty","orig":"\"enable\"","repl":"\"\"","scope":"enableFeature"}
-{"file":"lib/strings.nix","line":2430,"op":"str-empty","orig":"\"disable\"","repl":"\"\"","scope":"enableFeature"}
-{"file":"lib/strings.nix","line":2468,"op":"add","orig":"+","repl":"-","scope":"enableFeatureAs"}
-{"file":"lib/strings.nix","line":2468,"op":"str-empty","orig":"\"=${value}\"","repl":"\"\"","scope":"enableFeatureAs"}
-{"file":"lib/strings.nix","line":2503,"op":"assert-drop","orig":"assert isString feature; # e.g. passing openssl instead o...","repl":"\"--${if flag then \"with\" else \"without\"}-${feature}\"","scope":"withFeature"}
-{"file":"lib/strings.nix","line":2504,"op":"str-empty","orig":"\"--${if flag then \"with\" else \"without\"}-${feature}\"","repl":"\"\"","scope":"withFeature"}
-{"file":"lib/strings.nix","line":2504,"op":"if-negate","orig":"flag","repl":"!(flag)","scope":"withFeature"}
-{"file":"lib/strings.nix","line":2504,"op":"str-empty","orig":"\"with\"","repl":"\"\"","scope":"withFeature"}
-{"file":"lib/strings.nix","line":2504,"op":"str-empty","orig":"\"without\"","repl":"\"\"","scope":"withFeature"}
-{"file":"lib/strings.nix","line":2542,"op":"add","orig":"+","repl":"-","scope":"withFeatureAs"}
-{"file":"lib/strings.nix","line":2542,"op":"str-empty","orig":"\"=${value}\"","repl":"\"\"","scope":"withFeatureAs"}
-{"file":"lib/strings.nix","line":2587,"op":"str-empty","orig":"\"fixedWidthString: requested string length (${toString wi...","repl":"\"\"","scope":"fixedWidthString"}
-{"file":"lib/strings.nix","line":2618,"op":"str-empty","orig":"\"0\"","repl":"\"\"","scope":"fixedWidthNumber"}
-{"file":"lib/strings.nix","line":2653,"op":"eq","orig":"==","repl":"!=","scope":"floatToString/precise"}
-{"file":"lib/strings.nix","line":2655,"op":"unary-drop","orig":"!precise","repl":"(precise)","scope":"floatToString"}
-{"file":"lib/strings.nix","line":2655,"op":"str-empty","orig":"\"Imprecise conversion from float to string ${result}\"","repl":"\"\"","scope":"floatToString"}
-{"file":"lib/strings.nix","line":2676,"op":"list-empty","orig":"[ \"null\" \"int\" \"float\" \"bool\" ]","repl":"[ ]","scope":"isConvertibleWithToString/types"}
-{"file":"lib/strings.nix","line":2677,"op":"str-empty","orig":"\"null\"","repl":"\"\"","scope":"isConvertibleWithToString/types"}
-{"file":"lib/strings.nix","line":2678,"op":"str-empty","orig":"\"int\"","repl":"\"\"","scope":"isConvertibleWithToString/types"}
-{"file":"lib/strings.nix","line":2679,"op":"str-empty","orig":"\"float\"","repl":"\"\"","scope":"isConvertibleWithToString/types"}
-{"file":"lib/strings.nix","line":2680,"op":"str-empty","orig":"\"bool\"","repl":"\"\"","scope":"isConvertibleWithToString/types"}
-{"file":"lib/strings.nix","line":2683,"op":"or","orig":"||","repl":"&&","scope":"isConvertibleWithToString"}
-{"file":"lib/strings.nix","line":2683,"op":"or","orig":"||","repl":"&&","scope":"isConvertibleWithToString"}
-{"file":"lib/strings.nix","line":2683,"op":"and","orig":"&&","repl":"||","scope":"isConvertibleWithToString"}
-{"file":"lib/strings.nix","line":2813,"op":"str-empty","orig":"\"toInt: Could not convert ${escapeNixString str} to int.\"","repl":"\"\"","scope":"toInt/generalError"}
-{"file":"lib/strings.nix","line":2821,"op":"str-empty","orig":"\"toInt: Ambiguity in interpretation of ${escapeNixString ...","repl":"\"\"","scope":"toInt"}
-{"file":"lib/strings.nix","line":2869,"op":"str-empty","orig":"\"0+\"","repl":"\"\"","scope":"toIntBase10/matchZero"}
-{"file":"lib/strings.nix","line":2884,"op":"str-empty","orig":"\"toIntBase10: Could not convert ${escapeNixString str} to...","repl":"\"\"","scope":"toIntBase10/generalError"}
-{"file":"lib/strings.nix","line":2929,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"fileContents/removeNewlineSuffix"}
-{"file":"lib/strings.nix","line":2968,"op":"le","orig":"<=","repl":"<","scope":"sanitizeDerivationName"}
-{"file":"lib/strings.nix","line":2968,"op":"int+1","orig":"207","repl":"208","scope":"sanitizeDerivationName"}
-{"file":"lib/strings.nix","line":2968,"op":"int0","orig":"207","repl":"0","scope":"sanitizeDerivationName"}
-{"file":"lib/strings.nix","line":2984,"op":"int+1","orig":"1","repl":"2","scope":"sanitizeDerivationName"}
-{"file":"lib/strings.nix","line":3028,"op":"int+1","orig":"1","repl":"2","scope":"levenshtein/arr"}
-{"file":"lib/strings.nix","line":3028,"op":"int+1","orig":"1","repl":"2","scope":"levenshtein/arr"}
-{"file":"lib/strings.nix","line":3040,"op":"int+1","orig":"1","repl":"2","scope":"levenshtein/dist"}
-{"file":"lib/strings.nix","line":3040,"op":"int+1","orig":"1","repl":"2","scope":"levenshtein/dist"}
-{"file":"lib/strings.nix","line":3067,"op":"ge","orig":">=","repl":">","scope":"commonPrefixLength/go"}
-{"file":"lib/strings.nix","line":3151,"op":"le","orig":"<=","repl":"<","scope":"levenshteinAtMost/infixDifferAtMost1"}
-{"file":"lib/strings.nix","line":3151,"op":"int+1","orig":"1","repl":"2","scope":"levenshteinAtMost/infixDifferAtMost1"}
-{"file":"lib/strings.nix","line":3151,"op":"int0","orig":"1","repl":"0","scope":"levenshteinAtMost/infixDifferAtMost1"}
-{"file":"lib/strings.nix","line":3174,"op":"sub","orig":"-","repl":"+","scope":"levenshteinAtMost/infixDifferAtMost2/xdell"}
-{"file":"lib/strings.nix","line":3174,"op":"int0","orig":"1","repl":"0","scope":"levenshteinAtMost/infixDifferAtMost2/xdell"}
-{"file":"lib/strings.nix","line":3176,"op":"sub","orig":"-","repl":"+","scope":"levenshteinAtMost/infixDifferAtMost2/ydell"}
-{"file":"lib/strings.nix","line":3176,"op":"int0","orig":"1","repl":"0","scope":"levenshteinAtMost/infixDifferAtMost2/ydell"}
-{"file":"lib/strings.nix","line":3181,"op":"int+1","orig":"2","repl":"3","scope":"levenshteinAtMost/infixDifferAtMost2"}
-{"file":"lib/strings.nix","line":3197,"op":"le","orig":"<=","repl":"<","scope":"levenshteinAtMost"}
-{"file":"lib/strings.nix","line":3218,"op":"int0","orig":"1","repl":"0","scope":"levenshteinAtMost/f"}
-{"file":"lib/strings.nix","line":3220,"op":"int0","orig":"2","repl":"0","scope":"levenshteinAtMost/f"}
-{"file":"lib/lists.nix","line":59,"op":"list-empty","orig":"[ x ]","repl":"[ ]","scope":"singleton"}
-{"file":"lib/lists.nix","line":148,"op":"str-empty","orig":"\"fold is a removed alias of foldr, use it instead\"","repl":"\"\"","scope":"fold"}
-{"file":"lib/lists.nix","line":346,"op":"add","orig":"+","repl":"-","scope":"imap1"}
-{"file":"lib/lists.nix","line":346,"op":"int+1","orig":"1","repl":"2","scope":"imap1"}
-{"file":"lib/lists.nix","line":346,"op":"int0","orig":"1","repl":"0","scope":"imap1"}
-{"file":"lib/lists.nix","line":476,"op":"neq","orig":"!=","repl":"==","scope":"remove"}
-{"file":"lib/lists.nix","line":530,"op":"if-negate","orig":"len == 0","repl":"!(len == 0)","scope":"findSingle"}
-{"file":"lib/lists.nix","line":530,"op":"eq","orig":"==","repl":"!=","scope":"findSingle"}
-{"file":"lib/lists.nix","line":530,"op":"int+1","orig":"0","repl":"1","scope":"findSingle"}
-{"file":"lib/lists.nix","line":532,"op":"if-negate","orig":"len != 1","repl":"!(len != 1)","scope":"findSingle"}
-{"file":"lib/lists.nix","line":532,"op":"neq","orig":"!=","repl":"==","scope":"findSingle"}
-{"file":"lib/lists.nix","line":532,"op":"int+1","orig":"1","repl":"2","scope":"findSingle"}
-{"file":"lib/lists.nix","line":532,"op":"int0","orig":"1","repl":"0","scope":"findSingle"}
-{"file":"lib/lists.nix","line":765,"op":"if-negate","orig":"pred x","repl":"!(pred x)","scope":"count"}
-{"file":"lib/lists.nix","line":765,"op":"add","orig":"+","repl":"-","scope":"count"}
-{"file":"lib/lists.nix","line":765,"op":"int+1","orig":"1","repl":"2","scope":"count"}
-{"file":"lib/lists.nix","line":765,"op":"int0","orig":"1","repl":"0","scope":"count"}
-{"file":"lib/lists.nix","line":765,"op":"int+1","orig":"0","repl":"1","scope":"count"}
-{"file":"lib/lists.nix","line":901,"op":"gt","orig":">","repl":">=","scope":"range"}
-{"file":"lib/lists.nix","line":901,"op":"sub","orig":"-","repl":"+","scope":"range"}
-{"file":"lib/lists.nix","line":1028,"op":"or-drop","orig":"builtins.groupBy or ( pred: foldl' ( r: e: let key = pred...","repl":"(builtins.groupBy)","scope":"groupBy"}
-{"file":"lib/lists.nix","line":1035,"op":"update-swap","orig":"r // { ${key} = (r.${key} or [ ]) ++ [ e ]; }","repl":"{ ${key} = (r.${key} or [ ]) ++ [ e ]; } // r","scope":"groupBy"}
-{"file":"lib/lists.nix","line":1035,"op":"update-lhs","orig":"r // { ${key} = (r.${key} or [ ]) ++ [ e ]; }","repl":"(r)","scope":"groupBy"}
-{"file":"lib/lists.nix","line":1035,"op":"update-rhs","orig":"r // { ${key} = (r.${key} or [ ]) ++ [ e ]; }","repl":"({ ${key} = (r.${key} or [ ]) ++ [ e ]; })","scope":"groupBy"}
-{"file":"lib/lists.nix","line":1035,"op":"concat-swap","orig":"(r.${key} or [ ]) ++ [ e ]","repl":"[ e ] ++ (r.${key} or [ ])","scope":"groupBy/${key}"}
-{"file":"lib/lists.nix","line":1035,"op":"concat-lhs","orig":"(r.${key} or [ ]) ++ [ e ]","repl":"((r.${key} or [ ]))","scope":"groupBy/${key}"}
-{"file":"lib/lists.nix","line":1035,"op":"concat-rhs","orig":"(r.${key} or [ ]) ++ [ e ]","repl":"([ e ])","scope":"groupBy/${key}"}
-{"file":"lib/lists.nix","line":1035,"op":"or-default","orig":"r.${key} or [ ]","repl":"([ ])","scope":"groupBy/${key}"}
-{"file":"lib/lists.nix","line":1035,"op":"or-drop","orig":"r.${key} or [ ]","repl":"(r.${key})","scope":"groupBy/${key}"}
-{"file":"lib/lists.nix","line":1035,"op":"list-empty","orig":"[ e ]","repl":"[ ]","scope":"groupBy/${key}"}
-{"file":"lib/lists.nix","line":1201,"op":"if-negate","orig":"stopOnCycles && c != [ ]","repl":"!(stopOnCycles && c != [ ])","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1201,"op":"and","orig":"&&","repl":"||","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1201,"op":"neq","orig":"!=","repl":"==","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1207,"op":"if-negate","orig":"b.right == [ ]","repl":"!(b.right == [ ])","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1207,"op":"eq","orig":"==","repl":"!=","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1215,"op":"concat-swap","orig":"[ us ] ++ visited","repl":"visited ++ [ us ]","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1215,"op":"concat-lhs","orig":"[ us ] ++ visited","repl":"([ us ])","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1215,"op":"concat-rhs","orig":"[ us ] ++ visited","repl":"(visited)","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1215,"op":"list-empty","orig":"[ us ]","repl":"[ ]","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1215,"op":"concat-swap","orig":"tail b.right ++ b.wrong","repl":"b.wrong ++ tail b.right","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1215,"op":"concat-lhs","orig":"tail b.right ++ b.wrong","repl":"(tail b.right)","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1215,"op":"concat-rhs","orig":"tail b.right ++ b.wrong","repl":"(b.wrong)","scope":"listDfs/dfs'"}
-{"file":"lib/lists.nix","line":1266,"op":"true","orig":"true","repl":"false","scope":"toposort/dfs"}
-{"file":"lib/lists.nix","line":1271,"op":"concat-swap","orig":"dfsthis.visited ++ dfsthis.rest","repl":"dfsthis.rest ++ dfsthis.visited","scope":"toposort/recurse/toporest"}
-{"file":"lib/lists.nix","line":1271,"op":"concat-lhs","orig":"dfsthis.visited ++ dfsthis.rest","repl":"(dfsthis.visited)","scope":"toposort/recurse/toporest"}
-{"file":"lib/lists.nix","line":1271,"op":"concat-rhs","orig":"dfsthis.visited ++ dfsthis.rest","repl":"(dfsthis.rest)","scope":"toposort/recurse/toporest"}
-{"file":"lib/lists.nix","line":1273,"op":"if-negate","orig":"length list < 2","repl":"!(length list < 2)","scope":"toposort/recurse"}
-{"file":"lib/lists.nix","line":1273,"op":"lt","orig":"<","repl":"<=","scope":"toposort/recurse"}
-{"file":"lib/lists.nix","line":1273,"op":"int+1","orig":"2","repl":"3","scope":"toposort/recurse"}
-{"file":"lib/lists.nix","line":1273,"op":"int0","orig":"2","repl":"0","scope":"toposort/recurse"}
-{"file":"lib/lists.nix","line":1276,"op":"if-negate","orig":"dfsthis ? cycle","repl":"!(dfsthis ? cycle)","scope":"toposort/recurse"}
-{"file":"lib/lists.nix","line":1276,"op":"has-negate","orig":"dfsthis ? cycle","repl":"(!(dfsthis ? cycle))","scope":"toposort/recurse"}
-{"file":"lib/lists.nix","line":1279,"op":"concat-swap","orig":"reverseList dfsthis.visited ++ [ dfsthis.cycle ]","repl":"[ dfsthis.cycle ] ++ reverseList dfsthis.visited","scope":"toposort/recurse/cycle"}
-{"file":"lib/lists.nix","line":1279,"op":"concat-lhs","orig":"reverseList dfsthis.visited ++ [ dfsthis.cycle ]","repl":"(reverseList dfsthis.visited)","scope":"toposort/recurse/cycle"}
-{"file":"lib/lists.nix","line":1279,"op":"concat-rhs","orig":"reverseList dfsthis.visited ++ [ dfsthis.cycle ]","repl":"([ dfsthis.cycle ])","scope":"toposort/recurse/cycle"}
-{"file":"lib/lists.nix","line":1279,"op":"list-empty","orig":"[ dfsthis.cycle ]","repl":"[ ]","scope":"toposort/recurse/cycle"}
-{"file":"lib/lists.nix","line":1282,"op":"if-negate","orig":"toporest ? cycle","repl":"!(toporest ? cycle)","scope":"toposort/recurse"}
-{"file":"lib/lists.nix","line":1282,"op":"has-negate","orig":"toporest ? cycle","repl":"(!(toporest ? cycle))","scope":"toposort/recurse"}
-{"file":"lib/lists.nix","line":1288,"op":"concat-swap","orig":"[ dfsthis.minimal ] ++ toporest.result","repl":"toporest.result ++ [ dfsthis.minimal ]","scope":"toposort/recurse/result"}
-{"file":"lib/lists.nix","line":1288,"op":"concat-lhs","orig":"[ dfsthis.minimal ] ++ toporest.result","repl":"([ dfsthis.minimal ])","scope":"toposort/recurse/result"}
-{"file":"lib/lists.nix","line":1288,"op":"concat-rhs","orig":"[ dfsthis.minimal ] ++ toporest.result","repl":"(toporest.result)","scope":"toposort/recurse/result"}
-{"file":"lib/lists.nix","line":1288,"op":"list-empty","orig":"[ dfsthis.minimal ]","repl":"[ ]","scope":"toposort/recurse/result"}
-{"file":"lib/lists.nix","line":1386,"op":"lt","orig":"<","repl":"<=","scope":"sortOn"}
-{"file":"lib/lists.nix","line":1445,"op":"if-negate","orig":"a == [ ]","repl":"!(a == [ ])","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1445,"op":"eq","orig":"==","repl":"!=","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1446,"op":"if-negate","orig":"b == [ ]","repl":"!(b == [ ])","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1446,"op":"eq","orig":"==","repl":"!=","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1446,"op":"int+1","orig":"0","repl":"1","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1446,"op":"unary-drop","orig":"-1","repl":"(1)","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1446,"op":"int+1","orig":"1","repl":"2","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1446,"op":"int0","orig":"1","repl":"0","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1447,"op":"if-negate","orig":"b == [ ]","repl":"!(b == [ ])","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1447,"op":"eq","orig":"==","repl":"!=","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1448,"op":"int+1","orig":"1","repl":"2","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1448,"op":"int0","orig":"1","repl":"0","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1453,"op":"if-negate","orig":"rel == 0","repl":"!(rel == 0)","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1453,"op":"eq","orig":"==","repl":"!=","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1453,"op":"int+1","orig":"0","repl":"1","scope":"compareLists"}
-{"file":"lib/lists.nix","line":1489,"op":"if-negate","orig":"isList x","repl":"!(isList x)","scope":"naturalSort/vectorise"}
-{"file":"lib/lists.nix","line":1489,"op":"str-empty","orig":"\"(0|[1-9][0-9]*)\"","repl":"\"\"","scope":"naturalSort/vectorise"}
-{"file":"lib/lists.nix","line":1490,"op":"list-empty","orig":"[ (vectorise x) x ]","repl":"[ ]","scope":"naturalSort/prepared"}
-{"file":"lib/lists.nix","line":1494,"op":"lt","orig":"<","repl":"<=","scope":"naturalSort/less"}
-{"file":"lib/lists.nix","line":1494,"op":"int+1","orig":"0","repl":"1","scope":"naturalSort/less"}
-{"file":"lib/lists.nix","line":1496,"op":"int+1","orig":"1","repl":"2","scope":"naturalSort"}
-{"file":"lib/lists.nix","line":1496,"op":"int0","orig":"1","repl":"0","scope":"naturalSort"}
-{"file":"lib/lists.nix","line":1535,"op":"gt","orig":">","repl":">=","scope":"take"}
-{"file":"lib/lists.nix","line":1573,"op":"gt","orig":">","repl":">=","scope":"takeEnd/start"}
-{"file":"lib/lists.nix","line":1575,"op":"gt","orig":">","repl":">=","scope":"takeEnd"}
-{"file":"lib/lists.nix","line":1614,"op":"gt","orig":">","repl":">=","scope":"drop"}
-{"file":"lib/lists.nix","line":1654,"op":"gt","orig":">","repl":">=","scope":"dropEnd"}
-{"file":"lib/lists.nix","line":1656,"op":"lt","orig":"<","repl":"<=","scope":"dropEnd"}
-{"file":"lib/lists.nix","line":1656,"op":"int+1","orig":"0","repl":"1","scope":"dropEnd"}
-{"file":"lib/lists.nix","line":1734,"op":"str-empty","orig":"\"lib.lists.removePrefix: First argument is not a list pre...","repl":"\"\"","scope":"removePrefix"}
-{"file":"lib/lists.nix","line":1778,"op":"add","orig":"+","repl":"-","scope":"sublist"}
-{"file":"lib/lists.nix","line":1779,"op":"if-negate","orig":"start >= len","repl":"!(start >= len)","scope":"sublist"}
-{"file":"lib/lists.nix","line":1779,"op":"ge","orig":">=","repl":">","scope":"sublist"}
-{"file":"lib/lists.nix","line":1780,"op":"int+1","orig":"0","repl":"1","scope":"sublist"}
-{"file":"lib/lists.nix","line":1781,"op":"if-negate","orig":"start + count > len","repl":"!(start + count > len)","scope":"sublist"}
-{"file":"lib/lists.nix","line":1781,"op":"add","orig":"+","repl":"-","scope":"sublist"}
-{"file":"lib/lists.nix","line":1781,"op":"gt","orig":">","repl":">=","scope":"sublist"}
-{"file":"lib/lists.nix","line":1782,"op":"sub","orig":"-","repl":"+","scope":"sublist"}
-{"file":"lib/lists.nix","line":1893,"op":"assert-drop","orig":"assert list != [ ] || throw \"lists.last: list must not be...","repl":"elemAt list (length list - 1)","scope":"last"}
-{"file":"lib/lists.nix","line":1893,"op":"str-empty","orig":"\"lists.last: list must not be empty!\"","repl":"\"\"","scope":"last"}
-{"file":"lib/lists.nix","line":1926,"op":"assert-drop","orig":"assert list != [ ] || throw \"lists.init: list must not be...","repl":"genList (elemAt list) (length list - 1)","scope":"init"}
-{"file":"lib/lists.nix","line":1926,"op":"str-empty","orig":"\"lists.init: list must not be empty!\"","repl":"\"\"","scope":"init"}
-{"file":"lib/lists.nix","line":1949,"op":"list-empty","orig":"[ f ]","repl":"[ ]","scope":"crossLists"}
-{"file":"lib/lists.nix","line":1981,"op":"concat-swap","orig":"acc ++ [ e ]","repl":"[ e ] ++ acc","scope":"unique"}
-{"file":"lib/lists.nix","line":2116,"op":"unary-drop","orig":"!(elem x e)","repl":"((elem x e))","scope":"subtractLists"}
-{"file":"lib/lists.nix","line":2138,"op":"eq","orig":"==","repl":"!=","scope":"mutuallyExclusive"}
-{"file":"lib/lists.nix","line":2138,"op":"int+1","orig":"0","repl":"1","scope":"mutuallyExclusive"}
-{"file":"lib/lists.nix","line":2138,"op":"or","orig":"||","repl":"&&","scope":"mutuallyExclusive"}
-{"file":"lib/lists.nix","line":2138,"op":"unary-drop","orig":"!(any (x: elem x a) b)","repl":"((any (x: elem x a) b))","scope":"mutuallyExclusive"}
-{"file":"lib/lists.nix","line":2203,"op":"ge","orig":">=","repl":">","scope":"replaceElemAt"}
-{"file":"lib/lists.nix","line":2203,"op":"int+1","orig":"0","repl":"1","scope":"replaceElemAt"}
-{"file":"lib/lists.nix","line":2203,"op":"lt","orig":"<","repl":"<=","scope":"replaceElemAt"}
-{"file":"lib/lists.nix","line":2204,"op":"str-empty","orig":"\"'lists.replaceElemAt' called with index ${toString idx} ...","repl":"\"\"","scope":"replaceElemAt"}
-{"file":"lib/attrsets.nix","line":95,"op":"if-negate","orig":"n == lenAttrPath","repl":"!(n == lenAttrPath)","scope":"attrByPath/attrByPath'"}
-{"file":"lib/attrsets.nix","line":95,"op":"eq","orig":"==","repl":"!=","scope":"attrByPath/attrByPath'"}
-{"file":"lib/attrsets.nix","line":102,"op":"if-negate","orig":"s ? ${attr}","repl":"!(s ? ${attr})","scope":"attrByPath/attrByPath'"}
-{"file":"lib/attrsets.nix","line":102,"op":"has-negate","orig":"s ? ${attr}","repl":"(!(s ? ${attr}))","scope":"attrByPath/attrByPath'"}
-{"file":"lib/attrsets.nix","line":102,"op":"add","orig":"+","repl":"-","scope":"attrByPath/attrByPath'"}
-{"file":"lib/attrsets.nix","line":102,"op":"int+1","orig":"1","repl":"2","scope":"attrByPath/attrByPath'"}
-{"file":"lib/attrsets.nix","line":102,"op":"int0","orig":"1","repl":"0","scope":"attrByPath/attrByPath'"}
-{"file":"lib/attrsets.nix","line":106,"op":"int+1","orig":"0","repl":"1","scope":"attrByPath"}
-{"file":"lib/attrsets.nix","line":289,"op":"if-negate","orig":"n == len","repl":"!(n == len)","scope":"setAttrByPath/atDepth"}
-{"file":"lib/attrsets.nix","line":289,"op":"eq","orig":"==","repl":"!=","scope":"setAttrByPath/atDepth"}
-{"file":"lib/attrsets.nix","line":289,"op":"add","orig":"+","repl":"-","scope":"setAttrByPath/atDepth/${elemAt attrPath n}"}
-{"file":"lib/attrsets.nix","line":289,"op":"int+1","orig":"1","repl":"2","scope":"setAttrByPath/atDepth/${elemAt attrPath n}"}
-{"file":"lib/attrsets.nix","line":289,"op":"int0","orig":"1","repl":"0","scope":"setAttrByPath/atDepth/${elemAt attrPath n}"}
-{"file":"lib/attrsets.nix","line":291,"op":"int+1","orig":"0","repl":"1","scope":"setAttrByPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"strcat-lhs","orig":"\"cannot find attribute '\" + concatStringsSep \".\" attrPath...","repl":"(\"cannot find attribute '\" + concatStringsSep \".\" attrPath)","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"strcat-rhs","orig":"\"cannot find attribute '\" + concatStringsSep \".\" attrPath...","repl":"(\"'\")","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"strcat-lhs","orig":"\"cannot find attribute '\" + concatStringsSep \".\" attrPath","repl":"(\"cannot find attribute '\")","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"strcat-rhs","orig":"\"cannot find attribute '\" + concatStringsSep \".\" attrPath","repl":"(concatStringsSep \".\" attrPath)","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"str-empty","orig":"\"cannot find attribute '\"","repl":"\"\"","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"add","orig":"+","repl":"-","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"str-empty","orig":"\".\"","repl":"\"\"","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"add","orig":"+","repl":"-","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":337,"op":"str-empty","orig":"\"'\"","repl":"\"\"","scope":"getAttrFromPath"}
-{"file":"lib/attrsets.nix","line":468,"op":"strcat-rhs","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"(\"path tries to access the existing value.\")","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":468,"op":"str-empty","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":469,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":469,"op":"str-empty","orig":"\"not exist in the given value, but the first update to th...","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":470,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":470,"op":"str-empty","orig":"\"path tries to access the existing value.\"","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":477,"op":"false","orig":"false","repl":"true","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":489,"op":"strcat-rhs","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"(\"update an attribute inside of it.\")","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":489,"op":"strcat-rhs","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"(\"of the given value is not an attribute set, so we can't \")","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":489,"op":"str-empty","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":490,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":490,"op":"str-empty","orig":"\"be updated, but path '${showAttrPath (take prefixLength ...","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":491,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":491,"op":"str-empty","orig":"\"of the given value is not an attribute set, so we can't \"","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":492,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":492,"op":"str-empty","orig":"\"update an attribute inside of it.\"","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
-{"file":"lib/attrsets.nix","line":910,"op":"update-swap","orig":"attrs // { ${attrName} = listValue; }","repl":"{ ${attrName} = listValue; } // attrs","scope":"cartesianProduct"}
-{"file":"lib/attrsets.nix","line":1151,"op":"true","orig":"true","repl":"false","scope":"mapAttrsRecursive"}
-{"file":"lib/attrsets.nix","line":1183,"op":"if-negate","orig":"isAttrs value && cond value","repl":"!(isAttrs value && cond value)","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"and","orig":"&&","repl":"||","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"concat-swap","orig":"path ++ [ name ]","repl":"[ name ] ++ path","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"concat-lhs","orig":"path ++ [ name ]","repl":"(path)","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"concat-rhs","orig":"path ++ [ name ]","repl":"([ name ])","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"list-empty","orig":"[ name ]","repl":"[ ]","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"concat-swap","orig":"path ++ [ name ]","repl":"[ name ] ++ path","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"concat-lhs","orig":"path ++ [ name ]","repl":"(path)","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"concat-rhs","orig":"path ++ [ name ]","repl":"([ name ])","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1183,"op":"list-empty","orig":"[ name ]","repl":"[ ]","scope":"mapAttrsRecursiveCond/recurse"}
-{"file":"lib/attrsets.nix","line":1436,"op":"str-empty","orig":"\"derivation\"","repl":"\"\"","scope":"toDerivation/res/type"}
-{"file":"lib/attrsets.nix","line":1437,"op":"int+1","orig":"33","repl":"34","scope":"toDerivation/res/name"}
-{"file":"lib/attrsets.nix","line":1437,"op":"int0","orig":"33","repl":"0","scope":"toDerivation/res/name"}
-{"file":"lib/attrsets.nix","line":1437,"op":"unary-drop","orig":"-1","repl":"(1)","scope":"toDerivation/res/name"}
-{"file":"lib/attrsets.nix","line":1437,"op":"int+1","orig":"1","repl":"2","scope":"toDerivation/res/name"}
-{"file":"lib/attrsets.nix","line":1437,"op":"int0","orig":"1","repl":"0","scope":"toDerivation/res/name"}
-{"file":"lib/attrsets.nix","line":1439,"op":"list-empty","orig":"[ \"out\" ]","repl":"[ ]","scope":"toDerivation/res/outputs"}
-{"file":"lib/attrsets.nix","line":1439,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"toDerivation/res/outputs"}
-{"file":"lib/attrsets.nix","line":1441,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"toDerivation/res/outputName"}
-{"file":"lib/attrsets.nix","line":1547,"op":"or-drop","orig":"builtins.zipAttrsWith or (f: sets: zipAttrsWithNames (con...","repl":"(builtins.zipAttrsWith)","scope":"zipAttrsWith"}
-{"file":"lib/attrsets.nix","line":1708,"op":"concat-swap","orig":"attrPath ++ [ name ]","repl":"[ name ] ++ attrPath","scope":"recursiveUpdateUntil/f/here"}
-{"file":"lib/attrsets.nix","line":1708,"op":"concat-rhs","orig":"attrPath ++ [ name ]","repl":"([ name ])","scope":"recursiveUpdateUntil/f/here"}
-{"file":"lib/attrsets.nix","line":1710,"op":"int0","orig":"1","repl":"0","scope":"recursiveUpdateUntil/f"}
-{"file":"lib/attrsets.nix","line":1764,"op":"and","orig":"&&","repl":"||","scope":"recursiveUpdate"}
-{"file":"lib/attrsets.nix","line":1820,"op":"assert-drop","orig":"assert isAttrs pattern; recurse pattern","repl":"recurse pattern","scope":"matchAttrs"}
-{"file":"lib/attrsets.nix","line":1966,"op":"has-negate","orig":"pkg ? ${name}","repl":"(!(pkg ? ${name}))","scope":"getFirstOutput/outputs"}
-{"file":"lib/attrsets.nix","line":1968,"op":"if-negate","orig":"pkg.outputSpecified or false || outputs == [ ]","repl":"!(pkg.outputSpecified or false || outputs == [ ])","scope":"getFirstOutput"}
-{"file":"lib/attrsets.nix","line":1968,"op":"or-default","orig":"pkg.outputSpecified or false","repl":"(false)","scope":"getFirstOutput"}
-{"file":"lib/attrsets.nix","line":1968,"op":"or-drop","orig":"pkg.outputSpecified or false","repl":"(pkg.outputSpecified)","scope":"getFirstOutput"}
-{"file":"lib/attrsets.nix","line":1968,"op":"false","orig":"false","repl":"true","scope":"getFirstOutput"}
-{"file":"lib/attrsets.nix","line":1968,"op":"or","orig":"||","repl":"&&","scope":"getFirstOutput"}
-{"file":"lib/attrsets.nix","line":1968,"op":"eq","orig":"==","repl":"!=","scope":"getFirstOutput"}
-{"file":"lib/attrsets.nix","line":1997,"op":"str-empty","orig":"\"bin\"","repl":"\"\"","scope":"getBin"}
-{"file":"lib/attrsets.nix","line":2026,"op":"str-empty","orig":"\"lib\"","repl":"\"\"","scope":"getLib"}
-{"file":"lib/attrsets.nix","line":2055,"op":"list-empty","orig":"[ \"static\" \"lib\" \"out\" ]","repl":"[ ]","scope":"getStatic"}
-{"file":"lib/attrsets.nix","line":2056,"op":"str-empty","orig":"\"static\"","repl":"\"\"","scope":"getStatic"}
-{"file":"lib/attrsets.nix","line":2057,"op":"str-empty","orig":"\"lib\"","repl":"\"\"","scope":"getStatic"}
-{"file":"lib/attrsets.nix","line":2058,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"getStatic"}
-{"file":"lib/attrsets.nix","line":2088,"op":"str-empty","orig":"\"dev\"","repl":"\"\"","scope":"getDev"}
-{"file":"lib/attrsets.nix","line":2117,"op":"list-empty","orig":"[ \"include\" \"dev\" \"out\" ]","repl":"[ ]","scope":"getInclude"}
-{"file":"lib/attrsets.nix","line":2118,"op":"str-empty","orig":"\"include\"","repl":"\"\"","scope":"getInclude"}
-{"file":"lib/attrsets.nix","line":2119,"op":"str-empty","orig":"\"dev\"","repl":"\"\"","scope":"getInclude"}
-{"file":"lib/attrsets.nix","line":2120,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"getInclude"}
-{"file":"lib/attrsets.nix","line":2150,"op":"str-empty","orig":"\"man\"","repl":"\"\"","scope":"getMan"}
-{"file":"lib/attrsets.nix","line":2206,"op":"true","orig":"true","repl":"false","scope":"recurseIntoAttrs/doRecurse/recurseForDerivations"}
-{"file":"lib/attrsets.nix","line":2209,"op":"update-swap","orig":"attrs // doRecurse","repl":"doRecurse // attrs","scope":"recurseIntoAttrs"}
-{"file":"lib/attrsets.nix","line":2209,"op":"update-lhs","orig":"attrs // doRecurse","repl":"(attrs)","scope":"recurseIntoAttrs"}
-{"file":"lib/attrsets.nix","line":2209,"op":"update-rhs","orig":"attrs // doRecurse","repl":"(doRecurse)","scope":"recurseIntoAttrs"}
-{"file":"lib/attrsets.nix","line":2229,"op":"false","orig":"false","repl":"true","scope":"dontRecurseIntoAttrs/dontRecurse/recurseForDerivations"}
-{"file":"lib/attrsets.nix","line":2232,"op":"update-swap","orig":"attrs // dontRecurse","repl":"dontRecurse // attrs","scope":"dontRecurseIntoAttrs"}
-{"file":"lib/attrsets.nix","line":2232,"op":"update-lhs","orig":"attrs // dontRecurse","repl":"(attrs)","scope":"dontRecurseIntoAttrs"}
-{"file":"lib/attrsets.nix","line":2232,"op":"update-rhs","orig":"attrs // dontRecurse","repl":"(dontRecurse)","scope":"dontRecurseIntoAttrs"}
-{"file":"lib/attrsets.nix","line":2258,"op":"str-empty","orig":"\" \"","repl":"\"\"","scope":"unionOfDisjoint/collisions"}
-{"file":"lib/attrsets.nix","line":2260,"op":"str-empty","orig":"\"unionOfDisjoint: collision on ${name}; complete list: ${...","repl":"\"\"","scope":"unionOfDisjoint/mask"}
-{"file":"lib/attrsets.nix","line":2263,"op":"update-swap","orig":"(x // y) // mask","repl":"mask // (x // y)","scope":"unionOfDisjoint"}
-{"file":"lib/attrsets.nix","line":2263,"op":"update-lhs","orig":"(x // y) // mask","repl":"((x // y))","scope":"unionOfDisjoint"}
-{"file":"lib/attrsets.nix","line":2263,"op":"update-rhs","orig":"(x // y) // mask","repl":"(mask)","scope":"unionOfDisjoint"}
-{"file":"lib/attrsets.nix","line":2263,"op":"update-swap","orig":"x // y","repl":"y // x","scope":"unionOfDisjoint"}
-{"file":"lib/attrsets.nix","line":2263,"op":"update-lhs","orig":"x // y","repl":"(x)","scope":"unionOfDisjoint"}
-{"file":"lib/attrsets.nix","line":2263,"op":"update-rhs","orig":"x // y","repl":"(y)","scope":"unionOfDisjoint"}
 {"file":"lib/trivial.nix","line":191,"op":"concat-swap","orig":"x ++ y","repl":"y ++ x","scope":"concat"}
 {"file":"lib/trivial.nix","line":191,"op":"concat-lhs","orig":"x ++ y","repl":"(x)","scope":"concat"}
 {"file":"lib/trivial.nix","line":191,"op":"concat-rhs","orig":"x ++ y","repl":"(y)","scope":"concat"}
@@ -495,14 +82,6 @@
 {"file":"lib/trivial.nix","line":1356,"op":"assert-drop","orig":"assert (i >= 0); go i","repl":"go i","scope":"toBaseDigits"}
 {"file":"lib/trivial.nix","line":1356,"op":"ge","orig":">=","repl":">","scope":"toBaseDigits"}
 {"file":"lib/trivial.nix","line":1356,"op":"int+1","orig":"0","repl":"1","scope":"toBaseDigits"}
-{"file":"lib/versions.nix","line":56,"op":"int+1","orig":"0","repl":"1","scope":"major"}
-{"file":"lib/versions.nix","line":84,"op":"int+1","orig":"1","repl":"2","scope":"minor"}
-{"file":"lib/versions.nix","line":84,"op":"int0","orig":"1","repl":"0","scope":"minor"}
-{"file":"lib/versions.nix","line":112,"op":"int+1","orig":"2","repl":"3","scope":"patch"}
-{"file":"lib/versions.nix","line":112,"op":"int0","orig":"2","repl":"0","scope":"patch"}
-{"file":"lib/versions.nix","line":141,"op":"str-empty","orig":"\".\"","repl":"\"\"","scope":"majorMinor"}
-{"file":"lib/versions.nix","line":141,"op":"int+1","orig":"2","repl":"3","scope":"majorMinor"}
-{"file":"lib/versions.nix","line":141,"op":"int0","orig":"2","repl":"0","scope":"majorMinor"}
 {"file":"lib/generators.nix","line":96,"op":"strcat-lhs","orig":"\"generators.mkValueStringDefault: \" + \"${t} not supported...","repl":"(\"generators.mkValueStringDefault: \")","scope":"mkValueStringDefault/err"}
 {"file":"lib/generators.nix","line":96,"op":"strcat-rhs","orig":"\"generators.mkValueStringDefault: \" + \"${t} not supported...","repl":"(\"${t} not supported: ${toPretty { } v}\")","scope":"mkValueStringDefault/err"}
 {"file":"lib/generators.nix","line":96,"op":"str-empty","orig":"\"generators.mkValueStringDefault: \"","repl":"\"\"","scope":"mkValueStringDefault/err"}
@@ -705,16 +284,6 @@
 {"file":"lib/customisation.nix","line":877,"op":"update-lhs","orig":"removeAttrs previous excludeDrvArgNames // extendDrvArgs ...","repl":"(removeAttrs previous excludeDrvArgNames)","scope":"extendMkDerivation/__functor"}
 {"file":"lib/customisation.nix","line":877,"op":"update-rhs","orig":"removeAttrs previous excludeDrvArgNames // extendDrvArgs ...","repl":"(extendDrvArgs final previous)","scope":"extendMkDerivation/__functor"}
 {"file":"lib/customisation.nix","line":883,"op":"update-rhs","orig":"optionalAttrs inheritFunctionArgs (removeAttrs (functionA...","repl":"(functionArgs (extendDrvArgs { }))","scope":"extendMkDerivation/__functionArgs"}
-{"file":"lib/asserts.nix","line":53,"op":"or","orig":"||","repl":"&&","scope":"assertMsg"}
-{"file":"lib/asserts.nix","line":96,"op":"str-empty","orig":"\"${name} must be one of ${lib.generators.toPretty { } xs}...","repl":"\"\"","scope":"assertOneOf"}
-{"file":"lib/asserts.nix","line":145,"op":"str-empty","orig":"\"each element in ${name} must be one of ${lib.generators....","repl":"\"\"","scope":"assertEachOneOf"}
-{"file":"lib/asserts.nix","line":198,"op":"str-empty","orig":"\"message\"","repl":"\"\"","scope":"checkAssertWarn/failedAssertions"}
-{"file":"lib/asserts.nix","line":198,"op":"unary-drop","orig":"!x.assertion","repl":"(x.assertion)","scope":"checkAssertWarn/failedAssertions"}
-{"file":"lib/asserts.nix","line":200,"op":"if-negate","orig":"failedAssertions != [ ]","repl":"!(failedAssertions != [ ])","scope":"checkAssertWarn"}
-{"file":"lib/asserts.nix","line":200,"op":"neq","orig":"!=","repl":"==","scope":"checkAssertWarn"}
-{"file":"lib/asserts.nix","line":201,"op":"str-empty","orig":"\"\\nFailed assertions:\\n${concatStringsSep \"\\n\" (map (x: \"...","repl":"\"\"","scope":"checkAssertWarn"}
-{"file":"lib/asserts.nix","line":201,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"checkAssertWarn"}
-{"file":"lib/asserts.nix","line":201,"op":"str-empty","orig":"\"- ${x}\"","repl":"\"\"","scope":"checkAssertWarn"}
 {"file":"lib/meta.nix","line":58,"op":"if-negate","orig":"drv ? overrideAttrs","repl":"!(drv ? overrideAttrs)","scope":"addMetaAttrs"}
 {"file":"lib/meta.nix","line":58,"op":"has-negate","orig":"drv ? overrideAttrs","repl":"(!(drv ? overrideAttrs))","scope":"addMetaAttrs"}
 {"file":"lib/meta.nix","line":60,"op":"update-swap","orig":"(old.meta or { }) // newAttrs","repl":"newAttrs // (old.meta or { })","scope":"addMetaAttrs/meta"}
@@ -777,29 +346,6 @@
 {"file":"lib/meta.nix","line":659,"op":"str-empty","orig":"\"lib.meta.getDarwinApp': The second argument \\\"${y}\\\" mus...","repl":"\"\"","scope":"getDarwinApp'"}
 {"file":"lib/meta.nix","line":660,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"getDarwinApp'"}
 {"file":"lib/meta.nix","line":712,"op":"str-empty","orig":"\"*\"","repl":"\"\"","scope":"cpeFullVersionWithVendor/update"}
-{"file":"lib/strings-with-deps.nix","line":134,"op":"if-negate","orig":"todo == [ ]","repl":"!(todo == [ ])","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":134,"op":"eq","orig":"==","repl":"!=","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":143,"op":"if-negate","orig":"isAttrs entry","repl":"!(isAttrs entry)","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":149,"op":"concat-swap","orig":"x.result ++ [ entry.text ] ++ y.result","repl":"[ entry.text ] ++ y.result ++ x.result","scope":"textClosureList/f/result"}
-{"file":"lib/strings-with-deps.nix","line":149,"op":"concat-lhs","orig":"x.result ++ [ entry.text ] ++ y.result","repl":"(x.result)","scope":"textClosureList/f/result"}
-{"file":"lib/strings-with-deps.nix","line":149,"op":"concat-rhs","orig":"x.result ++ [ entry.text ] ++ y.result","repl":"([ entry.text ] ++ y.result)","scope":"textClosureList/f/result"}
-{"file":"lib/strings-with-deps.nix","line":149,"op":"concat-swap","orig":"[ entry.text ] ++ y.result","repl":"y.result ++ [ entry.text ]","scope":"textClosureList/f/result"}
-{"file":"lib/strings-with-deps.nix","line":149,"op":"concat-lhs","orig":"[ entry.text ] ++ y.result","repl":"([ entry.text ])","scope":"textClosureList/f/result"}
-{"file":"lib/strings-with-deps.nix","line":149,"op":"concat-rhs","orig":"[ entry.text ] ++ y.result","repl":"(y.result)","scope":"textClosureList/f/result"}
-{"file":"lib/strings-with-deps.nix","line":149,"op":"list-empty","orig":"[ entry.text ]","repl":"[ ]","scope":"textClosureList/f/result"}
-{"file":"lib/strings-with-deps.nix","line":152,"op":"if-negate","orig":"done ? ${entry}","repl":"!(done ? ${entry})","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":152,"op":"has-negate","orig":"done ? ${entry}","repl":"(!(done ? ${entry}))","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":156,"op":"update-swap","orig":"done // listToAttrs [ { name = entry; value = 1; } ]","repl":"listToAttrs [ { name = entry; value = 1; } ] // done","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":156,"op":"update-lhs","orig":"done // listToAttrs [ { name = entry; value = 1; } ]","repl":"(done)","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":156,"op":"update-rhs","orig":"done // listToAttrs [ { name = entry; value = 1; } ]","repl":"(listToAttrs [ { name = entry; value = 1; } ])","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":157,"op":"list-empty","orig":"[ { name = entry; value = 1; } ]","repl":"[ ]","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":160,"op":"int+1","orig":"1","repl":"2","scope":"textClosureList/f/value"}
-{"file":"lib/strings-with-deps.nix","line":160,"op":"int0","orig":"1","repl":"0","scope":"textClosureList/f/value"}
-{"file":"lib/strings-with-deps.nix","line":163,"op":"concat-swap","orig":"[ predefined.${entry} ] ++ tail todo","repl":"tail todo ++ [ predefined.${entry} ]","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":163,"op":"concat-lhs","orig":"[ predefined.${entry} ] ++ tail todo","repl":"([ predefined.${entry} ])","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":163,"op":"concat-rhs","orig":"[ predefined.${entry} ] ++ tail todo","repl":"(tail todo)","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":163,"op":"list-empty","orig":"[ predefined.${entry} ]","repl":"[ ]","scope":"textClosureList/f"}
-{"file":"lib/strings-with-deps.nix","line":169,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"textClosureMap"}
 {"file":"lib/debug.nix","line":80,"op":"if-negate","orig":"pred","repl":"!(pred)","scope":"traceIf"}
 {"file":"lib/debug.nix","line":223,"op":"if-negate","orig":"isList v","repl":"!(isList v)","scope":"traceSeqN/snip"}
 {"file":"lib/debug.nix","line":224,"op":"str-empty","orig":"\"[…]\"","repl":"\"\"","scope":"traceSeqN/snip"}
@@ -1856,10 +1402,548 @@
 {"file":"lib/path/default.nix","line":669,"op":"int+1","orig":"0","repl":"1","scope":"subpath.join"}
 {"file":"lib/path/default.nix","line":716,"op":"str-empty","orig":"'' lib.path.subpath.components: Argument is not a valid s...","repl":"\"\"","scope":"subpath.components"}
 {"file":"lib/path/default.nix","line":815,"op":"str-empty","orig":"'' lib.path.subpath.normalise: Argument is not a valid su...","repl":"\"\"","scope":"subpath.normalise"}
+{"file":"lib/strings.nix","line":209,"op":"int+1","orig":"1","repl":"2","scope":"intersperse"}
+{"file":"lib/strings.nix","line":209,"op":"int0","orig":"1","repl":"0","scope":"intersperse"}
+{"file":"lib/strings.nix","line":550,"op":"str-empty","orig":"\"(.*)\"","repl":"\"\"","scope":"trimWith/matchRegex"}
+{"file":"lib/strings.nix","line":680,"op":"str-empty","orig":"\"lib\"","repl":"\"\"","scope":"makeLibraryPath"}
+{"file":"lib/strings.nix","line":680,"op":"str-empty","orig":"\"lib\"","repl":"\"\"","scope":"makeLibraryPath"}
+{"file":"lib/strings.nix","line":739,"op":"str-empty","orig":"\"bin\"","repl":"\"\"","scope":"makeBinPath"}
+{"file":"lib/strings.nix","line":739,"op":"str-empty","orig":"\"bin\"","repl":"\"\"","scope":"makeBinPath"}
+{"file":"lib/strings.nix","line":772,"op":"str-empty","orig":"'' lib.strings.normalizePath: The argument (${toString s}...","repl":"\"\"","scope":"normalizePath"}
+{"file":"lib/strings.nix","line":849,"op":"str-empty","orig":"'' lib.strings.hasPrefix: The first argument (${toString ...","repl":"\"\"","scope":"hasPrefix"}
+{"file":"lib/strings.nix","line":893,"op":"str-empty","orig":"'' lib.strings.hasSuffix: The first argument (${toString ...","repl":"\"\"","scope":"hasSuffix"}
+{"file":"lib/strings.nix","line":946,"op":"str-empty","orig":"'' lib.strings.hasInfix: The first argument (${toString i...","repl":"\"\"","scope":"hasInfix"}
+{"file":"lib/strings.nix","line":1151,"op":"str-empty","orig":"\"A\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1152,"op":"str-empty","orig":"\"B\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1153,"op":"str-empty","orig":"\"C\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1154,"op":"str-empty","orig":"\"D\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1155,"op":"str-empty","orig":"\"E\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1156,"op":"str-empty","orig":"\"F\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1157,"op":"str-empty","orig":"\"G\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1159,"op":"str-empty","orig":"\"I\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1160,"op":"str-empty","orig":"\"J\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1161,"op":"str-empty","orig":"\"K\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1162,"op":"str-empty","orig":"\"L\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1163,"op":"str-empty","orig":"\"M\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1164,"op":"str-empty","orig":"\"N\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1165,"op":"str-empty","orig":"\"O\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1166,"op":"str-empty","orig":"\"P\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1167,"op":"str-empty","orig":"\"Q\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1168,"op":"str-empty","orig":"\"R\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1169,"op":"str-empty","orig":"\"S\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1170,"op":"str-empty","orig":"\"T\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1171,"op":"str-empty","orig":"\"U\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1172,"op":"str-empty","orig":"\"V\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1174,"op":"str-empty","orig":"\"X\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1175,"op":"str-empty","orig":"\"Y\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1176,"op":"str-empty","orig":"\"Z\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1177,"op":"str-empty","orig":"\"a\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1178,"op":"str-empty","orig":"\"b\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1179,"op":"str-empty","orig":"\"c\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1182,"op":"str-empty","orig":"\"f\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1183,"op":"str-empty","orig":"\"g\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1184,"op":"str-empty","orig":"\"h\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1185,"op":"str-empty","orig":"\"i\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1186,"op":"str-empty","orig":"\"j\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1187,"op":"str-empty","orig":"\"k\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1189,"op":"str-empty","orig":"\"m\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1190,"op":"str-empty","orig":"\"n\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1192,"op":"str-empty","orig":"\"p\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1193,"op":"str-empty","orig":"\"q\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1195,"op":"str-empty","orig":"\"s\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1196,"op":"str-empty","orig":"\"t\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1197,"op":"str-empty","orig":"\"u\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1198,"op":"str-empty","orig":"\"v\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1199,"op":"str-empty","orig":"\"w\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1200,"op":"str-empty","orig":"\"x\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1201,"op":"str-empty","orig":"\"y\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1202,"op":"str-empty","orig":"\"z\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1203,"op":"str-empty","orig":"\"0\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1204,"op":"str-empty","orig":"\"1\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1206,"op":"str-empty","orig":"\"3\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1208,"op":"str-empty","orig":"\"5\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1209,"op":"str-empty","orig":"\"6\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1210,"op":"str-empty","orig":"\"7\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1211,"op":"str-empty","orig":"\"8\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1212,"op":"str-empty","orig":"\"9\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1213,"op":"str-empty","orig":"\"-\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1214,"op":"str-empty","orig":"\"_\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1215,"op":"str-empty","orig":"\".\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1216,"op":"str-empty","orig":"\"~\"","repl":"\"\"","scope":"escapeURL/unreserved"}
+{"file":"lib/strings.nix","line":1372,"op":"str-empty","orig":"\"toShellVar: ${name} is not a valid shell variable name\"","repl":"\"\"","scope":"toShellVar"}
+{"file":"lib/strings.nix","line":1377,"op":"str-empty","orig":"\" \"","repl":"\"\"","scope":"toShellVar"}
+{"file":"lib/strings.nix","line":1446,"op":"list-empty","orig":"[ \"$\" ]","repl":"[ ]","scope":"escapeNixString/escapeDollars"}
+{"file":"lib/strings.nix","line":1509,"op":"str-empty","orig":"\"else\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1510,"op":"str-empty","orig":"\"if\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1511,"op":"str-empty","orig":"\"in\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1512,"op":"str-empty","orig":"\"inherit\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1513,"op":"str-empty","orig":"\"let\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1514,"op":"str-empty","orig":"\"or\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1515,"op":"str-empty","orig":"\"rec\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1516,"op":"str-empty","orig":"\"then\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1517,"op":"str-empty","orig":"\"with\"","repl":"\"\"","scope":"escapeNixIdentifier/nixKeywords"}
+{"file":"lib/strings.nix","line":1639,"op":"int+1","orig":"1","repl":"2","scope":"toSentenceCase/getLastChar"}
+{"file":"lib/strings.nix","line":1643,"op":"str-empty","orig":"\"toSentenceCase does only accepts string values, but got ...","repl":"\"\"","scope":"toSentenceCase"}
+{"file":"lib/strings.nix","line":1682,"op":"str-empty","orig":"\"toCamelCase does only accepts string values, but got ${t...","repl":"\"\"","scope":"toCamelCase"}
+{"file":"lib/strings.nix","line":1700,"op":"gt","orig":">","repl":">=","scope":"toCamelCase/first"}
+{"file":"lib/strings.nix","line":1700,"op":"int+1","orig":"0","repl":"1","scope":"toCamelCase/first"}
+{"file":"lib/strings.nix","line":1701,"op":"gt","orig":">","repl":">=","scope":"toCamelCase/rest"}
+{"file":"lib/strings.nix","line":1701,"op":"int0","orig":"1","repl":"0","scope":"toCamelCase/rest"}
+{"file":"lib/strings.nix","line":1757,"op":"int+1","orig":"0","repl":"1","scope":"addContextFrom/substring'"}
+{"file":"lib/strings.nix","line":1878,"op":"int+1","orig":"0","repl":"1","scope":"splitStringBy/go/prevChar"}
+{"file":"lib/strings.nix","line":1887,"op":"int+1","orig":"0","repl":"1","scope":"splitStringBy"}
+{"file":"lib/strings.nix","line":1924,"op":"int+1","orig":"1","repl":"2","scope":"removePrefix/stripPrefix"}
+{"file":"lib/strings.nix","line":1929,"op":"str-empty","orig":"'' lib.strings.removePrefix: The first argument (${toStri...","repl":"\"\"","scope":"removePrefix"}
+{"file":"lib/strings.nix","line":1974,"op":"str-empty","orig":"'' lib.strings.removeSuffix: The first argument (${toStri...","repl":"\"\"","scope":"removeSuffix"}
+{"file":"lib/strings.nix","line":1983,"op":"le","orig":"<=","repl":"<","scope":"removeSuffix"}
+{"file":"lib/strings.nix","line":1983,"op":"and","orig":"&&","repl":"||","scope":"removeSuffix"}
+{"file":"lib/strings.nix","line":2018,"op":"eq","orig":"==","repl":"!=","scope":"versionOlder"}
+{"file":"lib/strings.nix","line":2018,"op":"int+1","orig":"1","repl":"2","scope":"versionOlder"}
+{"file":"lib/strings.nix","line":2018,"op":"int0","orig":"1","repl":"0","scope":"versionOlder"}
+{"file":"lib/strings.nix","line":2052,"op":"int+1","orig":"1","repl":"2","scope":"versionAtLeast"}
+{"file":"lib/strings.nix","line":2087,"op":"if-negate","orig":"isString x","repl":"!(isString x)","scope":"getName"}
+{"file":"lib/strings.nix","line":2087,"op":"or-default","orig":"x.pname or (parse x.name)","repl":"((parse x.name))","scope":"getName"}
+{"file":"lib/strings.nix","line":2087,"op":"or-drop","orig":"x.pname or (parse x.name)","repl":"(x.pname)","scope":"getName"}
+{"file":"lib/strings.nix","line":2122,"op":"if-negate","orig":"isString x","repl":"!(isString x)","scope":"getVersion"}
+{"file":"lib/strings.nix","line":2122,"op":"or-default","orig":"x.version or (parse x.name)","repl":"((parse x.name))","scope":"getVersion"}
+{"file":"lib/strings.nix","line":2122,"op":"or-drop","orig":"x.version or (parse x.name)","repl":"(x.version)","scope":"getVersion"}
+{"file":"lib/strings.nix","line":2159,"op":"str-empty","orig":"\"/\"","repl":"\"\"","scope":"nameFromURL/components"}
+{"file":"lib/strings.nix","line":2163,"op":"assert-drop","orig":"assert name != filename; name","repl":"name","scope":"nameFromURL"}
+{"file":"lib/strings.nix","line":2163,"op":"neq","orig":"!=","repl":"==","scope":"nameFromURL"}
+{"file":"lib/strings.nix","line":2206,"op":"list-empty","orig":"[ \"BOOL\" \"FILEPATH\" \"PATH\" \"STRING\" \"INTERNAL\" \"LIST\" ]","repl":"[ ]","scope":"cmakeOptionType/types"}
+{"file":"lib/strings.nix","line":2207,"op":"str-empty","orig":"\"BOOL\"","repl":"\"\"","scope":"cmakeOptionType/types"}
+{"file":"lib/strings.nix","line":2208,"op":"str-empty","orig":"\"FILEPATH\"","repl":"\"\"","scope":"cmakeOptionType/types"}
+{"file":"lib/strings.nix","line":2209,"op":"str-empty","orig":"\"PATH\"","repl":"\"\"","scope":"cmakeOptionType/types"}
+{"file":"lib/strings.nix","line":2210,"op":"str-empty","orig":"\"STRING\"","repl":"\"\"","scope":"cmakeOptionType/types"}
+{"file":"lib/strings.nix","line":2211,"op":"str-empty","orig":"\"INTERNAL\"","repl":"\"\"","scope":"cmakeOptionType/types"}
+{"file":"lib/strings.nix","line":2212,"op":"str-empty","orig":"\"LIST\"","repl":"\"\"","scope":"cmakeOptionType/types"}
+{"file":"lib/strings.nix","line":2219,"op":"assert-drop","orig":"assert (isString value); \"-D${feature}:${toUpper type}=${...","repl":"\"-D${feature}:${toUpper type}=${value}\"","scope":"cmakeOptionType"}
+{"file":"lib/strings.nix","line":2220,"op":"str-empty","orig":"\"-D${feature}:${toUpper type}=${value}\"","repl":"\"\"","scope":"cmakeOptionType"}
+{"file":"lib/strings.nix","line":2254,"op":"str-empty","orig":"\"bool\"","repl":"\"\"","scope":"cmakeBool"}
+{"file":"lib/strings.nix","line":2254,"op":"if-negate","orig":"flag","repl":"!(flag)","scope":"cmakeBool"}
+{"file":"lib/strings.nix","line":2254,"op":"str-empty","orig":"\"TRUE\"","repl":"\"\"","scope":"cmakeBool"}
+{"file":"lib/strings.nix","line":2254,"op":"str-empty","orig":"\"FALSE\"","repl":"\"\"","scope":"cmakeBool"}
+{"file":"lib/strings.nix","line":2286,"op":"str-empty","orig":"\"string\"","repl":"\"\"","scope":"cmakeFeature"}
+{"file":"lib/strings.nix","line":2319,"op":"assert-drop","orig":"assert (isString feature); assert (isString value); \"-D${...","repl":"assert (isString value); \"-D${feature}=${value}\"","scope":"mesonOption"}
+{"file":"lib/strings.nix","line":2320,"op":"assert-drop","orig":"assert (isString value); \"-D${feature}=${value}\"","repl":"\"-D${feature}=${value}\"","scope":"mesonOption"}
+{"file":"lib/strings.nix","line":2321,"op":"str-empty","orig":"\"-D${feature}=${value}\"","repl":"\"\"","scope":"mesonOption"}
+{"file":"lib/strings.nix","line":2356,"op":"assert-drop","orig":"assert (isBool flag); mesonOption condition (boolToString...","repl":"mesonOption condition (boolToString flag)","scope":"mesonBool"}
+{"file":"lib/strings.nix","line":2392,"op":"assert-drop","orig":"assert (isBool flag); mesonOption feature (if flag then \"...","repl":"mesonOption feature (if flag then \"enabled\" else \"disabled\")","scope":"mesonEnable"}
+{"file":"lib/strings.nix","line":2393,"op":"if-negate","orig":"flag","repl":"!(flag)","scope":"mesonEnable"}
+{"file":"lib/strings.nix","line":2393,"op":"str-empty","orig":"\"enabled\"","repl":"\"\"","scope":"mesonEnable"}
+{"file":"lib/strings.nix","line":2393,"op":"str-empty","orig":"\"disabled\"","repl":"\"\"","scope":"mesonEnable"}
+{"file":"lib/strings.nix","line":2429,"op":"assert-drop","orig":"assert isString feature; # e.g. passing openssl instead o...","repl":"\"--${if flag then \"enable\" else \"disable\"}-${feature}\"","scope":"enableFeature"}
+{"file":"lib/strings.nix","line":2430,"op":"str-empty","orig":"\"--${if flag then \"enable\" else \"disable\"}-${feature}\"","repl":"\"\"","scope":"enableFeature"}
+{"file":"lib/strings.nix","line":2430,"op":"if-negate","orig":"flag","repl":"!(flag)","scope":"enableFeature"}
+{"file":"lib/strings.nix","line":2430,"op":"str-empty","orig":"\"enable\"","repl":"\"\"","scope":"enableFeature"}
+{"file":"lib/strings.nix","line":2430,"op":"str-empty","orig":"\"disable\"","repl":"\"\"","scope":"enableFeature"}
+{"file":"lib/strings.nix","line":2468,"op":"add","orig":"+","repl":"-","scope":"enableFeatureAs"}
+{"file":"lib/strings.nix","line":2468,"op":"str-empty","orig":"\"=${value}\"","repl":"\"\"","scope":"enableFeatureAs"}
+{"file":"lib/strings.nix","line":2503,"op":"assert-drop","orig":"assert isString feature; # e.g. passing openssl instead o...","repl":"\"--${if flag then \"with\" else \"without\"}-${feature}\"","scope":"withFeature"}
+{"file":"lib/strings.nix","line":2504,"op":"str-empty","orig":"\"--${if flag then \"with\" else \"without\"}-${feature}\"","repl":"\"\"","scope":"withFeature"}
+{"file":"lib/strings.nix","line":2504,"op":"if-negate","orig":"flag","repl":"!(flag)","scope":"withFeature"}
+{"file":"lib/strings.nix","line":2504,"op":"str-empty","orig":"\"with\"","repl":"\"\"","scope":"withFeature"}
+{"file":"lib/strings.nix","line":2504,"op":"str-empty","orig":"\"without\"","repl":"\"\"","scope":"withFeature"}
+{"file":"lib/strings.nix","line":2542,"op":"add","orig":"+","repl":"-","scope":"withFeatureAs"}
+{"file":"lib/strings.nix","line":2542,"op":"str-empty","orig":"\"=${value}\"","repl":"\"\"","scope":"withFeatureAs"}
+{"file":"lib/strings.nix","line":2587,"op":"str-empty","orig":"\"fixedWidthString: requested string length (${toString wi...","repl":"\"\"","scope":"fixedWidthString"}
+{"file":"lib/strings.nix","line":2618,"op":"str-empty","orig":"\"0\"","repl":"\"\"","scope":"fixedWidthNumber"}
+{"file":"lib/strings.nix","line":2653,"op":"eq","orig":"==","repl":"!=","scope":"floatToString/precise"}
+{"file":"lib/strings.nix","line":2655,"op":"unary-drop","orig":"!precise","repl":"(precise)","scope":"floatToString"}
+{"file":"lib/strings.nix","line":2655,"op":"str-empty","orig":"\"Imprecise conversion from float to string ${result}\"","repl":"\"\"","scope":"floatToString"}
+{"file":"lib/strings.nix","line":2676,"op":"list-empty","orig":"[ \"null\" \"int\" \"float\" \"bool\" ]","repl":"[ ]","scope":"isConvertibleWithToString/types"}
+{"file":"lib/strings.nix","line":2677,"op":"str-empty","orig":"\"null\"","repl":"\"\"","scope":"isConvertibleWithToString/types"}
+{"file":"lib/strings.nix","line":2678,"op":"str-empty","orig":"\"int\"","repl":"\"\"","scope":"isConvertibleWithToString/types"}
+{"file":"lib/strings.nix","line":2679,"op":"str-empty","orig":"\"float\"","repl":"\"\"","scope":"isConvertibleWithToString/types"}
+{"file":"lib/strings.nix","line":2680,"op":"str-empty","orig":"\"bool\"","repl":"\"\"","scope":"isConvertibleWithToString/types"}
+{"file":"lib/strings.nix","line":2683,"op":"or","orig":"||","repl":"&&","scope":"isConvertibleWithToString"}
+{"file":"lib/strings.nix","line":2683,"op":"or","orig":"||","repl":"&&","scope":"isConvertibleWithToString"}
+{"file":"lib/strings.nix","line":2813,"op":"str-empty","orig":"\"toInt: Could not convert ${escapeNixString str} to int.\"","repl":"\"\"","scope":"toInt/generalError"}
+{"file":"lib/strings.nix","line":2821,"op":"str-empty","orig":"\"toInt: Ambiguity in interpretation of ${escapeNixString ...","repl":"\"\"","scope":"toInt"}
+{"file":"lib/strings.nix","line":2869,"op":"str-empty","orig":"\"0+\"","repl":"\"\"","scope":"toIntBase10/matchZero"}
+{"file":"lib/strings.nix","line":2884,"op":"str-empty","orig":"\"toIntBase10: Could not convert ${escapeNixString str} to...","repl":"\"\"","scope":"toIntBase10/generalError"}
+{"file":"lib/strings.nix","line":2929,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"fileContents/removeNewlineSuffix"}
+{"file":"lib/strings.nix","line":2968,"op":"le","orig":"<=","repl":"<","scope":"sanitizeDerivationName"}
+{"file":"lib/strings.nix","line":2968,"op":"int+1","orig":"207","repl":"208","scope":"sanitizeDerivationName"}
+{"file":"lib/strings.nix","line":2968,"op":"int0","orig":"207","repl":"0","scope":"sanitizeDerivationName"}
+{"file":"lib/strings.nix","line":2984,"op":"int+1","orig":"1","repl":"2","scope":"sanitizeDerivationName"}
+{"file":"lib/strings.nix","line":3028,"op":"int+1","orig":"1","repl":"2","scope":"levenshtein/arr"}
+{"file":"lib/strings.nix","line":3028,"op":"int+1","orig":"1","repl":"2","scope":"levenshtein/arr"}
+{"file":"lib/strings.nix","line":3040,"op":"int+1","orig":"1","repl":"2","scope":"levenshtein/dist"}
+{"file":"lib/strings.nix","line":3040,"op":"int+1","orig":"1","repl":"2","scope":"levenshtein/dist"}
+{"file":"lib/strings.nix","line":3067,"op":"ge","orig":">=","repl":">","scope":"commonPrefixLength/go"}
+{"file":"lib/strings.nix","line":3151,"op":"le","orig":"<=","repl":"<","scope":"levenshteinAtMost/infixDifferAtMost1"}
+{"file":"lib/strings.nix","line":3151,"op":"int+1","orig":"1","repl":"2","scope":"levenshteinAtMost/infixDifferAtMost1"}
+{"file":"lib/strings.nix","line":3151,"op":"int0","orig":"1","repl":"0","scope":"levenshteinAtMost/infixDifferAtMost1"}
+{"file":"lib/strings.nix","line":3174,"op":"sub","orig":"-","repl":"+","scope":"levenshteinAtMost/infixDifferAtMost2/xdell"}
+{"file":"lib/strings.nix","line":3174,"op":"int0","orig":"1","repl":"0","scope":"levenshteinAtMost/infixDifferAtMost2/xdell"}
+{"file":"lib/strings.nix","line":3176,"op":"sub","orig":"-","repl":"+","scope":"levenshteinAtMost/infixDifferAtMost2/ydell"}
+{"file":"lib/strings.nix","line":3176,"op":"int0","orig":"1","repl":"0","scope":"levenshteinAtMost/infixDifferAtMost2/ydell"}
+{"file":"lib/strings.nix","line":3181,"op":"int+1","orig":"2","repl":"3","scope":"levenshteinAtMost/infixDifferAtMost2"}
+{"file":"lib/strings.nix","line":3197,"op":"le","orig":"<=","repl":"<","scope":"levenshteinAtMost"}
+{"file":"lib/strings.nix","line":3218,"op":"int0","orig":"1","repl":"0","scope":"levenshteinAtMost/f"}
+{"file":"lib/strings.nix","line":3220,"op":"int0","orig":"2","repl":"0","scope":"levenshteinAtMost/f"}
+{"file":"lib/lists.nix","line":59,"op":"list-empty","orig":"[ x ]","repl":"[ ]","scope":"singleton"}
+{"file":"lib/lists.nix","line":148,"op":"str-empty","orig":"\"fold is a removed alias of foldr, use it instead\"","repl":"\"\"","scope":"fold"}
+{"file":"lib/lists.nix","line":346,"op":"add","orig":"+","repl":"-","scope":"imap1"}
+{"file":"lib/lists.nix","line":346,"op":"int+1","orig":"1","repl":"2","scope":"imap1"}
+{"file":"lib/lists.nix","line":346,"op":"int0","orig":"1","repl":"0","scope":"imap1"}
+{"file":"lib/lists.nix","line":476,"op":"neq","orig":"!=","repl":"==","scope":"remove"}
+{"file":"lib/lists.nix","line":530,"op":"if-negate","orig":"len == 0","repl":"!(len == 0)","scope":"findSingle"}
+{"file":"lib/lists.nix","line":530,"op":"eq","orig":"==","repl":"!=","scope":"findSingle"}
+{"file":"lib/lists.nix","line":530,"op":"int+1","orig":"0","repl":"1","scope":"findSingle"}
+{"file":"lib/lists.nix","line":532,"op":"if-negate","orig":"len != 1","repl":"!(len != 1)","scope":"findSingle"}
+{"file":"lib/lists.nix","line":532,"op":"neq","orig":"!=","repl":"==","scope":"findSingle"}
+{"file":"lib/lists.nix","line":532,"op":"int+1","orig":"1","repl":"2","scope":"findSingle"}
+{"file":"lib/lists.nix","line":532,"op":"int0","orig":"1","repl":"0","scope":"findSingle"}
+{"file":"lib/lists.nix","line":765,"op":"if-negate","orig":"pred x","repl":"!(pred x)","scope":"count"}
+{"file":"lib/lists.nix","line":765,"op":"add","orig":"+","repl":"-","scope":"count"}
+{"file":"lib/lists.nix","line":765,"op":"int+1","orig":"1","repl":"2","scope":"count"}
+{"file":"lib/lists.nix","line":765,"op":"int0","orig":"1","repl":"0","scope":"count"}
+{"file":"lib/lists.nix","line":765,"op":"int+1","orig":"0","repl":"1","scope":"count"}
+{"file":"lib/lists.nix","line":901,"op":"gt","orig":">","repl":">=","scope":"range"}
+{"file":"lib/lists.nix","line":901,"op":"sub","orig":"-","repl":"+","scope":"range"}
+{"file":"lib/lists.nix","line":1028,"op":"or-drop","orig":"builtins.groupBy or ( pred: foldl' ( r: e: let key = pred...","repl":"(builtins.groupBy)","scope":"groupBy"}
+{"file":"lib/lists.nix","line":1035,"op":"update-swap","orig":"r // { ${key} = (r.${key} or [ ]) ++ [ e ]; }","repl":"{ ${key} = (r.${key} or [ ]) ++ [ e ]; } // r","scope":"groupBy"}
+{"file":"lib/lists.nix","line":1035,"op":"update-lhs","orig":"r // { ${key} = (r.${key} or [ ]) ++ [ e ]; }","repl":"(r)","scope":"groupBy"}
+{"file":"lib/lists.nix","line":1035,"op":"update-rhs","orig":"r // { ${key} = (r.${key} or [ ]) ++ [ e ]; }","repl":"({ ${key} = (r.${key} or [ ]) ++ [ e ]; })","scope":"groupBy"}
+{"file":"lib/lists.nix","line":1035,"op":"concat-swap","orig":"(r.${key} or [ ]) ++ [ e ]","repl":"[ e ] ++ (r.${key} or [ ])","scope":"groupBy/${key}"}
+{"file":"lib/lists.nix","line":1035,"op":"concat-lhs","orig":"(r.${key} or [ ]) ++ [ e ]","repl":"((r.${key} or [ ]))","scope":"groupBy/${key}"}
+{"file":"lib/lists.nix","line":1035,"op":"concat-rhs","orig":"(r.${key} or [ ]) ++ [ e ]","repl":"([ e ])","scope":"groupBy/${key}"}
+{"file":"lib/lists.nix","line":1035,"op":"or-default","orig":"r.${key} or [ ]","repl":"([ ])","scope":"groupBy/${key}"}
+{"file":"lib/lists.nix","line":1035,"op":"or-drop","orig":"r.${key} or [ ]","repl":"(r.${key})","scope":"groupBy/${key}"}
+{"file":"lib/lists.nix","line":1035,"op":"list-empty","orig":"[ e ]","repl":"[ ]","scope":"groupBy/${key}"}
+{"file":"lib/lists.nix","line":1386,"op":"lt","orig":"<","repl":"<=","scope":"sortOn"}
+{"file":"lib/lists.nix","line":1494,"op":"lt","orig":"<","repl":"<=","scope":"naturalSort/less"}
+{"file":"lib/lists.nix","line":1494,"op":"int+1","orig":"0","repl":"1","scope":"naturalSort/less"}
+{"file":"lib/lists.nix","line":1535,"op":"gt","orig":">","repl":">=","scope":"take"}
+{"file":"lib/lists.nix","line":1573,"op":"gt","orig":">","repl":">=","scope":"takeEnd/start"}
+{"file":"lib/lists.nix","line":1575,"op":"gt","orig":">","repl":">=","scope":"takeEnd"}
+{"file":"lib/lists.nix","line":1614,"op":"gt","orig":">","repl":">=","scope":"drop"}
+{"file":"lib/lists.nix","line":1654,"op":"gt","orig":">","repl":">=","scope":"dropEnd"}
+{"file":"lib/lists.nix","line":1656,"op":"lt","orig":"<","repl":"<=","scope":"dropEnd"}
+{"file":"lib/lists.nix","line":1656,"op":"int+1","orig":"0","repl":"1","scope":"dropEnd"}
+{"file":"lib/lists.nix","line":1734,"op":"str-empty","orig":"\"lib.lists.removePrefix: First argument is not a list pre...","repl":"\"\"","scope":"removePrefix"}
+{"file":"lib/lists.nix","line":1779,"op":"ge","orig":">=","repl":">","scope":"sublist"}
+{"file":"lib/lists.nix","line":1781,"op":"gt","orig":">","repl":">=","scope":"sublist"}
+{"file":"lib/lists.nix","line":1893,"op":"assert-drop","orig":"assert list != [ ] || throw \"lists.last: list must not be...","repl":"elemAt list (length list - 1)","scope":"last"}
+{"file":"lib/lists.nix","line":1893,"op":"str-empty","orig":"\"lists.last: list must not be empty!\"","repl":"\"\"","scope":"last"}
+{"file":"lib/lists.nix","line":1926,"op":"assert-drop","orig":"assert list != [ ] || throw \"lists.init: list must not be...","repl":"genList (elemAt list) (length list - 1)","scope":"init"}
+{"file":"lib/lists.nix","line":1926,"op":"str-empty","orig":"\"lists.init: list must not be empty!\"","repl":"\"\"","scope":"init"}
+{"file":"lib/lists.nix","line":1949,"op":"list-empty","orig":"[ f ]","repl":"[ ]","scope":"crossLists"}
+{"file":"lib/lists.nix","line":2116,"op":"unary-drop","orig":"!(elem x e)","repl":"((elem x e))","scope":"subtractLists"}
+{"file":"lib/lists.nix","line":2138,"op":"eq","orig":"==","repl":"!=","scope":"mutuallyExclusive"}
+{"file":"lib/lists.nix","line":2138,"op":"int+1","orig":"0","repl":"1","scope":"mutuallyExclusive"}
+{"file":"lib/lists.nix","line":2138,"op":"or","orig":"||","repl":"&&","scope":"mutuallyExclusive"}
+{"file":"lib/lists.nix","line":2138,"op":"unary-drop","orig":"!(any (x: elem x a) b)","repl":"((any (x: elem x a) b))","scope":"mutuallyExclusive"}
+{"file":"lib/lists.nix","line":2203,"op":"ge","orig":">=","repl":">","scope":"replaceElemAt"}
+{"file":"lib/lists.nix","line":2203,"op":"int+1","orig":"0","repl":"1","scope":"replaceElemAt"}
+{"file":"lib/lists.nix","line":2203,"op":"lt","orig":"<","repl":"<=","scope":"replaceElemAt"}
+{"file":"lib/lists.nix","line":2204,"op":"str-empty","orig":"\"'lists.replaceElemAt' called with index ${toString idx} ...","repl":"\"\"","scope":"replaceElemAt"}
+{"file":"lib/attrsets.nix","line":337,"op":"strcat-lhs","orig":"\"cannot find attribute '\" + concatStringsSep \".\" attrPath...","repl":"(\"cannot find attribute '\" + concatStringsSep \".\" attrPath)","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":337,"op":"strcat-rhs","orig":"\"cannot find attribute '\" + concatStringsSep \".\" attrPath...","repl":"(\"'\")","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":337,"op":"strcat-lhs","orig":"\"cannot find attribute '\" + concatStringsSep \".\" attrPath","repl":"(\"cannot find attribute '\")","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":337,"op":"strcat-rhs","orig":"\"cannot find attribute '\" + concatStringsSep \".\" attrPath","repl":"(concatStringsSep \".\" attrPath)","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":337,"op":"str-empty","orig":"\"cannot find attribute '\"","repl":"\"\"","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":337,"op":"add","orig":"+","repl":"-","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":337,"op":"str-empty","orig":"\".\"","repl":"\"\"","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":337,"op":"add","orig":"+","repl":"-","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":337,"op":"str-empty","orig":"\"'\"","repl":"\"\"","scope":"getAttrFromPath"}
+{"file":"lib/attrsets.nix","line":468,"op":"strcat-rhs","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"(\"path tries to access the existing value.\")","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":468,"op":"str-empty","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":469,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":469,"op":"str-empty","orig":"\"not exist in the given value, but the first update to th...","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":470,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":470,"op":"str-empty","orig":"\"path tries to access the existing value.\"","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":477,"op":"false","orig":"false","repl":"true","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":489,"op":"strcat-rhs","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"(\"update an attribute inside of it.\")","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":489,"op":"strcat-rhs","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"(\"of the given value is not an attribute set, so we can't \")","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":489,"op":"str-empty","orig":"\"updateManyAttrsByPath: Path '${showAttrPath updatePath}'...","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":490,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":490,"op":"str-empty","orig":"\"be updated, but path '${showAttrPath (take prefixLength ...","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":491,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":491,"op":"str-empty","orig":"\"of the given value is not an attribute set, so we can't \"","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":492,"op":"add","orig":"+","repl":"-","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":492,"op":"str-empty","orig":"\"update an attribute inside of it.\"","repl":"\"\"","scope":"updateManyAttrsByPath/go/withNestedMods"}
+{"file":"lib/attrsets.nix","line":910,"op":"update-swap","orig":"attrs // { ${attrName} = listValue; }","repl":"{ ${attrName} = listValue; } // attrs","scope":"cartesianProduct"}
+{"file":"lib/attrsets.nix","line":1151,"op":"true","orig":"true","repl":"false","scope":"mapAttrsRecursive"}
+{"file":"lib/attrsets.nix","line":1183,"op":"if-negate","orig":"isAttrs value && cond value","repl":"!(isAttrs value && cond value)","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"and","orig":"&&","repl":"||","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"concat-swap","orig":"path ++ [ name ]","repl":"[ name ] ++ path","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"concat-lhs","orig":"path ++ [ name ]","repl":"(path)","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"concat-rhs","orig":"path ++ [ name ]","repl":"([ name ])","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"list-empty","orig":"[ name ]","repl":"[ ]","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"concat-swap","orig":"path ++ [ name ]","repl":"[ name ] ++ path","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"concat-lhs","orig":"path ++ [ name ]","repl":"(path)","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"concat-rhs","orig":"path ++ [ name ]","repl":"([ name ])","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1183,"op":"list-empty","orig":"[ name ]","repl":"[ ]","scope":"mapAttrsRecursiveCond/recurse"}
+{"file":"lib/attrsets.nix","line":1436,"op":"str-empty","orig":"\"derivation\"","repl":"\"\"","scope":"toDerivation/res/type"}
+{"file":"lib/attrsets.nix","line":1437,"op":"int+1","orig":"33","repl":"34","scope":"toDerivation/res/name"}
+{"file":"lib/attrsets.nix","line":1437,"op":"int0","orig":"33","repl":"0","scope":"toDerivation/res/name"}
+{"file":"lib/attrsets.nix","line":1437,"op":"unary-drop","orig":"-1","repl":"(1)","scope":"toDerivation/res/name"}
+{"file":"lib/attrsets.nix","line":1437,"op":"int+1","orig":"1","repl":"2","scope":"toDerivation/res/name"}
+{"file":"lib/attrsets.nix","line":1437,"op":"int0","orig":"1","repl":"0","scope":"toDerivation/res/name"}
+{"file":"lib/attrsets.nix","line":1439,"op":"list-empty","orig":"[ \"out\" ]","repl":"[ ]","scope":"toDerivation/res/outputs"}
+{"file":"lib/attrsets.nix","line":1439,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"toDerivation/res/outputs"}
+{"file":"lib/attrsets.nix","line":1441,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"toDerivation/res/outputName"}
+{"file":"lib/attrsets.nix","line":1547,"op":"or-drop","orig":"builtins.zipAttrsWith or (f: sets: zipAttrsWithNames (con...","repl":"(builtins.zipAttrsWith)","scope":"zipAttrsWith"}
+{"file":"lib/attrsets.nix","line":1708,"op":"concat-swap","orig":"attrPath ++ [ name ]","repl":"[ name ] ++ attrPath","scope":"recursiveUpdateUntil/f/here"}
+{"file":"lib/attrsets.nix","line":1708,"op":"concat-rhs","orig":"attrPath ++ [ name ]","repl":"([ name ])","scope":"recursiveUpdateUntil/f/here"}
+{"file":"lib/attrsets.nix","line":1710,"op":"int0","orig":"1","repl":"0","scope":"recursiveUpdateUntil/f"}
+{"file":"lib/attrsets.nix","line":1764,"op":"and","orig":"&&","repl":"||","scope":"recursiveUpdate"}
+{"file":"lib/attrsets.nix","line":1820,"op":"assert-drop","orig":"assert isAttrs pattern; recurse pattern","repl":"recurse pattern","scope":"matchAttrs"}
+{"file":"lib/attrsets.nix","line":1966,"op":"has-negate","orig":"pkg ? ${name}","repl":"(!(pkg ? ${name}))","scope":"getFirstOutput/outputs"}
+{"file":"lib/attrsets.nix","line":1968,"op":"if-negate","orig":"pkg.outputSpecified or false || outputs == [ ]","repl":"!(pkg.outputSpecified or false || outputs == [ ])","scope":"getFirstOutput"}
+{"file":"lib/attrsets.nix","line":1968,"op":"or-default","orig":"pkg.outputSpecified or false","repl":"(false)","scope":"getFirstOutput"}
+{"file":"lib/attrsets.nix","line":1968,"op":"or-drop","orig":"pkg.outputSpecified or false","repl":"(pkg.outputSpecified)","scope":"getFirstOutput"}
+{"file":"lib/attrsets.nix","line":1968,"op":"false","orig":"false","repl":"true","scope":"getFirstOutput"}
+{"file":"lib/attrsets.nix","line":1968,"op":"or","orig":"||","repl":"&&","scope":"getFirstOutput"}
+{"file":"lib/attrsets.nix","line":1968,"op":"eq","orig":"==","repl":"!=","scope":"getFirstOutput"}
+{"file":"lib/attrsets.nix","line":1997,"op":"str-empty","orig":"\"bin\"","repl":"\"\"","scope":"getBin"}
+{"file":"lib/attrsets.nix","line":2026,"op":"str-empty","orig":"\"lib\"","repl":"\"\"","scope":"getLib"}
+{"file":"lib/attrsets.nix","line":2055,"op":"list-empty","orig":"[ \"static\" \"lib\" \"out\" ]","repl":"[ ]","scope":"getStatic"}
+{"file":"lib/attrsets.nix","line":2056,"op":"str-empty","orig":"\"static\"","repl":"\"\"","scope":"getStatic"}
+{"file":"lib/attrsets.nix","line":2057,"op":"str-empty","orig":"\"lib\"","repl":"\"\"","scope":"getStatic"}
+{"file":"lib/attrsets.nix","line":2058,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"getStatic"}
+{"file":"lib/attrsets.nix","line":2088,"op":"str-empty","orig":"\"dev\"","repl":"\"\"","scope":"getDev"}
+{"file":"lib/attrsets.nix","line":2117,"op":"list-empty","orig":"[ \"include\" \"dev\" \"out\" ]","repl":"[ ]","scope":"getInclude"}
+{"file":"lib/attrsets.nix","line":2118,"op":"str-empty","orig":"\"include\"","repl":"\"\"","scope":"getInclude"}
+{"file":"lib/attrsets.nix","line":2119,"op":"str-empty","orig":"\"dev\"","repl":"\"\"","scope":"getInclude"}
+{"file":"lib/attrsets.nix","line":2120,"op":"str-empty","orig":"\"out\"","repl":"\"\"","scope":"getInclude"}
+{"file":"lib/attrsets.nix","line":2150,"op":"str-empty","orig":"\"man\"","repl":"\"\"","scope":"getMan"}
+{"file":"lib/attrsets.nix","line":2206,"op":"true","orig":"true","repl":"false","scope":"recurseIntoAttrs/doRecurse/recurseForDerivations"}
+{"file":"lib/attrsets.nix","line":2209,"op":"update-swap","orig":"attrs // doRecurse","repl":"doRecurse // attrs","scope":"recurseIntoAttrs"}
+{"file":"lib/attrsets.nix","line":2209,"op":"update-lhs","orig":"attrs // doRecurse","repl":"(attrs)","scope":"recurseIntoAttrs"}
+{"file":"lib/attrsets.nix","line":2209,"op":"update-rhs","orig":"attrs // doRecurse","repl":"(doRecurse)","scope":"recurseIntoAttrs"}
+{"file":"lib/attrsets.nix","line":2229,"op":"false","orig":"false","repl":"true","scope":"dontRecurseIntoAttrs/dontRecurse/recurseForDerivations"}
+{"file":"lib/attrsets.nix","line":2232,"op":"update-swap","orig":"attrs // dontRecurse","repl":"dontRecurse // attrs","scope":"dontRecurseIntoAttrs"}
+{"file":"lib/attrsets.nix","line":2232,"op":"update-lhs","orig":"attrs // dontRecurse","repl":"(attrs)","scope":"dontRecurseIntoAttrs"}
+{"file":"lib/attrsets.nix","line":2232,"op":"update-rhs","orig":"attrs // dontRecurse","repl":"(dontRecurse)","scope":"dontRecurseIntoAttrs"}
+{"file":"lib/attrsets.nix","line":2258,"op":"str-empty","orig":"\" \"","repl":"\"\"","scope":"unionOfDisjoint/collisions"}
+{"file":"lib/attrsets.nix","line":2260,"op":"str-empty","orig":"\"unionOfDisjoint: collision on ${name}; complete list: ${...","repl":"\"\"","scope":"unionOfDisjoint/mask"}
+{"file":"lib/attrsets.nix","line":2263,"op":"update-swap","orig":"x // y","repl":"y // x","scope":"unionOfDisjoint"}
+{"file":"lib/asserts.nix","line":96,"op":"str-empty","orig":"\"${name} must be one of ${lib.generators.toPretty { } xs}...","repl":"\"\"","scope":"assertOneOf"}
+{"file":"lib/asserts.nix","line":145,"op":"str-empty","orig":"\"each element in ${name} must be one of ${lib.generators....","repl":"\"\"","scope":"assertEachOneOf"}
+{"file":"lib/asserts.nix","line":201,"op":"str-empty","orig":"\"\\nFailed assertions:\\n${concatStringsSep \"\\n\" (map (x: \"...","repl":"\"\"","scope":"checkAssertWarn"}
+{"file":"lib/asserts.nix","line":201,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"checkAssertWarn"}
+{"file":"lib/asserts.nix","line":201,"op":"str-empty","orig":"\"- ${x}\"","repl":"\"\"","scope":"checkAssertWarn"}
+{"file":"lib/strings-with-deps.nix","line":160,"op":"update-swap","orig":"done // listToAttrs [ { name = entry; value = 1; } ]","repl":"listToAttrs [ { name = entry; value = 1; } ] // done","scope":"textClosureList/f"}
+{"file":"lib/strings-with-deps.nix","line":164,"op":"int+1","orig":"1","repl":"2","scope":"textClosureList/f/value"}
+{"file":"lib/strings-with-deps.nix","line":164,"op":"int0","orig":"1","repl":"0","scope":"textClosureList/f/value"}
+{"file":"lib/types.nix","line":94,"op":"if-negate","orig":"pos == null","repl":"!(pos == null)","scope":"inAttrPosSuffix"}
+{"file":"lib/types.nix","line":94,"op":"eq","orig":"==","repl":"!=","scope":"inAttrPosSuffix"}
+{"file":"lib/types.nix","line":94,"op":"str-empty","orig":"\" at ${pos.file}:${toString pos.line}:${toString pos.colu...","repl":"\"\"","scope":"inAttrPosSuffix"}
+{"file":"lib/types.nix","line":156,"op":"update-swap","orig":"value // { _type = typeName; }","repl":"{ _type = typeName; } // value","scope":"setType"}
+{"file":"lib/types.nix","line":156,"op":"update-rhs","orig":"value // { _type = typeName; }","repl":"({ _type = typeName; })","scope":"setType"}
+{"file":"lib/types.nix","line":169,"op":"assert-drop","orig":"assert (f'.payload != null) == (f.payload != null); f.pay...","repl":"f.payload != null","scope":"defaultTypeMerge/hasPayload"}
+{"file":"lib/types.nix","line":185,"op":"or-drop","orig":"lib.types.${name} or null","repl":"(lib.types.${name})","scope":"defaultFunctor/type"}
+{"file":"lib/types.nix","line":417,"op":"or-drop","orig":"t.descriptionClass or null","repl":"(t.descriptionClass)","scope":"optionDescriptionPhrase"}
+{"file":"lib/types.nix","line":425,"op":"str-empty","orig":"\"<built-in module that disables checks for the purpose of...","repl":"\"\"","scope":"noCheckForDocsModule/_file"}
+{"file":"lib/types.nix","line":439,"op":"str-empty","orig":"\"raw\"","repl":"\"\"","scope":"raw/name"}
+{"file":"lib/types.nix","line":440,"op":"str-empty","orig":"\"raw value\"","repl":"\"\"","scope":"raw/description"}
+{"file":"lib/types.nix","line":441,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"raw/descriptionClass"}
+{"file":"lib/types.nix","line":484,"op":"str-empty","orig":"\"anything\"","repl":"\"\"","scope":"anything/name"}
+{"file":"lib/types.nix","line":485,"op":"str-empty","orig":"\"anything\"","repl":"\"\"","scope":"anything/description"}
+{"file":"lib/types.nix","line":486,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"anything/descriptionClass"}
+{"file":"lib/types.nix","line":492,"op":"str-empty","orig":"\"stringCoercibleSet\"","repl":"\"\"","scope":"anything/merge/getType"}
+{"file":"lib/types.nix","line":526,"op":"str-empty","orig":"\"unspecified\"","repl":"\"\"","scope":"unspecified/name"}
+{"file":"lib/types.nix","line":528,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"unspecified/descriptionClass"}
+{"file":"lib/types.nix","line":536,"op":"str-empty","orig":"\"bool\"","repl":"\"\"","scope":"bool/name"}
+{"file":"lib/types.nix","line":549,"op":"str-empty","orig":"\"boolByOr\"","repl":"\"\"","scope":"boolByOr/name"}
+{"file":"lib/types.nix","line":550,"op":"str-empty","orig":"\"boolean (merged using or)\"","repl":"\"\"","scope":"boolByOr/description"}
+{"file":"lib/types.nix","line":551,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"boolByOr/descriptionClass"}
+{"file":"lib/types.nix","line":619,"op":"le","orig":"<=","repl":"<","scope":"ints/between"}
+{"file":"lib/types.nix","line":619,"op":"str-empty","orig":"\"ints.between: lowest must be smaller than highest\"","repl":"\"\"","scope":"ints/between"}
+{"file":"lib/types.nix","line":622,"op":"str-empty","orig":"\"intBetween\"","repl":"\"\"","scope":"ints/between/name"}
+{"file":"lib/types.nix","line":633,"op":"str-empty","orig":"\"unsignedInt${toString bit}\"","repl":"\"\"","scope":"ints/unsign"}
+{"file":"lib/types.nix","line":638,"op":"str-empty","orig":"\"signedInt${toString bit}\"","repl":"\"\"","scope":"ints/sign"}
+{"file":"lib/types.nix","line":638,"op":"str-empty","orig":"\"${toString bit} bit signed integer\"","repl":"\"\"","scope":"ints/sign"}
+{"file":"lib/types.nix","line":645,"op":"str-empty","orig":"\"unsignedInt\"","repl":"\"\"","scope":"ints/unsigned/name"}
+{"file":"lib/types.nix","line":647,"op":"str-empty","orig":"\"nonRestrictiveClause\"","repl":"\"\"","scope":"ints/unsigned/descriptionClass"}
+{"file":"lib/types.nix","line":650,"op":"str-empty","orig":"\"positiveInt\"","repl":"\"\"","scope":"ints/positive/name"}
+{"file":"lib/types.nix","line":654,"op":"int+1","orig":"8","repl":"9","scope":"ints/u8"}
+{"file":"lib/types.nix","line":654,"op":"int0","orig":"8","repl":"0","scope":"ints/u8"}
+{"file":"lib/types.nix","line":655,"op":"int+1","orig":"16","repl":"17","scope":"ints/u16"}
+{"file":"lib/types.nix","line":655,"op":"int0","orig":"16","repl":"0","scope":"ints/u16"}
+{"file":"lib/types.nix","line":661,"op":"int+1","orig":"8","repl":"9","scope":"ints/s8"}
+{"file":"lib/types.nix","line":661,"op":"int0","orig":"8","repl":"0","scope":"ints/s8"}
+{"file":"lib/types.nix","line":661,"op":"int+1","orig":"256","repl":"257","scope":"ints/s8"}
+{"file":"lib/types.nix","line":662,"op":"int+1","orig":"16","repl":"17","scope":"ints/s16"}
+{"file":"lib/types.nix","line":662,"op":"int0","orig":"16","repl":"0","scope":"ints/s16"}
+{"file":"lib/types.nix","line":662,"op":"int+1","orig":"65536","repl":"65537","scope":"ints/s16"}
+{"file":"lib/types.nix","line":663,"op":"int+1","orig":"32","repl":"33","scope":"ints/s32"}
+{"file":"lib/types.nix","line":663,"op":"int0","orig":"32","repl":"0","scope":"ints/s32"}
+{"file":"lib/types.nix","line":663,"op":"int+1","orig":"4294967296","repl":"4294967297","scope":"ints/s32"}
+{"file":"lib/types.nix","line":681,"op":"str-empty","orig":"\"float\"","repl":"\"\"","scope":"float/name"}
+{"file":"lib/types.nix","line":711,"op":"str-empty","orig":"\"${builtins.toJSON lowest} and ${builtins.toJSON highest}...","repl":"\"\"","scope":"numbers/betweenDesc"}
+{"file":"lib/types.nix","line":716,"op":"le","orig":"<=","repl":"<","scope":"numbers/between"}
+{"file":"lib/types.nix","line":716,"op":"str-empty","orig":"\"numbers.between: lowest must be smaller than highest\"","repl":"\"\"","scope":"numbers/between"}
+{"file":"lib/types.nix","line":717,"op":"update-lhs","orig":"addCheck number (x: x >= lowest && x <= highest) // { nam...","repl":"(addCheck number (x: x >= lowest && x <= highest))","scope":"numbers/between"}
+{"file":"lib/types.nix","line":719,"op":"str-empty","orig":"\"numberBetween\"","repl":"\"\"","scope":"numbers/between/name"}
+{"file":"lib/types.nix","line":720,"op":"str-empty","orig":"\"integer or floating point number between ${betweenDesc l...","repl":"\"\"","scope":"numbers/between/description"}
+{"file":"lib/types.nix","line":723,"op":"update-lhs","orig":"addCheck number (x: x >= 0) // { name = \"numberNonnegativ...","repl":"(addCheck number (x: x >= 0))","scope":"numbers/nonnegative"}
+{"file":"lib/types.nix","line":724,"op":"str-empty","orig":"\"numberNonnegative\"","repl":"\"\"","scope":"numbers/nonnegative/name"}
+{"file":"lib/types.nix","line":725,"op":"str-empty","orig":"\"nonnegative integer or floating point number, meaning >=0\"","repl":"\"\"","scope":"numbers/nonnegative/description"}
+{"file":"lib/types.nix","line":726,"op":"str-empty","orig":"\"nonRestrictiveClause\"","repl":"\"\"","scope":"numbers/nonnegative/descriptionClass"}
+{"file":"lib/types.nix","line":729,"op":"str-empty","orig":"\"numberPositive\"","repl":"\"\"","scope":"numbers/positive/name"}
+{"file":"lib/types.nix","line":747,"op":"str-empty","orig":"\"nonEmptyStr\"","repl":"\"\"","scope":"nonEmptyStr/name"}
+{"file":"lib/types.nix","line":748,"op":"str-empty","orig":"\"non-empty string\"","repl":"\"\"","scope":"nonEmptyStr/description"}
+{"file":"lib/types.nix","line":749,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"nonEmptyStr/descriptionClass"}
+{"file":"lib/types.nix","line":758,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"singleLineStr/removeNewlineSuffix"}
+{"file":"lib/types.nix","line":761,"op":"str-empty","orig":"\"singleLineStr\"","repl":"\"\"","scope":"singleLineStr/name"}
+{"file":"lib/types.nix","line":762,"op":"str-empty","orig":"\"(optionally newline-terminated) single-line string\"","repl":"\"\"","scope":"singleLineStr/description"}
+{"file":"lib/types.nix","line":763,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"singleLineStr/descriptionClass"}
+{"file":"lib/types.nix","line":781,"op":"str-empty","orig":"\"strMatching\"","repl":"\"\"","scope":"strMatching/functor"}
+{"file":"lib/types.nix","line":797,"op":"str-empty","orig":"\"separatedString\"","repl":"\"\"","scope":"separatedString/name"}
+{"file":"lib/types.nix","line":818,"op":"str-empty","orig":"\",\"","repl":"\"\"","scope":"commas"}
+{"file":"lib/types.nix","line":823,"op":"str-empty","orig":"\":\"","repl":"\"\"","scope":"envVar"}
+{"file":"lib/types.nix","line":829,"op":"str-empty","orig":"\"passwdEntry ${entryType.name}\"","repl":"\"\"","scope":"passwdEntry/name"}
+{"file":"lib/types.nix","line":849,"op":"str-empty","orig":"\"attrs\"","repl":"\"\"","scope":"attrs/name"}
+{"file":"lib/types.nix","line":850,"op":"str-empty","orig":"\"attribute set\"","repl":"\"\"","scope":"attrs/description"}
+{"file":"lib/types.nix","line":854,"op":"int0","orig":"1","repl":"0","scope":"attrs/merge"}
+{"file":"lib/types.nix","line":861,"op":"str-empty","orig":"\"fileset\"","repl":"\"\"","scope":"fileset/name"}
+{"file":"lib/types.nix","line":863,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"fileset/descriptionClass"}
+{"file":"lib/types.nix","line":891,"op":"or","orig":"||","repl":"&&","scope":"package/merge"}
+{"file":"lib/types.nix","line":891,"op":"unary-drop","orig":"!hasContext res","repl":"(hasContext res)","scope":"package/merge"}
+{"file":"lib/types.nix","line":894,"op":"update-rhs","orig":"package // { check = x: isDerivation x && hasAttr \"shellP...","repl":"({ check = x: isDerivation x && hasAttr \"shellPath\" x; })","scope":"shellPackage"}
+{"file":"lib/types.nix","line":902,"op":"str-empty","orig":"\"A Nixpkgs pkgs set can not be merged with another pkgs s...","repl":"\"\"","scope":"pkgs/message"}
+{"file":"lib/types.nix","line":904,"op":"str-empty","orig":"\"pkgs\"","repl":"\"\"","scope":"pkgs/name"}
+{"file":"lib/types.nix","line":905,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"pkgs/descriptionClass"}
+{"file":"lib/types.nix","line":906,"op":"str-empty","orig":"\"Nixpkgs package set\"","repl":"\"\"","scope":"pkgs/description"}
+{"file":"lib/types.nix","line":908,"op":"or-default","orig":"x._type or null","repl":"(null)","scope":"pkgs"}
+{"file":"lib/types.nix","line":908,"op":"or-drop","orig":"x._type or null","repl":"(x._type)","scope":"pkgs"}
+{"file":"lib/types.nix","line":908,"op":"eq","orig":"==","repl":"!=","scope":"pkgs"}
+{"file":"lib/types.nix","line":908,"op":"str-empty","orig":"\"pkgs\"","repl":"\"\"","scope":"pkgs"}
+{"file":"lib/types.nix","line":978,"op":"str-empty","orig":"\"path\"","repl":"\"\"","scope":"pathWith/name"}
+{"file":"lib/types.nix","line":989,"op":"str-empty","orig":"\"path\"","repl":"\"\"","scope":"pathWith/functor"}
+{"file":"lib/types.nix","line":1025,"op":"str-empty","orig":"\"listOf\"","repl":"\"\"","scope":"listOf/name"}
+{"file":"lib/types.nix","line":1048,"op":"concat-swap","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"[ \"[definition ${toString n}-entry ${toString m}]\" ] ++ loc","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1048,"op":"concat-lhs","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"(loc)","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1048,"op":"concat-rhs","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"([ \"[definition ${toString n}-entry ${toString m}]\" ])","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1048,"op":"list-empty","orig":"[ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"[ ]","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1048,"op":"str-empty","orig":"\"[definition ${toString n}-entry ${toString m}]\"","repl":"\"\"","scope":"listOf/merge/v2/evals"}
+{"file":"lib/types.nix","line":1061,"op":"or-default","orig":"x.optionalValue.value or x.mergedValue","repl":"(x.mergedValue)","scope":"listOf/merge/v2/value"}
+{"file":"lib/types.nix","line":1061,"op":"or-drop","orig":"x.optionalValue.value or x.mergedValue","repl":"(x.optionalValue.value)","scope":"listOf/merge/v2/value"}
+{"file":"lib/types.nix","line":1084,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"nonEmptyListOf/description"}
+{"file":"lib/types.nix","line":1142,"op":"str-empty","orig":"\"attrListOf\"","repl":"\"\"","scope":"attrListWith/name"}
+{"file":"lib/types.nix","line":1215,"op":"list-empty","orig":"[ { inherit file; value = raw; } ]","repl":"[ ]","scope":"attrListWith/merge/v2/extractItem"}
+{"file":"lib/types.nix","line":1245,"op":"or-default","orig":"acc.${item.key} or defaultOverridePriority","repl":"(defaultOverridePriority)","scope":"attrListWith/merge/v2/winningOverridePrio/prev"}
+{"file":"lib/types.nix","line":1247,"op":"lt","orig":"<","repl":"<=","scope":"attrListWith/merge/v2/winningOverridePrio"}
+{"file":"lib/types.nix","line":1248,"op":"update-swap","orig":"acc // { ${item.key} = item.overridePrio; }","repl":"{ ${item.key} = item.overridePrio; } // acc","scope":"attrListWith/merge/v2/winningOverridePrio"}
+{"file":"lib/types.nix","line":1248,"op":"update-rhs","orig":"acc // { ${item.key} = item.overridePrio; }","repl":"({ ${item.key} = item.overridePrio; })","scope":"attrListWith/merge/v2/winningOverridePrio"}
+{"file":"lib/types.nix","line":1272,"op":"or-default","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.mergedValue)","scope":"attrListWith/merge/v2/attrListValue/${e.key}"}
+{"file":"lib/types.nix","line":1272,"op":"or-drop","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.optionalValue.value)","scope":"attrListWith/merge/v2/attrListValue/${e.key}"}
+{"file":"lib/types.nix","line":1286,"op":"or-default","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.mergedValue)","scope":"attrListWith/merge/v2/valueMeta.definitions/value/${e.key}"}
+{"file":"lib/types.nix","line":1286,"op":"or-drop","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.optionalValue.value)","scope":"attrListWith/merge/v2/valueMeta.definitions/value/${e.key}"}
+{"file":"lib/types.nix","line":1292,"op":"if-negate","orig":"asAttrs","repl":"!(asAttrs)","scope":"attrListWith/emptyValue/value"}
+{"file":"lib/types.nix","line":1450,"op":"str-empty","orig":"\"name\"","repl":"\"\"","scope":"attrsWith/binOp/placeholder"}
+{"file":"lib/types.nix","line":1468,"op":"if-negate","orig":"lazy","repl":"!(lazy)","scope":"attrsWith/name"}
+{"file":"lib/types.nix","line":1498,"op":"or-default","orig":"elemType.emptyValue.value or v.mergedValue","repl":"(v.mergedValue)","scope":"attrsWith/merge/v2/value"}
+{"file":"lib/types.nix","line":1531,"op":"update-lhs","orig":"lib.types.attrsOf elemType // { name = \"loaOf\"; deprecati...","repl":"(lib.types.attrsOf elemType)","scope":"loaOf"}
+{"file":"lib/types.nix","line":1533,"op":"str-empty","orig":"\"loaOf\"","repl":"\"\"","scope":"loaOf/name"}
+{"file":"lib/types.nix","line":1535,"op":"strcat-lhs","orig":"\"Mixing lists with attribute values is no longer\" + \" pos...","repl":"(\"Mixing lists with attribute values is no longer\")","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1535,"op":"strcat-rhs","orig":"\"Mixing lists with attribute values is no longer\" + \" pos...","repl":"(\" possible; please use `types.attrsOf` instead. See\")","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1535,"op":"str-empty","orig":"\"Mixing lists with attribute values is no longer\"","repl":"\"\"","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1536,"op":"add","orig":"+","repl":"-","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1536,"op":"str-empty","orig":"\" possible; please use `types.attrsOf` instead. See\"","repl":"\"\"","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1537,"op":"add","orig":"+","repl":"-","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1537,"op":"str-empty","orig":"\" https://github.com/NixOS/nixpkgs/issues/1800 for the mo...","repl":"\"\"","scope":"loaOf/deprecationMessage"}
+{"file":"lib/types.nix","line":1599,"op":"str-empty","orig":"\"while checking that attrTag tag ${lib.strings.escapeNixI...","repl":"\"\"","scope":"attrTag/tags"}
+{"file":"lib/types.nix","line":1601,"op":"or-drop","orig":"opt._type or null","repl":"(opt._type)","scope":"attrTag/tags"}
+{"file":"lib/types.nix","line":1607,"op":"str-empty","orig":"\"was of type ${lib.strings.escapeNixString opt._type}.\"","repl":"\"\"","scope":"attrTag/tags"}
+{"file":"lib/types.nix","line":1609,"op":"str-empty","orig":"\"was not.\"","repl":"\"\"","scope":"attrTag/tags"}
+{"file":"lib/types.nix","line":1634,"op":"str-empty","orig":"\"attrTag\"","repl":"\"\"","scope":"attrTag/name"}
+{"file":"lib/types.nix","line":1636,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"attrTag/descriptionClass"}
+{"file":"lib/types.nix","line":1648,"op":"str-empty","orig":"\"The option `${showOption loc}` is defined both as `${cho...","repl":"\"\"","scope":"attrTag/merge/checkedValueDefs"}
+{"file":"lib/types.nix","line":1661,"op":"str-empty","orig":"\"The option `${showOption loc}` is defined as ${lib.strin...","repl":"\"\"","scope":"attrTag/merge"}
+{"file":"lib/types.nix","line":1684,"op":"str-empty","orig":"\"attrTag\"","repl":"\"\"","scope":"attrTag/functor"}
+{"file":"lib/types.nix","line":1692,"op":"str-empty","orig":"\"<attrTag {...}>\"","repl":"\"\"","scope":"attrTag/functor/binOp/wrapOptionDecl/_file"}
+{"file":"lib/types.nix","line":1706,"op":"list-empty","orig":"[ tagName ]","repl":"[ ]","scope":"attrTag/functor/binOp/tags"}
+{"file":"lib/types.nix","line":1713,"op":"concat-swap","orig":"a.tags.${tagName}.declarations ++ bOpt.declarations","repl":"bOpt.declarations ++ a.tags.${tagName}.declarations","scope":"attrTag/functor/binOp/tags/declarations"}
+{"file":"lib/types.nix","line":1726,"op":"str-empty","orig":"\"luaInline\"","repl":"\"\"","scope":"luaInline/name"}
+{"file":"lib/types.nix","line":1727,"op":"str-empty","orig":"\"inline lua\"","repl":"\"\"","scope":"luaInline/description"}
+{"file":"lib/types.nix","line":1728,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"luaInline/descriptionClass"}
+{"file":"lib/types.nix","line":1752,"op":"str-empty","orig":"\"unique\"","repl":"\"\"","scope":"unique/name"}
+{"file":"lib/types.nix","line":1762,"op":"update-lhs","orig":"elemTypeFunctor name { elemType = type; } // { type = pay...","repl":"(elemTypeFunctor name { elemType = type; })","scope":"unique/functor"}
+{"file":"lib/types.nix","line":1779,"op":"str-empty","orig":"\"nullOr\"","repl":"\"\"","scope":"nullOr/name"}
+{"file":"lib/types.nix","line":1794,"op":"or-default","orig":"headError.causedByMixedNulls or false","repl":"(false)","scope":"nullOr/merge/__functor"}
+{"file":"lib/types.nix","line":1811,"op":"int0","orig":"1","repl":"0","scope":"nullOr/merge/v2/headError"}
+{"file":"lib/types.nix","line":1811,"op":"or","orig":"||","repl":"&&","scope":"nullOr/merge/v2/headError"}
+{"file":"lib/types.nix","line":1811,"op":"eq","orig":"==","repl":"!=","scope":"nullOr/merge/v2/headError"}
+{"file":"lib/types.nix","line":1816,"op":"true","orig":"true","repl":"false","scope":"nullOr/merge/v2/headError/causedByMixedNulls"}
+{"file":"lib/types.nix","line":1828,"op":"update-lhs","orig":"(elemTypeFunctor name { inherit elemType; }) // { type = ...","repl":"((elemTypeFunctor name { inherit elemType; }))","scope":"nullOr/functor"}
+{"file":"lib/types.nix","line":1828,"op":"update-rhs","orig":"(elemTypeFunctor name { inherit elemType; }) // { type = ...","repl":"({ type = payload: lib.types.nullOr payload.elemType; })","scope":"nullOr/functor"}
+{"file":"lib/types.nix","line":1837,"op":"str-empty","orig":"\"functionTo\"","repl":"\"\"","scope":"functionTo/name"}
+{"file":"lib/types.nix","line":1858,"op":"str-empty","orig":"\"functionTo\"","repl":"\"\"","scope":"functionTo/functor"}
+{"file":"lib/types.nix","line":2015,"op":"true","orig":"true","repl":"false","scope":"submodule/shorthandOnlyDefinesConfig"}
+{"file":"lib/types.nix","line":2047,"op":"str-empty","orig":"\"deferredModule\"","repl":"\"\"","scope":"deferredModuleWith/name"}
+{"file":"lib/types.nix","line":2048,"op":"str-empty","orig":"\"module\"","repl":"\"\"","scope":"deferredModuleWith/description"}
+{"file":"lib/types.nix","line":2049,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"deferredModuleWith/descriptionClass"}
+{"file":"lib/types.nix","line":2065,"op":"update-swap","orig":"attrs // { staticModules = m; }","repl":"{ staticModules = m; } // attrs","scope":"deferredModuleWith/substSubModules"}
+{"file":"lib/types.nix","line":2065,"op":"update-lhs","orig":"attrs // { staticModules = m; }","repl":"(attrs)","scope":"deferredModuleWith/substSubModules"}
+{"file":"lib/types.nix","line":2065,"op":"update-rhs","orig":"attrs // { staticModules = m; }","repl":"({ staticModules = m; })","scope":"deferredModuleWith/substSubModules"}
+{"file":"lib/types.nix","line":2070,"op":"str-empty","orig":"\"deferredModuleWith\"","repl":"\"\"","scope":"deferredModuleWith/functor"}
+{"file":"lib/types.nix","line":2076,"op":"concat-swap","orig":"lhs.staticModules ++ rhs.staticModules","repl":"rhs.staticModules ++ lhs.staticModules","scope":"deferredModuleWith/functor/binOp/staticModules"}
+{"file":"lib/types.nix","line":2076,"op":"concat-lhs","orig":"lhs.staticModules ++ rhs.staticModules","repl":"(lhs.staticModules)","scope":"deferredModuleWith/functor/binOp/staticModules"}
+{"file":"lib/types.nix","line":2076,"op":"concat-rhs","orig":"lhs.staticModules ++ rhs.staticModules","repl":"(rhs.staticModules)","scope":"deferredModuleWith/functor/binOp/staticModules"}
+{"file":"lib/types.nix","line":2097,"op":"str-empty","orig":"\"optionDeclaration\"","repl":"\"\"","scope":"optionDeclaration/name"}
+{"file":"lib/types.nix","line":2099,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"optionDeclaration/descriptionClass"}
+{"file":"lib/types.nix","line":2110,"op":"str-empty","orig":"\"optionType\"","repl":"\"\"","scope":"optionType/name"}
+{"file":"lib/types.nix","line":2111,"op":"str-empty","orig":"\"optionType\"","repl":"\"\"","scope":"optionType/description"}
+{"file":"lib/types.nix","line":2112,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"optionType/descriptionClass"}
+{"file":"lib/types.nix","line":2185,"op":"list-empty","orig":"[ { # This is a work-around for the fact that some sub-mo...","repl":"[ ]","scope":"submoduleWith/defaultModules"}
+{"file":"lib/types.nix","line":2202,"op":"str-empty","orig":"\"‹name›\"","repl":"\"\"","scope":"submoduleWith/defaultModules/_module.args.name"}
+{"file":"lib/types.nix","line":2236,"op":"concat-swap","orig":"defaultModules ++ modules","repl":"modules ++ defaultModules","scope":"submoduleWith/base/modules"}
+{"file":"lib/types.nix","line":2236,"op":"concat-rhs","orig":"defaultModules ++ modules","repl":"(modules)","scope":"submoduleWith/base/modules"}
+{"file":"lib/types.nix","line":2253,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/description"}
+{"file":"lib/types.nix","line":2253,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"submoduleWith/description"}
+{"file":"lib/types.nix","line":2267,"op":"concat-swap","orig":"[ { _module.args.name = last loc; } ] ++ allModules defs","repl":"allModules defs ++ [ { _module.args.name = last loc; } ]","scope":"submoduleWith/merge/v2/configuration/modules"}
+{"file":"lib/types.nix","line":2267,"op":"concat-rhs","orig":"[ { _module.args.name = last loc; } ] ++ allModules defs","repl":"(allModules defs)","scope":"submoduleWith/merge/v2/configuration/modules"}
+{"file":"lib/types.nix","line":2267,"op":"list-empty","orig":"[ { _module.args.name = last loc; } ]","repl":"[ ]","scope":"submoduleWith/merge/v2/configuration/modules"}
+{"file":"lib/types.nix","line":2309,"op":"neq","orig":"!=","repl":"==","scope":"submoduleWith/nestedTypes"}
+{"file":"lib/types.nix","line":2327,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2328,"op":"or-default","orig":"rhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2328,"op":"or-drop","orig":"rhs.class or null","repl":"(rhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2329,"op":"or-drop","orig":"rhs.class or null","repl":"(rhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2330,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2330,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2331,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2331,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2332,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2332,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
+{"file":"lib/types.nix","line":2335,"op":"concat-swap","orig":"lhs.modules ++ rhs.modules","repl":"rhs.modules ++ lhs.modules","scope":"submoduleWith/functor/binOp/modules"}
+{"file":"lib/types.nix","line":2335,"op":"concat-lhs","orig":"lhs.modules ++ rhs.modules","repl":"(lhs.modules)","scope":"submoduleWith/functor/binOp/modules"}
+{"file":"lib/types.nix","line":2335,"op":"concat-rhs","orig":"lhs.modules ++ rhs.modules","repl":"(rhs.modules)","scope":"submoduleWith/functor/binOp/modules"}
+{"file":"lib/types.nix","line":2341,"op":"update-swap","orig":"lhs.specialArgs // rhs.specialArgs","repl":"rhs.specialArgs // lhs.specialArgs","scope":"submoduleWith/functor/binOp/specialArgs"}
+{"file":"lib/types.nix","line":2341,"op":"update-lhs","orig":"lhs.specialArgs // rhs.specialArgs","repl":"(lhs.specialArgs)","scope":"submoduleWith/functor/binOp/specialArgs"}
+{"file":"lib/types.nix","line":2341,"op":"update-rhs","orig":"lhs.specialArgs // rhs.specialArgs","repl":"(rhs.specialArgs)","scope":"submoduleWith/functor/binOp/specialArgs"}
+{"file":"lib/types.nix","line":2343,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with t...","repl":"\"\"","scope":"submoduleWith/functor/binOp/specialArgs"}
+{"file":"lib/types.nix","line":2347,"op":"if-negate","orig":"rhs.shorthandOnlyDefinesConfig == null","repl":"!(rhs.shorthandOnlyDefinesConfig == null)","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
+{"file":"lib/types.nix","line":2347,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
+{"file":"lib/types.nix","line":2352,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with c...","repl":"\"\"","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
+{"file":"lib/types.nix","line":2354,"op":"if-negate","orig":"lhs.description == null","repl":"!(lhs.description == null)","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2354,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2356,"op":"if-negate","orig":"rhs.description == null","repl":"!(rhs.description == null)","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2356,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2358,"op":"if-negate","orig":"lhs.description == rhs.description","repl":"!(lhs.description == rhs.description)","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2358,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2361,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with c...","repl":"\"\"","scope":"submoduleWith/functor/binOp/description"}
+{"file":"lib/types.nix","line":2391,"op":"str-empty","orig":"\"enum\"","repl":"\"\"","scope":"enum/name"}
+{"file":"lib/types.nix","line":2461,"op":"false","orig":"false","repl":"true","scope":"toml/nullable"}
+{"file":"lib/types.nix","line":2481,"op":"or-drop","orig":"t1.descriptionClass or null","repl":"(t1.descriptionClass)","scope":"either/description"}
+{"file":"lib/types.nix","line":2484,"op":"eq","orig":"==","repl":"!=","scope":"either/description"}
+{"file":"lib/types.nix","line":2484,"op":"str-empty","orig":"\"conjunction\"","repl":"\"\"","scope":"either/description"}
+{"file":"lib/types.nix","line":2534,"op":"str-empty","orig":"\"The option `${showOption loc}` is neither a value of typ...","repl":"\"\"","scope":"either/merge/v2/checkedAndMerged/headError/message"}
+{"file":"lib/types.nix","line":2580,"op":"str-empty","orig":"\"types.oneOf needs to get at least one type in its argument\"","repl":"\"\"","scope":"oneOf/head'"}
+{"file":"lib/types.nix","line":2596,"op":"str-empty","orig":"\"coercedTo: coercedType must not have submodules (it’s a ...","repl":"\"\"","scope":"coercedTo"}
+{"file":"lib/types.nix","line":2598,"op":"str-empty","orig":"\"coercedTo\"","repl":"\"\"","scope":"coercedTo/name"}
+{"file":"lib/types.nix","line":2624,"op":"list-empty","orig":"[ def ]","repl":"[ ]","scope":"coercedTo/merge/v2/finalDefs/value/merged/defs"}
+{"file":"lib/types.nix","line":2628,"op":"if-negate","orig":"merged.headError == null","repl":"!(merged.headError == null)","scope":"coercedTo/merge/v2/finalDefs/value"}
+{"file":"lib/types.nix","line":2628,"op":"eq","orig":"==","repl":"!=","scope":"coercedTo/merge/v2/finalDefs/value"}
+{"file":"lib/types.nix","line":2752,"op":"and","orig":"&&","repl":"||","scope":"mergeTypes"}
+{"file":"lib/types.nix","line":2756,"op":"str-empty","orig":"\"Cannot merge types\"","repl":"\"\"","scope":"mergeTypes/error"}
 {"file":"lib/options.nix","line":47,"op":"str-empty","orig":"'' Use `lib.mkForce value` or `lib.mkDefault value` to ch...","repl":"\"\"","scope":"prioritySuggestion"}
 {"file":"lib/options.nix","line":153,"op":"update-swap","orig":"attrs // { _type = \"option\"; }","repl":"{ _type = \"option\"; } // attrs","scope":"mkOption"}
-{"file":"lib/options.nix","line":190,"op":"false","orig":"false","repl":"true","scope":"mkEnableOption/default"}
-{"file":"lib/options.nix","line":191,"op":"true","orig":"true","repl":"false","scope":"mkEnableOption/example"}
 {"file":"lib/options.nix","line":192,"op":"str-empty","orig":"\"Whether to enable ${name}.\"","repl":"\"\"","scope":"mkEnableOption/description"}
 {"file":"lib/options.nix","line":322,"op":"str-empty","orig":"\"${defaultText} cannot be found in ${pkgsText}\"","repl":"\"\"","scope":"mkPackageOption/defaultValue"}
 {"file":"lib/options.nix","line":338,"op":"strcat-lhs","orig":"\"The ${name'} package to use.\" + (if extraDescription == ...","repl":"(\"The ${name'} package to use.\")","scope":"mkPackageOption/description"}
@@ -1913,258 +1997,6 @@
 {"file":"lib/options.nix","line":906,"op":"str-empty","orig":"'' ${showOption opt.loc}, with values defined in: ${conca...","repl":"\"\"","scope":"showOptionWithDefLocs"}
 {"file":"lib/options.nix","line":908,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"showOptionWithDefLocs"}
 {"file":"lib/options.nix","line":908,"op":"str-empty","orig":"\" - ${defFile}\"","repl":"\"\"","scope":"showOptionWithDefLocs"}
-{"file":"lib/types.nix","line":94,"op":"if-negate","orig":"pos == null","repl":"!(pos == null)","scope":"inAttrPosSuffix"}
-{"file":"lib/types.nix","line":94,"op":"eq","orig":"==","repl":"!=","scope":"inAttrPosSuffix"}
-{"file":"lib/types.nix","line":94,"op":"str-empty","orig":"\" at ${pos.file}:${toString pos.line}:${toString pos.colu...","repl":"\"\"","scope":"inAttrPosSuffix"}
-{"file":"lib/types.nix","line":156,"op":"update-swap","orig":"value // { _type = typeName; }","repl":"{ _type = typeName; } // value","scope":"setType"}
-{"file":"lib/types.nix","line":156,"op":"update-rhs","orig":"value // { _type = typeName; }","repl":"({ _type = typeName; })","scope":"setType"}
-{"file":"lib/types.nix","line":169,"op":"assert-drop","orig":"assert (f'.payload != null) == (f.payload != null); f.pay...","repl":"f.payload != null","scope":"defaultTypeMerge/hasPayload"}
-{"file":"lib/types.nix","line":185,"op":"or-drop","orig":"lib.types.${name} or null","repl":"(lib.types.${name})","scope":"defaultFunctor/type"}
-{"file":"lib/types.nix","line":417,"op":"or-drop","orig":"t.descriptionClass or null","repl":"(t.descriptionClass)","scope":"optionDescriptionPhrase"}
-{"file":"lib/types.nix","line":425,"op":"str-empty","orig":"\"<built-in module that disables checks for the purpose of...","repl":"\"\"","scope":"noCheckForDocsModule/_file"}
-{"file":"lib/types.nix","line":439,"op":"str-empty","orig":"\"raw\"","repl":"\"\"","scope":"raw/name"}
-{"file":"lib/types.nix","line":440,"op":"str-empty","orig":"\"raw value\"","repl":"\"\"","scope":"raw/description"}
-{"file":"lib/types.nix","line":441,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"raw/descriptionClass"}
-{"file":"lib/types.nix","line":484,"op":"str-empty","orig":"\"anything\"","repl":"\"\"","scope":"anything/name"}
-{"file":"lib/types.nix","line":485,"op":"str-empty","orig":"\"anything\"","repl":"\"\"","scope":"anything/description"}
-{"file":"lib/types.nix","line":486,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"anything/descriptionClass"}
-{"file":"lib/types.nix","line":492,"op":"str-empty","orig":"\"stringCoercibleSet\"","repl":"\"\"","scope":"anything/merge/getType"}
-{"file":"lib/types.nix","line":526,"op":"str-empty","orig":"\"unspecified\"","repl":"\"\"","scope":"unspecified/name"}
-{"file":"lib/types.nix","line":527,"op":"str-empty","orig":"\"unspecified value\"","repl":"\"\"","scope":"unspecified/description"}
-{"file":"lib/types.nix","line":528,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"unspecified/descriptionClass"}
-{"file":"lib/types.nix","line":536,"op":"str-empty","orig":"\"bool\"","repl":"\"\"","scope":"bool/name"}
-{"file":"lib/types.nix","line":549,"op":"str-empty","orig":"\"boolByOr\"","repl":"\"\"","scope":"boolByOr/name"}
-{"file":"lib/types.nix","line":550,"op":"str-empty","orig":"\"boolean (merged using or)\"","repl":"\"\"","scope":"boolByOr/description"}
-{"file":"lib/types.nix","line":551,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"boolByOr/descriptionClass"}
-{"file":"lib/types.nix","line":619,"op":"le","orig":"<=","repl":"<","scope":"ints/between"}
-{"file":"lib/types.nix","line":619,"op":"str-empty","orig":"\"ints.between: lowest must be smaller than highest\"","repl":"\"\"","scope":"ints/between"}
-{"file":"lib/types.nix","line":622,"op":"str-empty","orig":"\"intBetween\"","repl":"\"\"","scope":"ints/between/name"}
-{"file":"lib/types.nix","line":633,"op":"str-empty","orig":"\"unsignedInt${toString bit}\"","repl":"\"\"","scope":"ints/unsign"}
-{"file":"lib/types.nix","line":638,"op":"str-empty","orig":"\"signedInt${toString bit}\"","repl":"\"\"","scope":"ints/sign"}
-{"file":"lib/types.nix","line":638,"op":"str-empty","orig":"\"${toString bit} bit signed integer\"","repl":"\"\"","scope":"ints/sign"}
-{"file":"lib/types.nix","line":645,"op":"str-empty","orig":"\"unsignedInt\"","repl":"\"\"","scope":"ints/unsigned/name"}
-{"file":"lib/types.nix","line":647,"op":"str-empty","orig":"\"nonRestrictiveClause\"","repl":"\"\"","scope":"ints/unsigned/descriptionClass"}
-{"file":"lib/types.nix","line":650,"op":"str-empty","orig":"\"positiveInt\"","repl":"\"\"","scope":"ints/positive/name"}
-{"file":"lib/types.nix","line":654,"op":"int+1","orig":"8","repl":"9","scope":"ints/u8"}
-{"file":"lib/types.nix","line":654,"op":"int0","orig":"8","repl":"0","scope":"ints/u8"}
-{"file":"lib/types.nix","line":655,"op":"int+1","orig":"16","repl":"17","scope":"ints/u16"}
-{"file":"lib/types.nix","line":655,"op":"int0","orig":"16","repl":"0","scope":"ints/u16"}
-{"file":"lib/types.nix","line":661,"op":"int+1","orig":"8","repl":"9","scope":"ints/s8"}
-{"file":"lib/types.nix","line":661,"op":"int0","orig":"8","repl":"0","scope":"ints/s8"}
-{"file":"lib/types.nix","line":661,"op":"int+1","orig":"256","repl":"257","scope":"ints/s8"}
-{"file":"lib/types.nix","line":662,"op":"int+1","orig":"16","repl":"17","scope":"ints/s16"}
-{"file":"lib/types.nix","line":662,"op":"int0","orig":"16","repl":"0","scope":"ints/s16"}
-{"file":"lib/types.nix","line":662,"op":"int+1","orig":"65536","repl":"65537","scope":"ints/s16"}
-{"file":"lib/types.nix","line":663,"op":"int+1","orig":"32","repl":"33","scope":"ints/s32"}
-{"file":"lib/types.nix","line":663,"op":"int0","orig":"32","repl":"0","scope":"ints/s32"}
-{"file":"lib/types.nix","line":663,"op":"int+1","orig":"4294967296","repl":"4294967297","scope":"ints/s32"}
-{"file":"lib/types.nix","line":681,"op":"str-empty","orig":"\"float\"","repl":"\"\"","scope":"float/name"}
-{"file":"lib/types.nix","line":711,"op":"str-empty","orig":"\"${builtins.toJSON lowest} and ${builtins.toJSON highest}...","repl":"\"\"","scope":"numbers/betweenDesc"}
-{"file":"lib/types.nix","line":716,"op":"le","orig":"<=","repl":"<","scope":"numbers/between"}
-{"file":"lib/types.nix","line":716,"op":"str-empty","orig":"\"numbers.between: lowest must be smaller than highest\"","repl":"\"\"","scope":"numbers/between"}
-{"file":"lib/types.nix","line":717,"op":"update-lhs","orig":"addCheck number (x: x >= lowest && x <= highest) // { nam...","repl":"(addCheck number (x: x >= lowest && x <= highest))","scope":"numbers/between"}
-{"file":"lib/types.nix","line":719,"op":"str-empty","orig":"\"numberBetween\"","repl":"\"\"","scope":"numbers/between/name"}
-{"file":"lib/types.nix","line":720,"op":"str-empty","orig":"\"integer or floating point number between ${betweenDesc l...","repl":"\"\"","scope":"numbers/between/description"}
-{"file":"lib/types.nix","line":723,"op":"update-lhs","orig":"addCheck number (x: x >= 0) // { name = \"numberNonnegativ...","repl":"(addCheck number (x: x >= 0))","scope":"numbers/nonnegative"}
-{"file":"lib/types.nix","line":724,"op":"str-empty","orig":"\"numberNonnegative\"","repl":"\"\"","scope":"numbers/nonnegative/name"}
-{"file":"lib/types.nix","line":725,"op":"str-empty","orig":"\"nonnegative integer or floating point number, meaning >=0\"","repl":"\"\"","scope":"numbers/nonnegative/description"}
-{"file":"lib/types.nix","line":726,"op":"str-empty","orig":"\"nonRestrictiveClause\"","repl":"\"\"","scope":"numbers/nonnegative/descriptionClass"}
-{"file":"lib/types.nix","line":729,"op":"str-empty","orig":"\"numberPositive\"","repl":"\"\"","scope":"numbers/positive/name"}
-{"file":"lib/types.nix","line":747,"op":"str-empty","orig":"\"nonEmptyStr\"","repl":"\"\"","scope":"nonEmptyStr/name"}
-{"file":"lib/types.nix","line":748,"op":"str-empty","orig":"\"non-empty string\"","repl":"\"\"","scope":"nonEmptyStr/description"}
-{"file":"lib/types.nix","line":749,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"nonEmptyStr/descriptionClass"}
-{"file":"lib/types.nix","line":758,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"singleLineStr/removeNewlineSuffix"}
-{"file":"lib/types.nix","line":761,"op":"str-empty","orig":"\"singleLineStr\"","repl":"\"\"","scope":"singleLineStr/name"}
-{"file":"lib/types.nix","line":762,"op":"str-empty","orig":"\"(optionally newline-terminated) single-line string\"","repl":"\"\"","scope":"singleLineStr/description"}
-{"file":"lib/types.nix","line":763,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"singleLineStr/descriptionClass"}
-{"file":"lib/types.nix","line":781,"op":"str-empty","orig":"\"strMatching\"","repl":"\"\"","scope":"strMatching/functor"}
-{"file":"lib/types.nix","line":797,"op":"str-empty","orig":"\"separatedString\"","repl":"\"\"","scope":"separatedString/name"}
-{"file":"lib/types.nix","line":802,"op":"update-lhs","orig":"(defaultFunctor name) // { payload = { inherit sep; }; ty...","repl":"((defaultFunctor name))","scope":"separatedString/functor"}
-{"file":"lib/types.nix","line":805,"op":"if-negate","orig":"lhs.sep == rhs.sep","repl":"!(lhs.sep == rhs.sep)","scope":"separatedString/functor/binOp"}
-{"file":"lib/types.nix","line":805,"op":"eq","orig":"==","repl":"!=","scope":"separatedString/functor/binOp"}
-{"file":"lib/types.nix","line":818,"op":"str-empty","orig":"\",\"","repl":"\"\"","scope":"commas"}
-{"file":"lib/types.nix","line":823,"op":"str-empty","orig":"\":\"","repl":"\"\"","scope":"envVar"}
-{"file":"lib/types.nix","line":829,"op":"str-empty","orig":"\"passwdEntry ${entryType.name}\"","repl":"\"\"","scope":"passwdEntry/name"}
-{"file":"lib/types.nix","line":849,"op":"str-empty","orig":"\"attrs\"","repl":"\"\"","scope":"attrs/name"}
-{"file":"lib/types.nix","line":850,"op":"str-empty","orig":"\"attribute set\"","repl":"\"\"","scope":"attrs/description"}
-{"file":"lib/types.nix","line":854,"op":"if-negate","orig":"length defs == 1","repl":"!(length defs == 1)","scope":"attrs/merge"}
-{"file":"lib/types.nix","line":854,"op":"eq","orig":"==","repl":"!=","scope":"attrs/merge"}
-{"file":"lib/types.nix","line":854,"op":"int+1","orig":"1","repl":"2","scope":"attrs/merge"}
-{"file":"lib/types.nix","line":854,"op":"int0","orig":"1","repl":"0","scope":"attrs/merge"}
-{"file":"lib/types.nix","line":854,"op":"update-swap","orig":"res // def.value","repl":"def.value // res","scope":"attrs/merge"}
-{"file":"lib/types.nix","line":854,"op":"update-lhs","orig":"res // def.value","repl":"(res)","scope":"attrs/merge"}
-{"file":"lib/types.nix","line":854,"op":"update-rhs","orig":"res // def.value","repl":"(def.value)","scope":"attrs/merge"}
-{"file":"lib/types.nix","line":861,"op":"str-empty","orig":"\"fileset\"","repl":"\"\"","scope":"fileset/name"}
-{"file":"lib/types.nix","line":863,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"fileset/descriptionClass"}
-{"file":"lib/types.nix","line":891,"op":"or","orig":"||","repl":"&&","scope":"package/merge"}
-{"file":"lib/types.nix","line":891,"op":"unary-drop","orig":"!hasContext res","repl":"(hasContext res)","scope":"package/merge"}
-{"file":"lib/types.nix","line":894,"op":"update-swap","orig":"package // { check = x: isDerivation x && hasAttr \"shellP...","repl":"{ check = x: isDerivation x && hasAttr \"shellPath\" x; } /...","scope":"shellPackage"}
-{"file":"lib/types.nix","line":894,"op":"update-lhs","orig":"package // { check = x: isDerivation x && hasAttr \"shellP...","repl":"(package)","scope":"shellPackage"}
-{"file":"lib/types.nix","line":894,"op":"update-rhs","orig":"package // { check = x: isDerivation x && hasAttr \"shellP...","repl":"({ check = x: isDerivation x && hasAttr \"shellPath\" x; })","scope":"shellPackage"}
-{"file":"lib/types.nix","line":895,"op":"and","orig":"&&","repl":"||","scope":"shellPackage/check"}
-{"file":"lib/types.nix","line":895,"op":"str-empty","orig":"\"shellPath\"","repl":"\"\"","scope":"shellPackage/check"}
-{"file":"lib/types.nix","line":902,"op":"str-empty","orig":"\"A Nixpkgs pkgs set can not be merged with another pkgs s...","repl":"\"\"","scope":"pkgs/message"}
-{"file":"lib/types.nix","line":904,"op":"str-empty","orig":"\"pkgs\"","repl":"\"\"","scope":"pkgs/name"}
-{"file":"lib/types.nix","line":905,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"pkgs/descriptionClass"}
-{"file":"lib/types.nix","line":906,"op":"str-empty","orig":"\"Nixpkgs package set\"","repl":"\"\"","scope":"pkgs/description"}
-{"file":"lib/types.nix","line":908,"op":"or-default","orig":"x._type or null","repl":"(null)","scope":"pkgs"}
-{"file":"lib/types.nix","line":908,"op":"or-drop","orig":"x._type or null","repl":"(x._type)","scope":"pkgs"}
-{"file":"lib/types.nix","line":908,"op":"eq","orig":"==","repl":"!=","scope":"pkgs"}
-{"file":"lib/types.nix","line":908,"op":"str-empty","orig":"\"pkgs\"","repl":"\"\"","scope":"pkgs"}
-{"file":"lib/types.nix","line":978,"op":"str-empty","orig":"\"path\"","repl":"\"\"","scope":"pathWith/name"}
-{"file":"lib/types.nix","line":989,"op":"str-empty","orig":"\"path\"","repl":"\"\"","scope":"pathWith/functor"}
-{"file":"lib/types.nix","line":1025,"op":"str-empty","orig":"\"listOf\"","repl":"\"\"","scope":"listOf/name"}
-{"file":"lib/types.nix","line":1048,"op":"concat-swap","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"[ \"[definition ${toString n}-entry ${toString m}]\" ] ++ loc","scope":"listOf/merge/v2/evals"}
-{"file":"lib/types.nix","line":1048,"op":"concat-lhs","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"(loc)","scope":"listOf/merge/v2/evals"}
-{"file":"lib/types.nix","line":1048,"op":"concat-rhs","orig":"loc ++ [ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"([ \"[definition ${toString n}-entry ${toString m}]\" ])","scope":"listOf/merge/v2/evals"}
-{"file":"lib/types.nix","line":1048,"op":"list-empty","orig":"[ \"[definition ${toString n}-entry ${toString m}]\" ]","repl":"[ ]","scope":"listOf/merge/v2/evals"}
-{"file":"lib/types.nix","line":1048,"op":"str-empty","orig":"\"[definition ${toString n}-entry ${toString m}]\"","repl":"\"\"","scope":"listOf/merge/v2/evals"}
-{"file":"lib/types.nix","line":1061,"op":"or-default","orig":"x.optionalValue.value or x.mergedValue","repl":"(x.mergedValue)","scope":"listOf/merge/v2/value"}
-{"file":"lib/types.nix","line":1061,"op":"or-drop","orig":"x.optionalValue.value or x.mergedValue","repl":"(x.optionalValue.value)","scope":"listOf/merge/v2/value"}
-{"file":"lib/types.nix","line":1068,"op":"concat-swap","orig":"prefix ++ [ \"*\" ]","repl":"[ \"*\" ] ++ prefix","scope":"listOf/getSubOptions"}
-{"file":"lib/types.nix","line":1068,"op":"concat-lhs","orig":"prefix ++ [ \"*\" ]","repl":"(prefix)","scope":"listOf/getSubOptions"}
-{"file":"lib/types.nix","line":1068,"op":"concat-rhs","orig":"prefix ++ [ \"*\" ]","repl":"([ \"*\" ])","scope":"listOf/getSubOptions"}
-{"file":"lib/types.nix","line":1068,"op":"list-empty","orig":"[ \"*\" ]","repl":"[ ]","scope":"listOf/getSubOptions"}
-{"file":"lib/types.nix","line":1068,"op":"str-empty","orig":"\"*\"","repl":"\"\"","scope":"listOf/getSubOptions"}
-{"file":"lib/types.nix","line":1084,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"nonEmptyListOf/description"}
-{"file":"lib/types.nix","line":1142,"op":"str-empty","orig":"\"attrListOf\"","repl":"\"\"","scope":"attrListWith/name"}
-{"file":"lib/types.nix","line":1215,"op":"list-empty","orig":"[ { inherit file; value = raw; } ]","repl":"[ ]","scope":"attrListWith/merge/v2/extractItem"}
-{"file":"lib/types.nix","line":1245,"op":"or-default","orig":"acc.${item.key} or defaultOverridePriority","repl":"(defaultOverridePriority)","scope":"attrListWith/merge/v2/winningOverridePrio/prev"}
-{"file":"lib/types.nix","line":1247,"op":"lt","orig":"<","repl":"<=","scope":"attrListWith/merge/v2/winningOverridePrio"}
-{"file":"lib/types.nix","line":1248,"op":"update-swap","orig":"acc // { ${item.key} = item.overridePrio; }","repl":"{ ${item.key} = item.overridePrio; } // acc","scope":"attrListWith/merge/v2/winningOverridePrio"}
-{"file":"lib/types.nix","line":1248,"op":"update-rhs","orig":"acc // { ${item.key} = item.overridePrio; }","repl":"({ ${item.key} = item.overridePrio; })","scope":"attrListWith/merge/v2/winningOverridePrio"}
-{"file":"lib/types.nix","line":1272,"op":"or-default","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.mergedValue)","scope":"attrListWith/merge/v2/attrListValue/${e.key}"}
-{"file":"lib/types.nix","line":1272,"op":"or-drop","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.optionalValue.value)","scope":"attrListWith/merge/v2/attrListValue/${e.key}"}
-{"file":"lib/types.nix","line":1286,"op":"or-default","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.mergedValue)","scope":"attrListWith/merge/v2/valueMeta.definitions/value/${e.key}"}
-{"file":"lib/types.nix","line":1286,"op":"or-drop","orig":"e.eval.optionalValue.value or e.eval.mergedValue","repl":"(e.eval.optionalValue.value)","scope":"attrListWith/merge/v2/valueMeta.definitions/value/${e.key}"}
-{"file":"lib/types.nix","line":1292,"op":"if-negate","orig":"asAttrs","repl":"!(asAttrs)","scope":"attrListWith/emptyValue/value"}
-{"file":"lib/types.nix","line":1294,"op":"concat-swap","orig":"prefix ++ [ \"*\" ]","repl":"[ \"*\" ] ++ prefix","scope":"attrListWith/getSubOptions"}
-{"file":"lib/types.nix","line":1294,"op":"concat-lhs","orig":"prefix ++ [ \"*\" ]","repl":"(prefix)","scope":"attrListWith/getSubOptions"}
-{"file":"lib/types.nix","line":1294,"op":"concat-rhs","orig":"prefix ++ [ \"*\" ]","repl":"([ \"*\" ])","scope":"attrListWith/getSubOptions"}
-{"file":"lib/types.nix","line":1294,"op":"list-empty","orig":"[ \"*\" ]","repl":"[ ]","scope":"attrListWith/getSubOptions"}
-{"file":"lib/types.nix","line":1294,"op":"str-empty","orig":"\"*\"","repl":"\"\"","scope":"attrListWith/getSubOptions"}
-{"file":"lib/types.nix","line":1450,"op":"str-empty","orig":"\"name\"","repl":"\"\"","scope":"attrsWith/binOp/placeholder"}
-{"file":"lib/types.nix","line":1468,"op":"if-negate","orig":"lazy","repl":"!(lazy)","scope":"attrsWith/name"}
-{"file":"lib/types.nix","line":1498,"op":"or-default","orig":"elemType.emptyValue.value or v.mergedValue","repl":"(v.mergedValue)","scope":"attrsWith/merge/v2/value"}
-{"file":"lib/types.nix","line":1531,"op":"update-lhs","orig":"lib.types.attrsOf elemType // { name = \"loaOf\"; deprecati...","repl":"(lib.types.attrsOf elemType)","scope":"loaOf"}
-{"file":"lib/types.nix","line":1533,"op":"str-empty","orig":"\"loaOf\"","repl":"\"\"","scope":"loaOf/name"}
-{"file":"lib/types.nix","line":1535,"op":"strcat-lhs","orig":"\"Mixing lists with attribute values is no longer\" + \" pos...","repl":"(\"Mixing lists with attribute values is no longer\")","scope":"loaOf/deprecationMessage"}
-{"file":"lib/types.nix","line":1535,"op":"strcat-rhs","orig":"\"Mixing lists with attribute values is no longer\" + \" pos...","repl":"(\" possible; please use `types.attrsOf` instead. See\")","scope":"loaOf/deprecationMessage"}
-{"file":"lib/types.nix","line":1535,"op":"str-empty","orig":"\"Mixing lists with attribute values is no longer\"","repl":"\"\"","scope":"loaOf/deprecationMessage"}
-{"file":"lib/types.nix","line":1536,"op":"add","orig":"+","repl":"-","scope":"loaOf/deprecationMessage"}
-{"file":"lib/types.nix","line":1536,"op":"str-empty","orig":"\" possible; please use `types.attrsOf` instead. See\"","repl":"\"\"","scope":"loaOf/deprecationMessage"}
-{"file":"lib/types.nix","line":1537,"op":"add","orig":"+","repl":"-","scope":"loaOf/deprecationMessage"}
-{"file":"lib/types.nix","line":1537,"op":"str-empty","orig":"\" https://github.com/NixOS/nixpkgs/issues/1800 for the mo...","repl":"\"\"","scope":"loaOf/deprecationMessage"}
-{"file":"lib/types.nix","line":1599,"op":"str-empty","orig":"\"while checking that attrTag tag ${lib.strings.escapeNixI...","repl":"\"\"","scope":"attrTag/tags"}
-{"file":"lib/types.nix","line":1601,"op":"or-drop","orig":"opt._type or null","repl":"(opt._type)","scope":"attrTag/tags"}
-{"file":"lib/types.nix","line":1607,"op":"str-empty","orig":"\"was of type ${lib.strings.escapeNixString opt._type}.\"","repl":"\"\"","scope":"attrTag/tags"}
-{"file":"lib/types.nix","line":1609,"op":"str-empty","orig":"\"was not.\"","repl":"\"\"","scope":"attrTag/tags"}
-{"file":"lib/types.nix","line":1634,"op":"str-empty","orig":"\"attrTag\"","repl":"\"\"","scope":"attrTag/name"}
-{"file":"lib/types.nix","line":1636,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"attrTag/descriptionClass"}
-{"file":"lib/types.nix","line":1648,"op":"str-empty","orig":"\"The option `${showOption loc}` is defined both as `${cho...","repl":"\"\"","scope":"attrTag/merge/checkedValueDefs"}
-{"file":"lib/types.nix","line":1661,"op":"str-empty","orig":"\"The option `${showOption loc}` is defined as ${lib.strin...","repl":"\"\"","scope":"attrTag/merge"}
-{"file":"lib/types.nix","line":1684,"op":"str-empty","orig":"\"attrTag\"","repl":"\"\"","scope":"attrTag/functor"}
-{"file":"lib/types.nix","line":1692,"op":"str-empty","orig":"\"<attrTag {...}>\"","repl":"\"\"","scope":"attrTag/functor/binOp/wrapOptionDecl/_file"}
-{"file":"lib/types.nix","line":1706,"op":"list-empty","orig":"[ tagName ]","repl":"[ ]","scope":"attrTag/functor/binOp/tags"}
-{"file":"lib/types.nix","line":1713,"op":"concat-swap","orig":"a.tags.${tagName}.declarations ++ bOpt.declarations","repl":"bOpt.declarations ++ a.tags.${tagName}.declarations","scope":"attrTag/functor/binOp/tags/declarations"}
-{"file":"lib/types.nix","line":1726,"op":"str-empty","orig":"\"luaInline\"","repl":"\"\"","scope":"luaInline/name"}
-{"file":"lib/types.nix","line":1727,"op":"str-empty","orig":"\"inline lua\"","repl":"\"\"","scope":"luaInline/description"}
-{"file":"lib/types.nix","line":1728,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"luaInline/descriptionClass"}
-{"file":"lib/types.nix","line":1729,"op":"or-default","orig":"x._type or null","repl":"(null)","scope":"luaInline/check"}
-{"file":"lib/types.nix","line":1729,"op":"or-drop","orig":"x._type or null","repl":"(x._type)","scope":"luaInline/check"}
-{"file":"lib/types.nix","line":1729,"op":"eq","orig":"==","repl":"!=","scope":"luaInline/check"}
-{"file":"lib/types.nix","line":1729,"op":"str-empty","orig":"\"lua-inline\"","repl":"\"\"","scope":"luaInline/check"}
-{"file":"lib/types.nix","line":1752,"op":"str-empty","orig":"\"unique\"","repl":"\"\"","scope":"unique/name"}
-{"file":"lib/types.nix","line":1762,"op":"update-lhs","orig":"elemTypeFunctor name { elemType = type; } // { type = pay...","repl":"(elemTypeFunctor name { elemType = type; })","scope":"unique/functor"}
-{"file":"lib/types.nix","line":1779,"op":"str-empty","orig":"\"nullOr\"","repl":"\"\"","scope":"nullOr/name"}
-{"file":"lib/types.nix","line":1794,"op":"or-default","orig":"headError.causedByMixedNulls or false","repl":"(false)","scope":"nullOr/merge/__functor"}
-{"file":"lib/types.nix","line":1811,"op":"int0","orig":"1","repl":"0","scope":"nullOr/merge/v2/headError"}
-{"file":"lib/types.nix","line":1811,"op":"or","orig":"||","repl":"&&","scope":"nullOr/merge/v2/headError"}
-{"file":"lib/types.nix","line":1811,"op":"eq","orig":"==","repl":"!=","scope":"nullOr/merge/v2/headError"}
-{"file":"lib/types.nix","line":1816,"op":"true","orig":"true","repl":"false","scope":"nullOr/merge/v2/headError/causedByMixedNulls"}
-{"file":"lib/types.nix","line":1828,"op":"update-lhs","orig":"(elemTypeFunctor name { inherit elemType; }) // { type = ...","repl":"((elemTypeFunctor name { inherit elemType; }))","scope":"nullOr/functor"}
-{"file":"lib/types.nix","line":1828,"op":"update-rhs","orig":"(elemTypeFunctor name { inherit elemType; }) // { type = ...","repl":"({ type = payload: lib.types.nullOr payload.elemType; })","scope":"nullOr/functor"}
-{"file":"lib/types.nix","line":1837,"op":"str-empty","orig":"\"functionTo\"","repl":"\"\"","scope":"functionTo/name"}
-{"file":"lib/types.nix","line":1858,"op":"str-empty","orig":"\"functionTo\"","repl":"\"\"","scope":"functionTo/functor"}
-{"file":"lib/types.nix","line":2015,"op":"true","orig":"true","repl":"false","scope":"submodule/shorthandOnlyDefinesConfig"}
-{"file":"lib/types.nix","line":2047,"op":"str-empty","orig":"\"deferredModule\"","repl":"\"\"","scope":"deferredModuleWith/name"}
-{"file":"lib/types.nix","line":2048,"op":"str-empty","orig":"\"module\"","repl":"\"\"","scope":"deferredModuleWith/description"}
-{"file":"lib/types.nix","line":2049,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"deferredModuleWith/descriptionClass"}
-{"file":"lib/types.nix","line":2065,"op":"update-swap","orig":"attrs // { staticModules = m; }","repl":"{ staticModules = m; } // attrs","scope":"deferredModuleWith/substSubModules"}
-{"file":"lib/types.nix","line":2065,"op":"update-lhs","orig":"attrs // { staticModules = m; }","repl":"(attrs)","scope":"deferredModuleWith/substSubModules"}
-{"file":"lib/types.nix","line":2065,"op":"update-rhs","orig":"attrs // { staticModules = m; }","repl":"({ staticModules = m; })","scope":"deferredModuleWith/substSubModules"}
-{"file":"lib/types.nix","line":2070,"op":"update-lhs","orig":"defaultFunctor \"deferredModuleWith\" // { type = lib.types...","repl":"(defaultFunctor \"deferredModuleWith\")","scope":"deferredModuleWith/functor"}
-{"file":"lib/types.nix","line":2070,"op":"str-empty","orig":"\"deferredModuleWith\"","repl":"\"\"","scope":"deferredModuleWith/functor"}
-{"file":"lib/types.nix","line":2076,"op":"concat-swap","orig":"lhs.staticModules ++ rhs.staticModules","repl":"rhs.staticModules ++ lhs.staticModules","scope":"deferredModuleWith/functor/binOp/staticModules"}
-{"file":"lib/types.nix","line":2076,"op":"concat-lhs","orig":"lhs.staticModules ++ rhs.staticModules","repl":"(lhs.staticModules)","scope":"deferredModuleWith/functor/binOp/staticModules"}
-{"file":"lib/types.nix","line":2076,"op":"concat-rhs","orig":"lhs.staticModules ++ rhs.staticModules","repl":"(rhs.staticModules)","scope":"deferredModuleWith/functor/binOp/staticModules"}
-{"file":"lib/types.nix","line":2097,"op":"str-empty","orig":"\"optionDeclaration\"","repl":"\"\"","scope":"optionDeclaration/name"}
-{"file":"lib/types.nix","line":2099,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"optionDeclaration/descriptionClass"}
-{"file":"lib/types.nix","line":2110,"op":"str-empty","orig":"\"optionType\"","repl":"\"\"","scope":"optionType/name"}
-{"file":"lib/types.nix","line":2111,"op":"str-empty","orig":"\"optionType\"","repl":"\"\"","scope":"optionType/description"}
-{"file":"lib/types.nix","line":2112,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"optionType/descriptionClass"}
-{"file":"lib/types.nix","line":2185,"op":"list-empty","orig":"[ { # This is a work-around for the fact that some sub-mo...","repl":"[ ]","scope":"submoduleWith/defaultModules"}
-{"file":"lib/types.nix","line":2202,"op":"str-empty","orig":"\"‹name›\"","repl":"\"\"","scope":"submoduleWith/defaultModules/_module.args.name"}
-{"file":"lib/types.nix","line":2236,"op":"concat-swap","orig":"defaultModules ++ modules","repl":"modules ++ defaultModules","scope":"submoduleWith/base/modules"}
-{"file":"lib/types.nix","line":2236,"op":"concat-rhs","orig":"defaultModules ++ modules","repl":"(modules)","scope":"submoduleWith/base/modules"}
-{"file":"lib/types.nix","line":2253,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/description"}
-{"file":"lib/types.nix","line":2253,"op":"str-empty","orig":"\"noun\"","repl":"\"\"","scope":"submoduleWith/description"}
-{"file":"lib/types.nix","line":2267,"op":"concat-swap","orig":"[ { _module.args.name = last loc; } ] ++ allModules defs","repl":"allModules defs ++ [ { _module.args.name = last loc; } ]","scope":"submoduleWith/merge/v2/configuration/modules"}
-{"file":"lib/types.nix","line":2267,"op":"concat-rhs","orig":"[ { _module.args.name = last loc; } ] ++ allModules defs","repl":"(allModules defs)","scope":"submoduleWith/merge/v2/configuration/modules"}
-{"file":"lib/types.nix","line":2267,"op":"list-empty","orig":"[ { _module.args.name = last loc; } ]","repl":"[ ]","scope":"submoduleWith/merge/v2/configuration/modules"}
-{"file":"lib/types.nix","line":2309,"op":"neq","orig":"!=","repl":"==","scope":"submoduleWith/nestedTypes"}
-{"file":"lib/types.nix","line":2327,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2328,"op":"or-default","orig":"rhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2328,"op":"or-drop","orig":"rhs.class or null","repl":"(rhs.class)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2329,"op":"or-drop","orig":"rhs.class or null","repl":"(rhs.class)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2330,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2330,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2331,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2331,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2332,"op":"or-default","orig":"lhs.class or null","repl":"(null)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2332,"op":"or-drop","orig":"lhs.class or null","repl":"(lhs.class)","scope":"submoduleWith/functor/binOp/class"}
-{"file":"lib/types.nix","line":2335,"op":"concat-swap","orig":"lhs.modules ++ rhs.modules","repl":"rhs.modules ++ lhs.modules","scope":"submoduleWith/functor/binOp/modules"}
-{"file":"lib/types.nix","line":2335,"op":"concat-lhs","orig":"lhs.modules ++ rhs.modules","repl":"(lhs.modules)","scope":"submoduleWith/functor/binOp/modules"}
-{"file":"lib/types.nix","line":2335,"op":"concat-rhs","orig":"lhs.modules ++ rhs.modules","repl":"(rhs.modules)","scope":"submoduleWith/functor/binOp/modules"}
-{"file":"lib/types.nix","line":2341,"op":"update-swap","orig":"lhs.specialArgs // rhs.specialArgs","repl":"rhs.specialArgs // lhs.specialArgs","scope":"submoduleWith/functor/binOp/specialArgs"}
-{"file":"lib/types.nix","line":2341,"op":"update-lhs","orig":"lhs.specialArgs // rhs.specialArgs","repl":"(lhs.specialArgs)","scope":"submoduleWith/functor/binOp/specialArgs"}
-{"file":"lib/types.nix","line":2341,"op":"update-rhs","orig":"lhs.specialArgs // rhs.specialArgs","repl":"(rhs.specialArgs)","scope":"submoduleWith/functor/binOp/specialArgs"}
-{"file":"lib/types.nix","line":2343,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with t...","repl":"\"\"","scope":"submoduleWith/functor/binOp/specialArgs"}
-{"file":"lib/types.nix","line":2347,"op":"if-negate","orig":"rhs.shorthandOnlyDefinesConfig == null","repl":"!(rhs.shorthandOnlyDefinesConfig == null)","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
-{"file":"lib/types.nix","line":2347,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
-{"file":"lib/types.nix","line":2352,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with c...","repl":"\"\"","scope":"submoduleWith/functor/binOp/shorthandOnlyDefinesConfig"}
-{"file":"lib/types.nix","line":2354,"op":"if-negate","orig":"lhs.description == null","repl":"!(lhs.description == null)","scope":"submoduleWith/functor/binOp/description"}
-{"file":"lib/types.nix","line":2354,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
-{"file":"lib/types.nix","line":2356,"op":"if-negate","orig":"rhs.description == null","repl":"!(rhs.description == null)","scope":"submoduleWith/functor/binOp/description"}
-{"file":"lib/types.nix","line":2356,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
-{"file":"lib/types.nix","line":2358,"op":"if-negate","orig":"lhs.description == rhs.description","repl":"!(lhs.description == rhs.description)","scope":"submoduleWith/functor/binOp/description"}
-{"file":"lib/types.nix","line":2358,"op":"eq","orig":"==","repl":"!=","scope":"submoduleWith/functor/binOp/description"}
-{"file":"lib/types.nix","line":2361,"op":"str-empty","orig":"\"A submoduleWith option is declared multiple times with c...","repl":"\"\"","scope":"submoduleWith/functor/binOp/description"}
-{"file":"lib/types.nix","line":2391,"op":"str-empty","orig":"\"enum\"","repl":"\"\"","scope":"enum/name"}
-{"file":"lib/types.nix","line":2409,"op":"concat-swap","orig":"a.values ++ b.values","repl":"b.values ++ a.values","scope":"enum/functor/binOp/values"}
-{"file":"lib/types.nix","line":2461,"op":"false","orig":"false","repl":"true","scope":"toml/nullable"}
-{"file":"lib/types.nix","line":2479,"op":"str-empty","orig":"\"either\"","repl":"\"\"","scope":"either/name"}
-{"file":"lib/types.nix","line":2481,"op":"or-drop","orig":"t1.descriptionClass or null","repl":"(t1.descriptionClass)","scope":"either/description"}
-{"file":"lib/types.nix","line":2484,"op":"eq","orig":"==","repl":"!=","scope":"either/description"}
-{"file":"lib/types.nix","line":2484,"op":"str-empty","orig":"\"conjunction\"","repl":"\"\"","scope":"either/description"}
-{"file":"lib/types.nix","line":2534,"op":"str-empty","orig":"\"The option `${showOption loc}` is neither a value of typ...","repl":"\"\"","scope":"either/merge/v2/checkedAndMerged/headError/message"}
-{"file":"lib/types.nix","line":2550,"op":"int+1","orig":"1","repl":"2","scope":"either/typeMerge/mt2"}
-{"file":"lib/types.nix","line":2550,"op":"int0","orig":"1","repl":"0","scope":"either/typeMerge/mt2"}
-{"file":"lib/types.nix","line":2552,"op":"if-negate","orig":"(name == f'.name) && (mt1 != null) && (mt2 != null)","repl":"!((name == f'.name) && (mt1 != null) && (mt2 != null))","scope":"either/typeMerge"}
-{"file":"lib/types.nix","line":2552,"op":"eq","orig":"==","repl":"!=","scope":"either/typeMerge"}
-{"file":"lib/types.nix","line":2552,"op":"and","orig":"&&","repl":"||","scope":"either/typeMerge"}
-{"file":"lib/types.nix","line":2552,"op":"neq","orig":"!=","repl":"==","scope":"either/typeMerge"}
-{"file":"lib/types.nix","line":2552,"op":"and","orig":"&&","repl":"||","scope":"either/typeMerge"}
-{"file":"lib/types.nix","line":2552,"op":"neq","orig":"!=","repl":"==","scope":"either/typeMerge"}
-{"file":"lib/types.nix","line":2554,"op":"list-empty","orig":"[ t1 t2 ]","repl":"[ ]","scope":"either/functor/elemType"}
-{"file":"lib/types.nix","line":2580,"op":"str-empty","orig":"\"types.oneOf needs to get at least one type in its argument\"","repl":"\"\"","scope":"oneOf/head'"}
-{"file":"lib/types.nix","line":2596,"op":"str-empty","orig":"\"coercedTo: coercedType must not have submodules (it’s a ...","repl":"\"\"","scope":"coercedTo"}
-{"file":"lib/types.nix","line":2598,"op":"str-empty","orig":"\"coercedTo\"","repl":"\"\"","scope":"coercedTo/name"}
-{"file":"lib/types.nix","line":2624,"op":"list-empty","orig":"[ def ]","repl":"[ ]","scope":"coercedTo/merge/v2/finalDefs/value/merged/defs"}
-{"file":"lib/types.nix","line":2628,"op":"if-negate","orig":"merged.headError == null","repl":"!(merged.headError == null)","scope":"coercedTo/merge/v2/finalDefs/value"}
-{"file":"lib/types.nix","line":2628,"op":"eq","orig":"==","repl":"!=","scope":"coercedTo/merge/v2/finalDefs/value"}
-{"file":"lib/types.nix","line":2752,"op":"and","orig":"&&","repl":"||","scope":"mergeTypes"}
-{"file":"lib/types.nix","line":2756,"op":"str-empty","orig":"\"Cannot merge types\"","repl":"\"\"","scope":"mergeTypes/error"}
 {"file":"lib/modules.nix","line":81,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"showRawDecls"}
 {"file":"lib/modules.nix","line":82,"op":"lt","orig":"<","repl":"<=","scope":"showRawDecls"}
 {"file":"lib/modules.nix","line":111,"op":"true","orig":"true","repl":"false","scope":"evalModules"}
@@ -2242,69 +2074,37 @@
 {"file":"lib/modules.nix","line":1582,"op":"str-empty","orig":"\"‘mkIf’ called with a non-Boolean condition\"","repl":"\"\"","scope":"dischargeProperties"}
 {"file":"lib/modules.nix","line":1627,"op":"int0","orig":"1","repl":"0","scope":"filterOverrides'"}
 {"file":"lib/modules.nix","line":1634,"op":"int+1","orig":"9999","repl":"10000","scope":"filterOverrides'/highestPrio"}
-{"file":"lib/modules.nix","line":1666,"op":"lt","orig":"<","repl":"<=","scope":"sortProperties/compare"}
 {"file":"lib/modules.nix","line":1666,"op":"or-drop","orig":"b.priority or defaultOrderPriority","repl":"(b.priority)","scope":"sortProperties/compare"}
-{"file":"lib/modules.nix","line":1677,"op":"or-drop","orig":"opt.type.getSubModules or null","repl":"(opt.type.getSubModules)","scope":"fixupOptionType"}
 {"file":"lib/modules.nix","line":1677,"op":"or-drop","orig":"opt.options or [ ]","repl":"(opt.options)","scope":"fixupOptionType"}
 {"file":"lib/modules.nix","line":1678,"op":"update-swap","orig":"opt // { type = types.unspecified; }","repl":"{ type = types.unspecified; } // opt","scope":"fixupOptionType"}
-{"file":"lib/modules.nix","line":1678,"op":"update-lhs","orig":"opt // { type = types.unspecified; }","repl":"(opt)","scope":"fixupOptionType"}
-{"file":"lib/modules.nix","line":1678,"op":"update-rhs","orig":"opt // { type = types.unspecified; }","repl":"({ type = types.unspecified; })","scope":"fixupOptionType"}
 {"file":"lib/modules.nix","line":1720,"op":"eq","orig":"==","repl":"!=","scope":"mergeAttrDefinitionsWithPrio"}
 {"file":"lib/modules.nix","line":1720,"op":"str-empty","orig":"\"attrsOf\"","repl":"\"\"","scope":"mergeAttrDefinitionsWithPrio"}
 {"file":"lib/modules.nix","line":1724,"op":"concat-swap","orig":"opt.loc ++ [ k ]","repl":"[ k ] ++ opt.loc","scope":"mergeAttrDefinitionsWithPrio/merging"}
 {"file":"lib/modules.nix","line":1724,"op":"concat-lhs","orig":"opt.loc ++ [ k ]","repl":"(opt.loc)","scope":"mergeAttrDefinitionsWithPrio/merging"}
 {"file":"lib/modules.nix","line":1724,"op":"concat-rhs","orig":"opt.loc ++ [ k ]","repl":"([ k ])","scope":"mergeAttrDefinitionsWithPrio/merging"}
 {"file":"lib/modules.nix","line":1724,"op":"list-empty","orig":"[ k ]","repl":"[ ]","scope":"mergeAttrDefinitionsWithPrio/merging"}
-{"file":"lib/modules.nix","line":1753,"op":"if-negate","orig":"assertion","repl":"!(assertion)","scope":"mkAssert"}
-{"file":"lib/modules.nix","line":1753,"op":"true","orig":"true","repl":"false","scope":"mkAssert"}
 {"file":"lib/modules.nix","line":1753,"op":"str-empty","orig":"\"\\nFailed assertion: ${message}\"","repl":"\"\"","scope":"mkAssert"}
 {"file":"lib/modules.nix","line":1763,"op":"update-swap","orig":"args // { _type = \"definition\"; }","repl":"{ _type = \"definition\"; } // args","scope":"mkDefinition"}
-{"file":"lib/modules.nix","line":1811,"op":"int+1","orig":"1500","repl":"1501","scope":"mkOptionDefault"}
-{"file":"lib/modules.nix","line":1816,"op":"int+1","orig":"1000","repl":"1001","scope":"mkDefault"}
-{"file":"lib/modules.nix","line":1818,"op":"int+1","orig":"100","repl":"101","scope":"defaultOverridePriority"}
-{"file":"lib/modules.nix","line":1824,"op":"int+1","orig":"60","repl":"61","scope":"mkImageMediaOverride"}
-{"file":"lib/modules.nix","line":1824,"op":"int0","orig":"60","repl":"0","scope":"mkImageMediaOverride"}
-{"file":"lib/modules.nix","line":1829,"op":"int+1","orig":"50","repl":"51","scope":"mkForce"}
-{"file":"lib/modules.nix","line":1829,"op":"int0","orig":"50","repl":"0","scope":"mkForce"}
-{"file":"lib/modules.nix","line":1834,"op":"int+1","orig":"10","repl":"11","scope":"mkVMOverride"}
-{"file":"lib/modules.nix","line":1834,"op":"int0","orig":"10","repl":"0","scope":"mkVMOverride"}
 {"file":"lib/modules.nix","line":1836,"op":"str-empty","orig":"\"lib.mkFixStrictness has no effect and will be removed. I...","repl":"\"\"","scope":"mkFixStrictness"}
 {"file":"lib/modules.nix","line":1925,"op":"or-drop","orig":"opt._type or null","repl":"(opt._type)","scope":"mapAttrsOfSubmodule"}
-{"file":"lib/modules.nix","line":1937,"op":"int+1","orig":"500","repl":"501","scope":"mkBefore"}
-{"file":"lib/modules.nix","line":1937,"op":"int0","orig":"500","repl":"0","scope":"mkBefore"}
-{"file":"lib/modules.nix","line":1939,"op":"int+1","orig":"1500","repl":"1501","scope":"mkAfter"}
 {"file":"lib/modules.nix","line":1970,"op":"or-drop","orig":"option.highestPrio or defaultOverridePriority","repl":"(option.highestPrio)","scope":"mkAliasAndWrapDefsWithPriority/prio"}
 {"file":"lib/modules.nix","line":1976,"op":"str-empty","orig":"\"Usage of 'mkAliasIfDef' has been deprecated. Use 'mkIf o...","repl":"\"\"","scope":"mkAliasIfDef"}
 {"file":"lib/modules.nix","line":1996,"op":"false","orig":"false","repl":"true","scope":"fixMergeModules/check"}
-{"file":"lib/modules.nix","line":2027,"op":"false","orig":"false","repl":"true","scope":"mkRemovedOptionModule/options/visible"}
 {"file":"lib/modules.nix","line":2030,"op":"str-empty","orig":"\"The option `${showOption optionName}' can no longer be u...","repl":"\"\"","scope":"mkRemovedOptionModule/options/apply"}
-{"file":"lib/modules.nix","line":2036,"op":"list-empty","orig":"[ { assertion = !opt.isDefined; message = '' The option d...","repl":"[ ]","scope":"mkRemovedOptionModule/config.assertions"}
-{"file":"lib/modules.nix","line":2038,"op":"unary-drop","orig":"!opt.isDefined","repl":"(opt.isDefined)","scope":"mkRemovedOptionModule/config.assertions/assertion"}
 {"file":"lib/modules.nix","line":2039,"op":"str-empty","orig":"'' The option definition `${showOption optionName}' in ${...","repl":"\"\"","scope":"mkRemovedOptionModule/config.assertions/message"}
-{"file":"lib/modules.nix","line":2085,"op":"false","orig":"false","repl":"true","scope":"mkRenamedOptionModule/visible"}
-{"file":"lib/modules.nix","line":2086,"op":"true","orig":"true","repl":"false","scope":"mkRenamedOptionModule/warn"}
 {"file":"lib/modules.nix","line":2087,"op":"str-empty","orig":"\"Obsolete option `${showOption from}' is used. It was ren...","repl":"\"\"","scope":"mkRenamedOptionModule/use"}
 {"file":"lib/modules.nix","line":2108,"op":"false","orig":"false","repl":"true","scope":"mkRenamedOptionModuleWith/visible"}
 {"file":"lib/modules.nix","line":2110,"op":"str-empty","orig":"\"Obsolete option `${showOption from}' is used. It was ren...","repl":"\"\"","scope":"mkRenamedOptionModuleWith/use"}
-{"file":"lib/modules.nix","line":2164,"op":"false","orig":"false","repl":"true","scope":"mkMergedOptionModule/options/visible"}
 {"file":"lib/modules.nix","line":2166,"op":"str-empty","orig":"\"_mkMergedOptionModule\"","repl":"\"\"","scope":"mkMergedOptionModule/options/default"}
-{"file":"lib/modules.nix","line":2172,"op":"neq","orig":"!=","repl":"==","scope":"mkMergedOptionModule/config/warnings"}
-{"file":"lib/modules.nix","line":2179,"op":"neq","orig":"!=","repl":"==","scope":"mkMergedOptionModule/config/warnings"}
 {"file":"lib/modules.nix","line":2179,"op":"str-empty","orig":"\"_mkMergedOptionModule\"","repl":"\"\"","scope":"mkMergedOptionModule/config/warnings"}
-{"file":"lib/modules.nix","line":2180,"op":"str-empty","orig":"\"The option `${showOption f}' defined in ${showFiles opt....","repl":"\"\"","scope":"mkMergedOptionModule/config/warnings"}
-{"file":"lib/modules.nix","line":2186,"op":"neq","orig":"!=","repl":"==","scope":"mkMergedOptionModule/config"}
 {"file":"lib/modules.nix","line":2186,"op":"str-empty","orig":"\"_mkMergedOptionModule\"","repl":"\"\"","scope":"mkMergedOptionModule/config"}
 {"file":"lib/modules.nix","line":2231,"op":"list-empty","orig":"[ from ]","repl":"[ ]","scope":"mkChangedOptionModule"}
-{"file":"lib/modules.nix","line":2250,"op":"true","orig":"true","repl":"false","scope":"mkAliasOptionModule/visible"}
-{"file":"lib/modules.nix","line":2251,"op":"false","orig":"false","repl":"true","scope":"mkAliasOptionModule/warn"}
 {"file":"lib/modules.nix","line":2259,"op":"str-empty","orig":"\"mkAliasOptionModuleMD is deprecated and will be removed ...","repl":"\"\"","scope":"mkAliasOptionModuleMD"}
-{"file":"lib/modules.nix","line":2287,"op":"or-default","orig":"opt.highestPrio or defaultOverridePriority","repl":"(defaultOverridePriority)","scope":"mkDerivedConfig"}
 {"file":"lib/modules.nix","line":2287,"op":"or-drop","orig":"opt.highestPrio or defaultOverridePriority","repl":"(opt.highestPrio)","scope":"mkDerivedConfig"}
 {"file":"lib/modules.nix","line":2365,"op":"str-empty","orig":"\"Renaming error: option `${showOption to}' does not exist.\"","repl":"\"\"","scope":"doRename/toOf"}
 {"file":"lib/modules.nix","line":2370,"op":"or-default","orig":"opt.type or (types.submodule { })","repl":"((types.submodule { }))","scope":"doRename/toType"}
 {"file":"lib/modules.nix","line":2376,"op":"str-empty","orig":"\"Alias of {option}`${showOption to}`.\"","repl":"\"\"","scope":"doRename/options/description"}
 {"file":"lib/modules.nix","line":2379,"op":"neq","orig":"!=","repl":"==","scope":"doRename/options"}
-{"file":"lib/modules.nix","line":2386,"op":"and","orig":"&&","repl":"||","scope":"doRename/config/warnings"}
 {"file":"lib/modules.nix","line":2484,"op":"str-empty","orig":"\"External use of `lib.modules.${k}` is deprecated. If you...","repl":"\"\"","scope":"private"}
 {"file":"lib/modules.nix","line":2517,"op":"and","orig":"&&","repl":"||","scope":"messages/into_fallback_file_maybe"}
 {"file":"lib/modules.nix","line":2527,"op":"str-empty","orig":"\"\\n\"","repl":"\"\"","scope":"messages/lines"}

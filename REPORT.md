@@ -87,6 +87,24 @@ still passes.
 | `lib/trivial.nix` | 143 | 84 | 41% |
 | `lib/versions.nix` | 15 | 8 | 46% |
 
+The tests of
+[`lib-test-gaps`](https://github.com/Princemachiavelli/nixpkgs/tree/lib-test-gaps)
+(PR [#778](https://github.com/Princemachiavelli/nixpkgs/pull/778) in the fork)
+cover the files they target as follows, in a rerun with all oracles on that
+branch:
+
+| File | Mutants | Survived, first run | Survived, `lib-test-gaps` |
+| --- | --- | --- | --- |
+| `lib/asserts.nix` | 10 | 10 | 5 |
+| `lib/attrsets.nix` | 217 | 101 | 82 |
+| `lib/lists.nix` | 218 | 116 | 57 |
+| `lib/modules.nix` | 822 | 182 | 128 |
+| `lib/options.nix` | 212 (215 after the fix) | 77 | 55 |
+| `lib/strings-with-deps.nix` | 23 (24 after the fix) | 23 | 3 |
+| `lib/strings.nix` | 595 | 196 | 181 |
+| `lib/types.nix` | 906 | 292 | 212 |
+| `lib/versions.nix` | 15 | 8 | 0 |
+
 ### Triage
 
 **Test gaps: functions no file in `lib/tests` names, where behaviour-changing
@@ -136,19 +154,16 @@ upper bound.
 
 | File | Mutants | Survived | After `lib-test-gaps` |
 | --- | --- | --- | --- |
-| `lib/modules.nix` | 822 | 182 | 160 |
-| `lib/options.nix` | 212 (215 after the `mergeDefaultOption` fix) | 77 | 57 |
-| `lib/types.nix` | 906 | 292 | 252 |
+| `lib/modules.nix` | 822 | 182 | 128 |
+| `lib/options.nix` | 212 (215 after the `mergeDefaultOption` fix) | 77 | 55 |
+| `lib/types.nix` | 906 | 292 | 212 |
 
 The last column is a rerun with the tests of
 [`lib-test-gaps`](https://github.com/Princemachiavelli/nixpkgs/tree/lib-test-gaps),
-which address the gaps below. For `modules.nix`, 175 survived that rerun, and
-its last two commits kill 15 more (`meta` beside `config`, the `description`
-and `apply` declaration conflicts, and `extendModules`' module order and
-prefix), checked mutant by mutant against
-`misc.nix`. [`survivors.jsonl`](survivors.jsonl) has these survivors for the
-three files; for the other files it still has those of the first run. What
-survives is mostly error and warning text, which `misc.nix` cannot see,
+which address the gaps below. [`survivors.jsonl`](survivors.jsonl) has that
+rerun's survivors for the nine files in the table above, and the first run's
+for the others. What survives in the module system is mostly error and warning
+text, which `misc.nix` cannot see, assertions on paths that throw anyway,
 deprecated types (`loaOf`) and `submoduleWith`'s type-merge internals.
 
 **`types.nix`: `.check` is tested only through `evalModules`.** Types with a
